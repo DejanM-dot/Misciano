@@ -1,0 +1,196 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "home_image_pgKmax": {
+      "type": "home-image",
+      "settings": {
+        "banner": "shopify://shop_images/HEADER-FR_41fda73f-596d-40e2-844f-a89730bb863a.jpg",
+        "mob_banner": "shopify://shop_images/HEADER-FR_41fda73f-596d-40e2-844f-a89730bb863a_1.jpg",
+        "link": ""
+      }
+    },
+    "home_collections_wzg6ci": {
+      "type": "home-collections",
+      "blocks": {
+        "collection_ynCDXC": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/MEDIUM-BLOCK-1_2.jpg"
+          }
+        },
+        "collection_yjfBwM": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/MEDIUM-BLOCK-2_2.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "collection_ynCDXC",
+        "collection_yjfBwM"
+      ],
+      "settings": {}
+    },
+    "home_collections_qMfjTG": {
+      "type": "home-collections",
+      "blocks": {
+        "collection_faBa9m": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/SMALL-BLOCK-1_2.jpg"
+          }
+        },
+        "collection_eKtX6Y": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/SMALL-BLOCK-2_2.jpg"
+          }
+        },
+        "collection_PcKPLF": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/SMALL-BLOCK-3_3.jpg"
+          }
+        },
+        "collection_KPxmM8": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/SMALL-BLOCK-4.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "collection_faBa9m",
+        "collection_eKtX6Y",
+        "collection_PcKPLF",
+        "collection_KPxmM8"
+      ],
+      "settings": {}
+    },
+    "home_collections_A8tQCG": {
+      "type": "home-collections",
+      "blocks": {
+        "collection_e4Ldxj": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/MEDIUM-BLOCK-3_2.jpg"
+          }
+        },
+        "collection_d4xX4A": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/MEDIUM-BLOCK-4_2.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "collection_e4Ldxj",
+        "collection_d4xX4A"
+      ],
+      "settings": {}
+    },
+    "rich_text_F4HtdR": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_aheDTJ": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ma Chérie",
+            "heading_size": "h1"
+          }
+        },
+        "text_cQ8BQb": {
+          "type": "text",
+          "settings": {
+            "text": "<h3>Une exploration ludique de boucles tailleur, de sequins irisés, de monochromes frappants, de roses bonbon, d'ourlets en forme de boule et de nœuds coquets.</h3>"
+          }
+        },
+        "button_NfjkQc": {
+          "type": "button",
+          "settings": {
+            "button_label": "ACHETER LA COLLECTION",
+            "button_link": "#",
+            "button_style_secondary": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_aheDTJ",
+        "text_cQ8BQb",
+        "button_NfjkQc"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "featured_collection_yMMeR7": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "invitee-a-un-mariage",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "full_width": true,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": true,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "home_image_pgKmax",
+    "home_collections_wzg6ci",
+    "home_collections_qMfjTG",
+    "home_collections_A8tQCG",
+    "rich_text_F4HtdR",
+    "featured_collection_yMMeR7"
+  ]
+}

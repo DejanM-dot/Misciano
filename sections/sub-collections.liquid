@@ -1,0 +1,102 @@
+<div class="collection-information__alternative__links">
+  <div class="collection-information__alternative__links__button">
+    {% if collection.metafields.custom.sub_collections != blank %}
+      {% assign collections = collection.metafields.custom.sub_collections.value %}
+      {% for collection in collections %}
+        {{ collection.title }}--{{ forloop.index }}
+        <a class="collection-information__alternative__links__button__content" href="{{ collection.url }}">
+          <div class="collection-information__alternative__links__button__text">{{ collection.title }}</div>
+        </a>
+      {% endfor %}
+    {% endif %}
+    {% comment %}
+      {% for block in section.blocks %}
+        {% if block.settings.coll.title != blank %}
+          <a class="collection-information__alternative__links__button__content" href="{{ block.settings.coll.url }}">
+            <div class="collection-information__alternative__links__button__text">{{ block.settings.coll.title }}</div>
+          </a>
+        {% endif %}
+      {% endfor %}
+    {% endcomment %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Sub collection",
+  "settings": [
+  ],
+  "blocks": [
+    {
+      "type": "collection",
+      "name": "Add collection",
+      "settings": [
+        {
+          "type":"collection",
+          "id":"coll",
+          "label":"Collection"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Sub collection",
+      "blocks": [
+        {
+          "type": "collection"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+
+<style>
+    .collection-information__alternative__links {
+      display: block;
+      text-transform: uppercase;
+      margin-top: 30px;
+  }
+    .collection-information__alternative__links__button {
+      display: flex;
+      gap: 10px;
+      flex-wrap: nowrap;
+      justify-content: center;
+      margin-bottom: 20px;
+  }
+    .collection-information__alternative__links__button__content {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      background-color: #f8f3f0;
+      text-align: center;
+      min-height: 45px;
+      padding: 20px;
+      border: 1px;
+          text-decoration: none;
+  }
+    .collection-information__alternative__links__button__text {
+      /* font-family: '"Domine", serif'; */
+      font-size: 12px;
+      font-weight: 700;
+      color: #000;
+      text-align: center;
+      letter-spacing: 1px;
+  }
+    @media only screen and (max-width: 767px){
+      .collection-information__alternative__links__button {
+          gap: 5px;
+          flex-wrap: wrap;
+      }
+      .collection-information__alternative__links__button__content {
+          padding: 10px;
+          flex: 0 0 25%;
+      }
+      .collection-information__alternative__links__button__text {
+          /* font-family: '"Domine", serif'; */
+          font-size: 8px;
+      }
+    }
+</style>

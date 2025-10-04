@@ -1,0 +1,184 @@
+<div class="guide_des_container">
+  <div class="guide_des_content">
+    <div class="guide_des_header">
+      <h1>{{ section.settings.guide_des_header }}</h1>
+      <p>{{ section.settings.guide_des_detail }}</p>
+    </div>
+    <div class="guide_des_accordion">
+      {% for block in section.blocks %}
+        <div class="gd_container">
+          <div class="gd_header">
+            {{ block.settings.accordion_header }}
+            {% render 'accordion_arrow' %}
+          </div>
+          <div class="gd_content">
+            <div class="gd_inner_content">
+              {% if block.settings.selected_option == 'switch_table' %}
+                {% if block.settings.gd_table_inch != blank %}
+                  <div class="gd_measure_table" id="switch_table">
+                    <div class="sizing_switcher">
+                      <div class="switcher_option1 cm-btn active">INCH</div>
+                      <div class="switcher_option2 inch-btn">CM</div>
+                    </div>
+                    <div class="size__charts size-chart-in-inch active">
+                      {{ block.settings.gd_table_inch }}
+                    </div>
+                    <div class="size__charts size-chart-in-cm">
+                      {{ block.settings.gd_table_cm }}
+                    </div>
+                  </div>
+                {% endif %}
+              {% elsif block.settings.selected_option == 'size_table' %}
+                <div class="gd_measure_table" id="size_table">
+                  <div class="size_table">
+                    {{ block.settings.gd_size_table }}
+                  </div>
+                </div>
+              {% elsif block.settings.selected_option == 'size_image' %}
+                <div class="gd_measure_table" id="size_table">
+                  <div class="size_image">
+                    <img src="{{ block.settings.gd_size_image| img_url:'master' }}">
+                  </div>
+                </div>
+              {% endif %}
+              <div class="gd_info">{{ block.settings.gd_info }}</div>
+            </div>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Size Guide",
+  "settings": [
+    {
+      "type":"text",
+      "id":"guide_des_header",
+      "label":"Size Guide Header"
+    },
+    {
+      "type":"text",
+      "id":"guide_des_detail",
+      "label":"Size Guide Detail"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "content",
+      "name": "Content",
+      "settings": [
+        {
+          "type":"text",
+          "id":"accordion_header",
+          "label":"Accordion Header"
+        },
+        {
+          "type": "select",
+          "id": "selected_option",
+          "label": "Choose Size Guide",
+          "options": [
+            { "value": "switch_table", "label": "Switch Size Chart" },
+            { "value": "size_table", "label": "Size Chart" },
+            { "value": "size_image", "label": "Size Chart image" }
+          ],
+          "default": "switch_table"
+        },
+        {
+          "type":"html",
+          "id":"gd_table_inch",
+          "label":"Table (Inches)"
+        },
+        {
+          "type":"html",
+          "id":"gd_table_cm",
+          "label":"Table (CM)"
+        },
+        {
+          "type":"html",
+          "id":"gd_size_table",
+          "label":"Size Table"
+        },
+        {
+          "type":"image_picker",
+          "id":"gd_size_image",
+          "label":"Size Image"
+        },
+         {
+          "type":"html",
+          "id":"gd_info",
+          "label":"Add Size Table Information"
+        },
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Size Guide",
+      "blocks": [
+        {
+          "type": "content"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+<style>
+  .guide_des_container { background: #f8f3f0; display: flex ; align-items: center; }
+  .guide_des_accordion .gd_container:last-child {border-bottom: 1px solid #ccc;}
+  .guide_des_content{display: inline-block;margin: 45px auto 45px; width: 1200px;}
+  .guide_des_header h1 { /* font-family: freight-big-pro; */ font-size: 40px; /* font-weight: 400; */ text-transform: uppercase; text-align: center; margin: 0; }
+  .guide_des_header p { /* font-family: brandon-grotesque, sans-serif; */ color: #000; padding: 10px; font-size: 14px; /* font-weight: 300; */ text-align: center; margin: 0 0 15px 0; }
+  .gd_header { cursor: pointer; border: none; /* font-family: '"Domine", serif'; */ color: #000; padding: 20px 0; font-size: 16px; /* font-weight: 300; */ transition: .4s; border-width: 1px 0 0 0; border-style: solid; border-color: #ccc; display: flex ; justify-content: space-between; align-items: center; }
+  .gd_content{display:none; padding: 20px 0;}
+  .gd_measure_table .sizing_switcher{display:flex;justify-content:center;margin-bottom:15px;border:1px solid #000;border-radius:0;width:150px;}
+  .gd_measure_table .sizing_switcher div { flex: 1; padding: 5px; text-align: center; cursor: pointer; /* font-weight: normal; */ border-radius: 0; transition: background .3s, color .3s;color: #000;font-size: 13px; /* font-family: '"Domine", serif'; */ }
+  .gd_measure_table .sizing_switcher .active{background:#000;color:#fff}
+  .gd_measure_table .size__charts{display:none}
+  .gd_measure_table .size__charts.active{display:block}
+  .gd_measure_table .size__charts table th{color: #fff; /* font-family: '"Domine", serif'; */ font-size: 14px; text-align: center;/* font-weight: normal; */ background:#000 ; padding: 7px; }
+  .gd_measure_table .size__charts table td { color: #000; /* font-family: "Domine", serif; */ font-size: 13px; text-align: center; /* font-weight: 400; */ padding: 7px; }
+  .gd_measure_table .size__charts table:not([class]) td, .sg_content .size__charts table:not([class]) th {border: .1rem solid rgb(0 0 0);}
+  .gd_measure_table .size__charts table:not([class]) {box-shadow: 0 0 0 .1rem rgb(0 0 0); width:100% }
+  .guide_des_container .size_guide_disclaimer h6 { text-align: center; /* font-family: '"Domine", serif'; */ /* font-weight: normal; */ font-size: 12px; color: #000; letter-spacing: 0; margin-top: 15px; margin-bottom: 0; }
+  .gd_measure_table .size_image img {width: 100%;}
+  .guide_des_container h2.size_guide_link{margin:0}
+  .guide_des_container h2.size_guide_link a {text-align: center; display: block; font-size: 12px; color: #000;}
+  .guide_des_container h2.size_guide_link a:nth-child(2) {padding-top: 10px;}
+  .guide_des_container .size_table table{width:100%;margin-bottom:25px}
+  .guide_des_container .size_table table th{color:#fff;/* font-family:"Domine", serif; */font-size:14px;text-align:center;/* font-weight:400; */background:#000;padding:7px;border-color:#000}
+  .guide_des_container .size_table table td{color:#000;/* font-family:"Domine", serif; */font-size:13px;text-align:center;/* font-weight:400; */padding:7px}
+  .guide_des_container .size_table table tr td {border-color: #000;}
+  .guide_des_container .size_table table {border: 1px solid;box-shadow: none;}
+  .gd_header.active svg {rotate: 180deg;}
+    .guide_des_accordion{padding: 0 20px;}
+   @media screen and (max-width: 768px) {
+  .guide_des_accordion {padding: 0 15px;}
+  .gd_content {padding: 0 0 10px 0;}
+  .guide_des_container .size_guide_disclaimer h6 {margin-top: 8px;}
+  .guide_des_container .size_table table {table-layout: auto;}
+  .guide_des_header h1 {font-size: 35px; line-height: 38px;}
+  .guide_des_header p {font-size: 14px; margin: 0 0 15px 0;line-height: 20px;}
+   }
+</style>
+<script>
+  $(".gd_header").click(function() {
+  $(this).parent().find(".gd_content").slideToggle(300);
+  $(this).parent().find(".gd_header").toggleClass("active");
+  });
+  $(".switcher_option1").click(function() {
+      $(".size-chart-in-inch").addClass("active");
+      $(".size-chart-in-cm").removeClass("active");
+      $(".switcher_option1").addClass("active");
+      $(".switcher_option2").removeClass("active");
+  });
+
+  $(".switcher_option2").click(function() {
+      $(".size-chart-in-inch").removeClass("active");
+      $(".size-chart-in-cm").addClass("active");
+      $(".switcher_option1").removeClass("active");
+      $(".switcher_option2").addClass("active");
+  });
+</script>

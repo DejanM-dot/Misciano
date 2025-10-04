@@ -1,0 +1,294 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_banner_zMpzwJ": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_Vf9nDe": {
+          "type": "heading",
+          "settings": {
+            "heading": "CIAO ITALY",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Vf9nDe"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/BANNER_ITALY.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": false
+      }
+    },
+    "new_rich_text_m34Dcn": {
+      "type": "new_rich_text",
+      "blocks": {
+        "heading_zJQVJC": {
+          "type": "heading",
+          "settings": {
+            "text_head": "L'histoire de Misciano"
+          }
+        },
+        "paragraph_WNxY9n": {
+          "type": "paragraph",
+          "settings": {
+            "text_para": "<p>Misciano est avant tout une histoire de passion, née à Paris, ville emblématique de l’élégance et du bon goût. Animés par l’amour du style et un profond respect pour le savoir-faire artisanal, nous créons des pièces uniques, pensées pour ceux qui recherchent l’excellence. Chaque détail est soigneusement étudié, chaque matière sélectionnée avec rigueur, afin d’offrir des produits qui allient raffinement et qualité irréprochable.</p><p>Fabriquées en Toscane, dans une région mondialement reconnue pour son excellence dans l’univers de la mode, nos pièces célèbrent l’authenticité du Made in Italy. Au-delà de la mode, Misciano incarne une philosophie : celle d’un luxe discret, accessible et durable, où chaque détail a son importance. Nous sélectionnons les meilleures étoffes, travaillons aux côtés de passionnés et nous engageons à offrir des pièces qui allient confort et sophistication. Nos créations s’adressent à ceux qui recherchent une mode authentique, pensée pour durer et se transmettre.</p><p>Porter Misciano, c’est choisir une élégance subtile et sophistiquée, une mode qui traverse les époques sans jamais se démoder. C’est aussi embrasser une vision où chaque vêtement raconte une histoire : celle du savoir-faire, du style et de l’excellence à l’italienne.</p><p></p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_zJQVJC",
+        "paragraph_WNxY9n"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "image_text_slider_Ur8DkT": {
+      "type": "image-text-slider",
+      "blocks": {
+        "content_fWRJHi": {
+          "type": "content",
+          "settings": {
+            "heading": "L'art de la mode chez Misciano",
+            "content": "<p>Chez Misciano, le design est au cœur de notre identité. Chaque vêtement est pensé avec une vision précise : allier élégance intemporelle et modernité, en créant des pièces à la fois raffinées et faciles à porter. Nos créateurs, passionnés de mode et experts en coupe et en matières, s’inspirent de l’élégance parisienne et du savoir-faire italien pour concevoir des collections à l’esthétique pure et sophistiquée.</p><p>Chaque détail est étudié avec soin : des lignes épurées qui subliment la silhouette, des coupes parfaitement ajustées qui offrent confort et prestance, des finitions impeccables qui témoignent d’un artisanat d’excellence. Nous privilégions des matières nobles et naturelles, sélectionnées pour leur douceur, leur durabilité et leur capacité à magnifier chaque pièce.</p>",
+            "img1": "shopify://shop_images/BANNER1.png"
+          }
+        },
+        "content_BdG439": {
+          "type": "content",
+          "settings": {
+            "heading": "",
+            "content": "",
+            "img1": "shopify://shop_images/BANNER3_2825579b-a298-4246-87d0-8b9ec78fc5b5.jpg",
+            "img2": "shopify://shop_images/BANNER7.png"
+          }
+        },
+        "content_GMbBXR": {
+          "type": "content",
+          "settings": {
+            "heading": "",
+            "content": "",
+            "img1": "shopify://shop_images/BANNER5.jpg"
+          }
+        },
+        "content_TXJiHD": {
+          "type": "content",
+          "disabled": true,
+          "settings": {
+            "heading": "",
+            "content": "",
+            "img1": "shopify://shop_images/DESIGN-BTS-5_efa7afc5-8278-4da8-b205-75b84dde533d.jpg"
+          }
+        },
+        "content_M3jBax": {
+          "type": "content",
+          "disabled": true,
+          "settings": {
+            "heading": "",
+            "content": "",
+            "img1": "shopify://shop_images/DESIGN-BTS-2_1_184897e6-2cc2-40af-8803-ba985a626895.jpg",
+            "img2": "shopify://shop_images/DESIGN-BTS-6_1_86040600-05e1-4020-a014-8e8c85859c5e.jpg"
+          }
+        },
+        "content_Gbh48Q": {
+          "type": "content",
+          "disabled": true,
+          "settings": {
+            "heading": "",
+            "content": "",
+            "img1": "shopify://shop_images/BANNER6.png",
+            "img2": "shopify://shop_images/DESIGN-BTS-3.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "content_fWRJHi",
+        "content_BdG439",
+        "content_GMbBXR",
+        "content_TXJiHD",
+        "content_M3jBax",
+        "content_Gbh48Q"
+      ],
+      "settings": {}
+    },
+    "new_rich_text_BimVLL": {
+      "type": "new_rich_text",
+      "blocks": {
+        "heading_aXe4ct": {
+          "type": "heading",
+          "settings": {
+            "text_head": "Nos collections"
+          }
+        },
+        "paragraph_AP8PEb": {
+          "type": "paragraph",
+          "settings": {
+            "text_para": "<p>Les collections Misciano incarnent un équilibre parfait entre tradition et modernité, offrant des pièces intemporelles conçues pour sublimer chaque silhouette. Inspirées par l’élégance parisienne et le savoir-faire italien, nos créations allient coupes impeccables, matières nobles et finitions soignées. </p><p>Chaque saison, nous réinterprétons les classiques avec une touche contemporaine, en proposant des vêtements raffinés, à la fois chics et fonctionnels.</p><p>Nos collections se distinguent par leur attention au détail et leur recherche constante d’excellence. Du choix des tissus, comme la soie, le coton ou la laine, jusqu’à la précision des coutures réalisées dans nos ateliers en Toscane, chaque pièce est pensée pour durer et traverser les tendances avec grâce. Nous privilégions des teintes subtiles et harmonieuses, des coupes élégantes et un confort inégalé, afin d’offrir des vêtements adaptés à toutes les occasions.</p><p>Chez Misciano, chaque collection raconte une histoire : celle d’un artisanat d’exception, d’une passion pour la mode et d’un engagement envers une élégance intemporelle.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_aXe4ct",
+        "paragraph_AP8PEb"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "center_mode_slider_RnFRgB": {
+      "type": "center_mode_slider",
+      "blocks": {
+        "slide_AxJ9Hy": {
+          "type": "slide",
+          "settings": {
+            "slide_image": "shopify://shop_images/DRESS_ffd8b894-2098-4ab2-ac0b-7647b153c8a1.jpg",
+            "slide_txt": ""
+          }
+        },
+        "slide_DQAenR": {
+          "type": "slide",
+          "settings": {
+            "slide_image": "shopify://shop_images/NATURE.jpg",
+            "slide_txt": ""
+          }
+        },
+        "slide_dfVaLB": {
+          "type": "slide",
+          "settings": {
+            "slide_image": "shopify://shop_images/SPARK.jpg",
+            "slide_txt": ""
+          }
+        },
+        "slide_NJd6G4": {
+          "type": "slide",
+          "settings": {
+            "slide_image": "shopify://shop_images/SPORT.jpg",
+            "slide_txt": ""
+          }
+        },
+        "slide_3btbpL": {
+          "type": "slide",
+          "settings": {
+            "slide_image": "shopify://shop_images/LACE.jpg",
+            "slide_txt": ""
+          }
+        },
+        "slide_kFefTm": {
+          "type": "slide",
+          "settings": {
+            "slide_image": "shopify://shop_images/DENIM.jpg",
+            "slide_txt": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_AxJ9Hy",
+        "slide_DQAenR",
+        "slide_dfVaLB",
+        "slide_NJd6G4",
+        "slide_3btbpL",
+        "slide_kFefTm"
+      ],
+      "settings": {}
+    },
+    "durabilite_image_overlay_E6KibC": {
+      "type": "durabilite-image-overlay",
+      "settings": {
+        "text_center": false,
+        "image": "shopify://shop_images/TEAM_59cbef7d-e4bb-42fe-9e3d-8210cce42a1a.jpg",
+        "mob_image": "shopify://shop_images/TEAM_MOB.jpg",
+        "heading": "Notre EQUIPE",
+        "content": "<p>Chez Misciano, notre équipe est avant tout une famille unie par une passion commune : l’excellence du design et le respect du savoir-faire artisanal. Composée de stylistes visionnaires, d’artisans hautement qualifiés et de spécialistes du textile, chaque personne joue un rôle clé dans la création de pièces uniques. </p><p>Nos designers, inspirés par l’élégance parisienne et la tradition italienne, imaginent des collections intemporelles et raffinées, tandis que nos ateliers en Toscane donnent vie à ces créations avec une précision et un souci du détail inégalés. </p><p>Ensemble, nous partageons une ambition : offrir des vêtements d’exception, où chaque couture raconte une histoire et où chaque matière reflète notre engagement envers la qualité.</p>",
+        "sub_title": "",
+        "btn_link": ""
+      }
+    },
+    "slider_center_text_LJcaAL": {
+      "type": "slider_center_text",
+      "blocks": {
+        "slide_txt_mKVHJj": {
+          "type": "slide_txt",
+          "settings": {
+            "text_left": "LA PROMESSE MISCINANO",
+            "text_right": "CECI EST NOTRE ENGAGEMENT ET NOTRE RAISON D'ÊTRE",
+            "bg_image": "shopify://shop_images/FABRIC.jpg",
+            "text_head": "LES MATIÈRES",
+            "text_info": "Nous choisissons des tissus nobles, comme la soie, le coton et la laine, pour garantir une douceur incomparable, un tombé impeccable et une durabilité exceptionnelle."
+          }
+        },
+        "slide_txt_PU8DtX": {
+          "type": "slide_txt",
+          "settings": {
+            "text_left": "LA PROMESSE MISCINANO",
+            "text_right": "CECI EST NOTRE ENGAGEMENT ET NOTRE RAISON D'ÊTRE",
+            "bg_image": "shopify://shop_images/STUDIO.jpg",
+            "text_head": "NOTRE ÉQUIPE",
+            "text_info": "Chez Misciano, notre équipe est le reflet de notre passion et de notre engagement pour l’excellence. Composée de designers talentueux, d’artisans expérimentés et de spécialistes du textile, elle œuvre chaque jour pour donner vie à des pièces uniques, alliant élégance et qualité."
+          }
+        },
+        "slide_txt_Wz463H": {
+          "type": "slide_txt",
+          "settings": {
+            "text_left": "LA PROMESSE MISCINANO",
+            "text_right": "CECI EST NOTRE ENGAGEMENT ET NOTRE RAISON D'ÊTRE",
+            "bg_image": "shopify://shop_images/CUSTOMER.jpg",
+            "text_head": "NOS CLIENTS",
+            "text_info": "Exigeants, raffinés et attentifs aux détails, ils partagent notre amour du beau, du bien fait et du savoir-faire artisanal. Chaque pièce Misciano est conçue pour accompagner leur quotidien avec style et confort, en s’adaptant à leur personnalité et à leur mode de vie."
+          }
+        }
+      },
+      "block_order": [
+        "slide_txt_mKVHJj",
+        "slide_txt_PU8DtX",
+        "slide_txt_Wz463H"
+      ],
+      "settings": {
+        "heading": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_zMpzwJ",
+    "new_rich_text_m34Dcn",
+    "image_text_slider_Ur8DkT",
+    "new_rich_text_BimVLL",
+    "center_mode_slider_RnFRgB",
+    "durabilite_image_overlay_E6KibC",
+    "slider_center_text_LJcaAL"
+  ]
+}

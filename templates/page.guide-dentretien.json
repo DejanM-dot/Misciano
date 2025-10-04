@@ -1,0 +1,158 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "care_guide_VgtXKd": {
+      "type": "care-guide",
+      "blocks": {
+        "content_blocks_fWkqz3": {
+          "type": "content-blocks",
+          "settings": {
+            "image": "shopify://shop_images/HANGER_400x_e86f5c3c-6e87-4a4d-96e6-82b467a11576.webp",
+            "img-text": "RESPECTEZ LE",
+            "descp": "<p>Nous vous invitons à prendre soin de votre produit et, si vous souhaitez le retourner, à le réemballer soigneusement dans son conditionnement d’origine. Les articles doivent être renvoyés <strong>dans leur état initial</strong>, sans aucune trace de maquillage, de déodorant ou de parfum, et avec leurs <strong>étiquettes et protections hygiéniques intactes</strong>.</p><p>Tout article ne respectant pas ces conditions ne pourra malheureusement pas être remboursé.</p>",
+            "head": "Quelques conseils",
+            "desc1": "<p>-Fermez la <strong>fermeture éclair</strong> ou les <strong>boutons</strong> pour éviter de déformer votre vêtement.</p><p><br/>-Enfilez votre vêtement <strong>avant d'appliquer du maquillage</strong> pour éviter toute trace.</p><p><br/>-Retirez vos <strong>bijoux</strong> avant de l’enfiler afin d’éviter tout accrochage.</p>"
+          }
+        },
+        "content_blocks_ALJdWq": {
+          "type": "content-blocks",
+          "settings": {
+            "image": "shopify://shop_images/SPARKLE_400x_0606ab3f-a2cc-495d-aa5c-41355fa63d1b.png",
+            "img-text": "CONSEILS POUR LE FUTUR",
+            "descp": "<p>Un produit <strong>Misciano</strong> est l’essence même du luxe et de l’excellence, pensé pour traverser le temps et être aimé toute une vie. Chaque pièce est le fruit d’un <strong>savoir-faire d’exception</strong> et de matières rigoureusement sélectionnées, garantissant une qualité durable.</p><p>Pour préserver son élégance et sa longévité, nous avons créé ce guide d’entretien. En lui apportant le soin qu’il mérite, vous sublimez sa beauté au fil des années et prolongez son cycle de vie.</p>",
+            "head": "Quelques conseils",
+            "desc1": "<p>-Soyez vigilant avec la <strong>crème solaire</strong>, car elle peut laisser des taches sur votre vêtement.</p><p>-Appliquez votre <strong>parfum, shampooing sec et déodorant</strong> avant de vous habiller et laissez-les sécher complètement pour éviter toute trace.</p><p>-Conservez votre vêtement dans un <strong>endroit sec</strong>, à l’abri de la lumière naturelle.</p><p>-Ne le rangez jamais dans un <strong>sac plastique</strong>, afin de préserver sa qualité et sa fraîcheur.</p>"
+          }
+        },
+        "content_blocks_fQetcq": {
+          "type": "content-blocks",
+          "settings": {
+            "image": "shopify://shop_images/WASH_400x_ff9195ec-0a0c-4346-bc09-ab1a421736cd.png",
+            "img-text": "ATTENDEZ AVANT DE LE LAVER",
+            "descp": "<p>Nos articles sont soigneusement sélectionnés pour leur <strong>qualité et leur durabilité</strong>. Afin de prolonger leur éclat et leur tenue, nous vous recommandons un <strong>nettoyage à sec ou un lavage à la main</strong>.</p><p>Entre deux lavages en machine, privilégiez <strong>l’aération et le défroissage à la vapeur</strong> pour préserver les fibres. Évitez le <strong>sèche-linge</strong> ainsi que le <strong>repassage</strong>, qui pourraient altérer la matière.</p><p>Pour un entretien optimal, référez-vous toujours à <strong>l’étiquette de votre article</strong>, qui indique les recommandations adaptées à votre produit.</p>",
+            "head": "Quelques conseils",
+            "desc1": "<p><strong>-Privilégiez un lavage à la main</strong> pour préserver l’intensité des couleurs et la qualité du tissu.</p><p>-Ne repassez votre vêtement <strong>que si nécessaire</strong>, à basse température, ou utilisez un défroissage à la vapeur en le retournant sur l’envers.</p><p>-Si un <strong>lavage en machine</strong> est possible, placez votre article dans un <strong>filet de protection</strong> ou un sac pour éviter toute altération. Utilisez une <strong>lessive spéciale couleurs</strong> et faites sécher votre vêtement dès la fin du cycle.</p><p>-Si le vêtement est <strong>lavable uniquement à la main</strong>, lavez-le <strong>à l’envers et à l’eau froide</strong> pour prolonger sa durée de vie.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "content_blocks_fWkqz3",
+        "content_blocks_ALJdWq",
+        "content_blocks_fQetcq"
+      ],
+      "settings": {
+        "desc": "Un produit Misciano incarne le luxe et l’excellence, conçu pour traverser le temps et être chéri toute une vie. Chaque pièce est fabriquée avec un savoir-faire d’exception et des matières de haute qualité pour vous accompagner durablement. Pour préserver l’élégance et la longévité de votre article, nous avons conçu ce guide d’entretien. En lui offrant le qu’il mérite, vous sublimez sa beauté au fil du temps et prolongez son cycle de vie."
+      }
+    },
+    "take_care_FYajWt": {
+      "type": "take-care",
+      "blocks": {
+        "add_blocks_X9n9VG": {
+          "type": "add-blocks",
+          "settings": {
+            "image": "shopify://shop_images/freepik__closeup-shot-of-a-fabric-covered-in-sequins-the-se__65130.png",
+            "btn-text": "LES SEQUINS",
+            "btm-text": "EN SAVOIR PLUS >",
+            "descp": "<p><strong>Référez-vous toujours à l’étiquette de votre article</strong> pour suivre les instructions d’entretien adaptées.</p><p><strong>Lors de l’enfilage :</strong></p><p><strong>Retirez vos bijoux</strong> pour éviter tout accrochage.</p><p>Manipulez avec soin les <strong>boutons et fermetures éclair</strong> pour préserver la coupe et la tenue du vêtement.</p><p>Évitez de porter <strong>du maquillage</strong> avant d’enfiler votre pièce afin d’éviter toute trace.</p><p><strong>Conseils d’entretien :</strong></p><p>Les <strong>sequins</strong> peuvent se détacher avec le temps, mais votre vêtement conservera son éclat. Manipulez-le avec précaution, aussi bien lors du port que du lavage.</p><p>Pour les articles <strong>lavables uniquement à la main</strong>, <strong>ne les essorez pas</strong>, au risque d’abîmer les sequins.</p><p><strong>Faites sécher à plat</strong> et redonnez-lui sa forme naturelle après lavage.</p>"
+          }
+        },
+        "add_blocks_deWQcW": {
+          "type": "add-blocks",
+          "settings": {
+            "image": "shopify://shop_images/freepik__closeup-shot-of-a-dense-arrangement-of-bright-blue__65129.png",
+            "btn-text": "LES PLUMES",
+            "btm-text": "EN SAVOIR PLUS >",
+            "descp": "<p>Nos articles sont soigneusement sélectionnés pour leur <strong>qualité et leur durabilité</strong>. Afin de préserver leur éclat et prolonger leur durée de vie, nous vous recommandons un <strong>nettoyage à sec ou un lavage à la main</strong>.</p><p><strong>Conseils d'entretien</strong></p><p>Entre deux lavages en machine, privilégiez <strong>l’aération et le défroissage à la vapeur</strong> pour rafraîchir le tissu en douceur. <strong>Évitez le sèche-linge et le repassage</strong>, qui pourraient altérer la matière et compromettre sa tenue.</p>"
+          }
+        },
+        "add_blocks_JRLw3N": {
+          "type": "add-blocks",
+          "settings": {
+            "image": "shopify://shop_images/freepik__closeup-shot-of-a-piece-of-fabric-in-a-beige-color__65131.png",
+            "btn-text": "LES SATINS",
+            "btm-text": "EN SAVOIR PLUS >",
+            "descp": "<p><strong>Pour un entretien optimal, référez-vous toujours à l’étiquette de votre article afin de suivre les instructions adaptées.</strong></p><p><strong>Privilégiez un lavage à la main</strong> pour préserver l’intensité des couleurs et la qualité du tissu. Utilisez une <strong>lessive douce</strong> pour détacher délicatement les taches.</p><p><strong>N’essorez pas</strong> votre vêtement afin d’éviter toute altération de sa structure.</p><p><strong>Faites sécher à plat</strong> pour prévenir toute déformation du tissu.</p><p><strong>Optez pour un défroissage à la vapeur</strong> plutôt qu’un repassage classique afin de préserver la fluidité et l’éclat du tissu.</p><p><strong>Rangez-le sur un cintre</strong> afin qu’il conserve parfaitement sa forme.</p>"
+          }
+        },
+        "add_blocks_bPzJ7G": {
+          "type": "add-blocks",
+          "settings": {
+            "image": "shopify://shop_images/freepik__closeup-shot-of-a-green-velvet-fabric-with-soft-fl__65132.png",
+            "btn-text": "LES VELOURS",
+            "btm-text": "EN SAVOIR PLUS >",
+            "descp": "<p>Référez-vous toujours à l'étiquette qui se trouve sur votre article afin d'avoir des instructions précises relatives à votre article. </p><p><strong>Quand vous l'enfilez: </strong></p><p>-Retirer vos bijoux<br/>-Utilisez correctement les boutons, fermetures éclairs de votre article. <br/>-Evitez de porter du maquillage. </p><p><strong>Conseils d'entretien: </strong></p><p>Placez votre article dans un <strong>filet de lavage</strong> pour le protéger en machine.</p><p>Lavez-le <strong>à l’envers</strong> et avec des couleurs similaires pour préserver son éclat.</p><p><strong>N’essorez pas</strong> afin d’éviter toute altération du tissu.</p><p><strong>Faites sécher à plat</strong> pour conserver sa forme d’origine.</p><p>Repassez-le <strong>à l’envers et à basse température</strong>. Pour un résultat optimal, privilégiez un <strong>défroissage à la vapeur</strong>.</p>"
+          }
+        },
+        "add_blocks_tigbxz": {
+          "type": "add-blocks",
+          "settings": {
+            "image": "shopify://shop_images/freepik__closeup-shot-of-yellow-jersey-fabric-with-draped-f__65133.png",
+            "btn-text": "LES JERSEY",
+            "btm-text": "EN SAVOIR PLUS >",
+            "descp": "<p>Référez-vous toujours à l'étiquette qui se trouve sur votre article afin d'avoir des instructions précises relatives à votre article. </p><p><strong>Quand vous l'enfilez: </strong></p><p>-Retirer vos bijoux<br/>-Utilisez correctement les boutons, fermetures éclairs de votre article. <br/>-Evitez de porter du maquillage. </p><p><strong>Conseils d'entretien: </strong></p><p>Pour préserver votre article et prolonger sa durée de vie, nous vous recommandons de le <strong>laver dans un filet de protection</strong>.</p><p><strong>Lavez-le à l’envers</strong> et avec des couleurs similaires pour conserver son éclat.</p><p><strong>Faites-le sécher à plat</strong> afin d’éviter toute déformation du tissu.</p>"
+          }
+        },
+        "add_blocks_7AyU7m": {
+          "type": "add-blocks",
+          "settings": {
+            "image": "shopify://shop_images/freepik__closeup-shot-of-mesh-with-draped-folds-creating-a-__65134.png",
+            "btn-text": "LES MAILLES",
+            "btm-text": "EN SAVOIR PLUS >",
+            "descp": "<p>Référez-vous toujours à l'étiquette qui se trouve sur votre article afin d'avoir des instructions précises relatives à votre article. </p><p><strong>Quand vous l'enfilez: </strong></p><p>-Retirer vos bijoux<br/>-Utilisez correctement les boutons, fermetures éclairs de votre article. <br/>-Evitez de porter du maquillage. </p><p><strong>Conseils d'entretien: </strong></p><p>En raison de la délicatesse du tissu, les couleurs peuvent déteindre. Nous vous recommandons donc de <strong>laver votre article avant de le porter</strong>.</p><p><strong>Lavez-le à l’envers</strong> et avec des couleurs similaires pour préserver son éclat.</p>"
+          }
+        },
+        "add_blocks_YLiPHx": {
+          "type": "add-blocks",
+          "settings": {
+            "image": "shopify://shop_images/freepik__a-closeup-shot-of-a-dark-fabric-adorned-with-numer__65135.png",
+            "btn-text": "LES CRISTAUX",
+            "btm-text": "EN SAVOIR PLUS >",
+            "descp": "<p>Référez-vous toujours à l'étiquette qui se trouve sur votre article afin d'avoir des instructions précises relatives à votre article. </p><p><strong>Quand vous l'enfilez: </strong></p><p>-Retirer vos bijoux<br/>-Utilisez correctement les boutons, fermetures éclairs de votre article. <br/>-Evitez de porter du maquillage. </p><p><strong>Conseils d'entretien: </strong></p><p>-Pour préserver la durée de vie de votre article, nous vous recommandons de <strong>le laver à la main et à l’envers</strong>.</p><p><strong>-N’essorez pas</strong> les articles lavables uniquement à la main, car cela pourrait endommager les cristaux.</p><p>-Avec le temps, les <strong>cristaux peuvent légèrement perdre en intensité</strong>, mais votre article conservera toute sa brillance. Prenez-en soin, tout en gardant à l’esprit que quelques cristaux peuvent se détacher au fil du temps.</p><p><strong>-Laissez sécher à plat</strong> pour éviter toute déformation.</p>"
+          }
+        },
+        "add_blocks_HUxE4M": {
+          "type": "add-blocks",
+          "settings": {
+            "image": "shopify://shop_images/freepik__closeup-shot-of-a-red-fabric-of-swimsuit-with-a-tw__65137.png",
+            "btn-text": "LES MAILLOTS DE BAIN",
+            "btm-text": "EN SAVOIR PLUS >",
+            "descp": "<p>Référez-vous toujours à l'étiquette qui se trouve sur votre article afin d'avoir des instructions précises relatives à votre article. </p><p><strong>Quand vous l'enfilez: </strong></p><p>-Retirer vos bijoux<br/>-Utilisez correctement les boutons, fermetures éclairs de votre article. <br/>-Evitez de porter du maquillage. </p><p><strong>Conseils d'entretien: </strong></p><p>-Les sequins peuvent se détacher, mais votre vêtement ne perdra pas sa brillance. Prenez-en toujours soin quand vous le portez et au lavage.<br/>-Ne pas essorer les articles qui sont uniquement lavable à la main car cela pourrait abimer le sequin. <br/>-Laissez sécher à plat et refaçonnez le produit. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "add_blocks_X9n9VG",
+        "add_blocks_deWQcW",
+        "add_blocks_JRLw3N",
+        "add_blocks_bPzJ7G",
+        "add_blocks_tigbxz",
+        "add_blocks_7AyU7m",
+        "add_blocks_YLiPHx",
+        "add_blocks_HUxE4M"
+      ],
+      "settings": {
+        "desc": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "care_guide_VgtXKd",
+    "take_care_FYajWt"
+  ]
+}

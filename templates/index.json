@@ -1,0 +1,191 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "mp4_video_7YYirx": {
+      "type": "mp4-video",
+      "settings": {
+        "video": "shopify://files/videos/misciano_welcome.mp4",
+        "mob_video": "shopify://files/videos/copy_4B14D0D4-9DA3-41BD-8296-89B62BD9AEE9.MOV"
+      }
+    },
+    "home_image_hiQVMF": {
+      "type": "home-image",
+      "disabled": true,
+      "settings": {
+        "banner": "shopify://shop_images/WINTER-SALE-STRIP-DESKTOP-FR-BRIDESMAIDS_3000x_2613657e-efaf-4451-b8c9-6239f0d2fe2b.jpg",
+        "mob_banner": "shopify://shop_images/WINTER-SALE-STRIP-MOB-FR-BRIDESMAIDS_650x_bdf2952e-884a-4557-9421-6ff6a278ffa5.jpg",
+        "link": "shopify://collections"
+      }
+    },
+    "home_collections_aTmyyX": {
+      "type": "home-collections",
+      "blocks": {
+        "collection_GcM7jX": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "coll": "invitee-a-un-mariage"
+          }
+        },
+        "collection_pPW9rD": {
+          "type": "collection",
+          "settings": {
+            "coll": "robes-courtes"
+          }
+        },
+        "collection_rQdNzU": {
+          "type": "collection",
+          "settings": {
+            "coll": "robes-de-soiree"
+          }
+        },
+        "collection_77Xghz": {
+          "type": "collection",
+          "settings": {
+            "coll": "robes-longues"
+          }
+        }
+      },
+      "block_order": [
+        "collection_GcM7jX",
+        "collection_pPW9rD",
+        "collection_rQdNzU",
+        "collection_77Xghz"
+      ],
+      "settings": {}
+    },
+    "home_image_HmfQkk": {
+      "type": "home-image",
+      "disabled": true,
+      "settings": {
+        "banner": "shopify://shop_images/banner_bag.jpg",
+        "mob_banner": "shopify://shop_images/DOWNLOAD-APP-MOB_FR_1_650x_bdf40af9-71d4-424b-8420-edd6d870b344.jpg",
+        "link": "shopify://collections"
+      }
+    },
+    "home_collections_xJBTR8": {
+      "type": "home-collections",
+      "blocks": {
+        "collection_j8NBLt": {
+          "type": "collection",
+          "settings": {
+            "coll": "carres-de-soie"
+          }
+        },
+        "collection_T9Crzd": {
+          "type": "collection",
+          "settings": {
+            "coll": "les-robes-blanches"
+          }
+        },
+        "collection_fG9dgX": {
+          "type": "collection",
+          "settings": {
+            "coll": "sportwear"
+          }
+        },
+        "collection_aGWXLY": {
+          "type": "collection",
+          "settings": {
+            "coll": "cachemires",
+            "coll_imgs": "shopify://shop_images/cachemire.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "collection_j8NBLt",
+        "collection_T9Crzd",
+        "collection_fG9dgX",
+        "collection_aGWXLY"
+      ],
+      "settings": {}
+    },
+    "sustainability_timeline_wLBhNF": {
+      "type": "sustainability__timeline",
+      "settings": {}
+    },
+    "1757575817ef464417": {
+      "type": "apps",
+      "blocks": {
+        "whatmore_shoppable_videos_app_block_fkdR6n": {
+          "type": "shopify://apps/whatmore-shoppable-videos/blocks/app-block/20db8a72-315a-4364-8885-64219ee48303",
+          "settings": {
+            "heading": "Notre selection du moment",
+            "template-type": "template-d",
+            "title-font-size": 40,
+            "title-font-size-portrait": 24,
+            "landscape-padding": 40,
+            "top-bottom-padding": 20,
+            "scroll-video-tile-size": 80,
+            "scroll-video-tile-size-portrait": 80,
+            "min-height": 380
+          }
+        }
+      },
+      "block_order": [
+        "whatmore_shoppable_videos_app_block_fkdR6n"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "homepage_heading": {
+      "type": "homepage-heading",
+      "settings": {}
+    },
+    "featured_collection_grid_F3HTKG": {
+      "type": "featured-collection-grid",
+      "disabled": true,
+      "name": "Featured Collection Grid",
+      "settings": {
+        "title": "Our Signature Pieces",
+        "collection": "beachwear",
+        "view_all_link": "",
+        "view_all_label": "View All"
+      }
+    },
+    "rich_text_4THhpa": {
+      "type": "rich-text",
+      "blocks": {
+        "text_Ty6kE7": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Chaque création Misciano traduit une vision de la féminité libre, solaire et intemporelle, portée par des matières nobles et des lignes d’une grande légèreté. Entre confort absolu et raffinement discret, la maison imagine un vestiaire conçu pour accompagner les femmes dans leurs plus beaux moments : une robe fluide en maille douce au bord de la mer, un ensemble drapé pour une soirée d’été ou un kimono de plage en soie effleurant la peau sous le soleil de méditéranée.</p><p>Les collections Misciano expriment une allure naturellement élégante, où la qualité du tombé, la douceur des textures et la fluidité des tissus composent une signature unique. Dans la <a href=\"/collections/robes\" title=\"Robes\">collection de robes Misciano</a>, chaque modèle sublime le mouvement : la <a href=\"/collections/robes-longues\" title=\"Robes longues\">robe longue</a> aux lignes souples, la <a href=\"/collections/robes-courtes\" title=\"Robes courtes\">robe courte</a> légère et féminine ou la robe crochet délicate et ajourée, icône solaire de la maison. Le <a href=\"/collections/beachwear\" title=\"Beachwear\">beachwear Misciano</a> conjugue raffinement et liberté : tuniques aériennes, mailles ajourées et kimonos de plage aux nuances sable et rose poudré, parfaits pour un été chic sur la Riviera.</p><p>Les <a href=\"/collections/ensembles\" title=\"Ensembles\">ensembles fluides Misciano</a> incarnent le confort élégant : top et jupe coordonnés, pantalon fluide et chemise légère, ou combinaison en viscose douce. Les <a href=\"/collections/tops\" title=\"Tops & Hauts femme\">tops </a>et <a href=\"/collections/chemises\" title=\"Chemises\">chemises </a> s’associent avec nos <a href=\"/collections/pantalons\" title=\"Pantalons\">pantalons </a>et <a href=\"/collections/jupes\" title=\"Jupes\">jupes</a> pour créer des silhouettes raffinées et harmonieuses. Les <a href=\"/collections/vestes\" title=\"Vestes\">vestes légères Misciano</a> apportent structure et élégance sans jamais rompre la fluidité du style. Chaque détail reflète un savoir-faire attentif et durable. Les <a href=\"/collections/pulls-cardigans\" title=\"Pulls & Cardigans\">pulls et cardigans</a> en maille douce réchauffent les soirées d’été, tandis que les <a href=\"/collections/accessoires\" title=\"Accessoires\">accessoires Misciano</a> comme les <a href=\"/collections/foulards-et-echarpes\" title=\"Foulards & écharpes\">foulards</a>, <a href=\"/collections/petite-maroquinerie\" title=\"Petite maroquinerie\">sacs </a>ou bijoux , ajoutent une touche de lumière subtile à chaque tenue.</p><p>Misciano défend une approche consciente de la mode: production raisonnée, matières durables et finitions soignées. Choisir Misciano, c’est adopter une <a href=\"/pages/tissus-velaris\" title=\"Tissus Velaris\">mode responsable</a> et apaisée, un art de vivre méditerranéen où la beauté se conjugue avec sérénité. Misciano Paris, c’est une maison française où la lumière, la matière et la féminité s’unissent pour créer des vêtements d’une douceur éternelle — un luxe fluide, sincère et intemporel.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_Ty6kE7"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "mp4_video_7YYirx",
+    "home_image_hiQVMF",
+    "home_collections_aTmyyX",
+    "home_image_HmfQkk",
+    "home_collections_xJBTR8",
+    "sustainability_timeline_wLBhNF",
+    "1757575817ef464417",
+    "homepage_heading",
+    "featured_collection_grid_F3HTKG",
+    "rich_text_4THhpa"
+  ]
+}

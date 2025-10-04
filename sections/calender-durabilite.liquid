@@ -1,0 +1,317 @@
+<div class="sustainability__timeline">
+  <div class="sustainability__timeline__wrapper">
+    <div class="sustainability__timeline__title">
+      <span>{{ section.settings['main-head_top'] }}</span>
+    </div>
+    <ul class="sustainability__timeline__list" id="my-carousel">
+      <li id="draggable-carousel"></li>
+      {% for block in section.blocks %}
+        <li class="sustainability__timeline__item" {{ block.shopify_attributes }}>
+          <div class="sustainability__timeline__item__content">
+            <div class="sustainability__timeline__item__title">
+              <div class="sustainability__timeline__item__title__year">{{ block.settings.add_year }}</div>
+              <div class="sustainability__timeline__item__title__month">{{ block.settings.add_Month }}</div>
+            </div>
+            <div class="sustainability__timeline__item__horizontal"></div>
+            <div class="sustainability__timeline__item__vertical"></div>
+            <div class="sustainability__timeline__item__description">
+              <p class="sust-timeline-desc">{{ block.settings.calendor_Description }}</p>
+            </div>
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Calender Timeline",
+  "settings": [
+    {
+      "type": "text",
+      "id": "main-head_top",
+      "label": "Top Heading Title"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "timeline_item",
+      "name": "Timeline Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "add_year",
+          "label": "Year"
+        },
+        {
+          "type": "text",
+          "id": "add_Month",
+          "label": "Month"
+        },
+        {
+          "type": "text",
+          "id": "calendor_Description",
+          "label": "Description"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Calender Timeline",
+      "blocks": [
+        {
+          "type": "timeline_item"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+
+<style>
+    .sustainability__timeline {
+      display: block;
+      min-height: 500px;
+      background-color: #f2ede9;
+      padding: 40px 0;
+  }
+  .sustainability__timeline__wrapper {
+      position: relative;
+  }
+
+  .sustainability__timeline__title {
+      position: relative;
+      text-align: center;
+      height: auto;
+      width: 100%;
+      margin: auto;
+      padding-bottom: 0px;
+  }
+  .sustainability__timeline , .sustainability__timeline .sustainability__timeline__item__title__month {
+      color: #000;
+      display: block;
+      position: relative;
+      line-height: 60px;
+    /* font-family: FreightBigProMedium-Regular; */
+      font-size: 72px;
+      /* font-weight: 400; */
+        text-transform: uppercase;
+      user-select: none;
+  }
+  .sustainability__timeline__list {
+      position: relative;
+      padding: 0;
+      font-size: 0px;
+      cursor: pointer;
+      white-space: nowrap;
+      scroll-behavior: smooth;
+      overflow-x: auto;
+      -ms-overflow-style: none;
+      overflow: -moz-scrollbars-none;
+  }
+    .sustainability__timeline__list::-webkit-scrollbar {
+      display: none;
+  }
+
+  .sustainability__timeline__item {
+      position: relative;
+      height: 100%;
+      width: 33.3333333333vw;
+      display: inline-block;
+      vertical-align: top;
+  }
+
+
+  .sustainability__timeline__item {
+      position: relative;
+      height: 100%;
+      width: 33.3333333333vw;
+      display: inline-block;
+      vertical-align: top;
+  }
+
+  .sustainability__timeline__item__content {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+  }
+   .sustainability__timeline__item:nth-of-type(2n) .sustainability__timeline__item__content {
+      flex-direction: column;
+  }
+  .sustainability__timeline__item__title {
+      display: flex;
+      align-items: flex-start;
+      flex-direction: column;
+      position: relative;
+      text-align: center;
+      margin: auto;
+      line-height: 0;
+      white-space: normal;
+      height: 330px;
+      padding: 20px;
+  }
+  .sustainability__timeline__item:nth-of-type(2n) .sustainability__timeline__item__title {
+      align-items: flex-end;
+      flex-direction: column-reverse;
+  }
+ .sustainability__timeline__item__title .sustainability__timeline__item__title__year{
+      color: #000;
+      display: block;
+      font-size: 20px;
+      letter-spacing: 5px;
+      position: relative;
+      padding: 0;
+      margin: 0 auto;
+  }
+    .sustainability__timeline h1, .sustainability__timeline span, .sustainability__timeline .sustainability__timeline__item__title__month {
+      /* font-family: FreightBigProMedium-Regular; */
+      font-family: var(--font-heading-family), var(--font-body-family), sans-serif;
+      font-size: 72px;
+      /* font-weight: 400; */
+      line-height: 65px;
+      text-transform: uppercase;
+      user-select: none;
+  }
+
+  .sustainability__timeline span, .sustainability__timeline .sustainability__timeline__item__title__month {
+      color: #000;
+      display: block;
+      position: relative;
+      line-height: 60px;
+      margin: 0;
+  }
+  .sustainability__timeline .sustainability__timeline__item__title__month {
+      color: #000;
+      display: block;
+      position: relative;
+      line-height: 60px;
+      margin: 10px 0;
+  }
+  .sustainability__timeline__item__horizontal {
+      display: block !important;
+      height: 1px;
+      width: 100%;
+      background-color: #000;
+  }
+  .sustainability__timeline__item__vertical {
+      display: block !important;
+      height: 80px;
+      width: 1px;
+      background-color: #000;
+  }
+  .sustainability__timeline__item__description {
+      display: flex;
+      align-items: flex-end;
+      position: relative;
+      text-align: center;
+      margin: auto;
+      padding: 20px;
+      height: 250px;
+      max-width: 500px;
+      line-height: 0;
+      overflow-wrap: break-word;
+      white-space: normal;
+  }
+  .sustainability__timeline__item:nth-of-type(2n) .sustainability__timeline__item__description {
+      align-items: flex-start;
+  }
+  .sustainability .sustainability__timeline__item__title__year, .sustainability h5, .sustainability p {
+    font-family: var(--font-heading-family), var(--font-body-family), sans-serif;
+      /* font-family: brandon-grotesque,sans-serif; */
+      font-size: 16px;
+      /* font-weight: 400; */
+      line-height: 22px;
+      padding: 10px;
+      user-select: none;
+  }
+  .sustainability__timeline__item:nth-of-type(odd) .sustainability__timeline__item__content {
+      flex-direction: column-reverse;
+  }
+  li.sustainability__timeline__item .sustainability__timeline__item__title__year {
+      font-family: var(--font-heading-family), var(--font-body-family), sans-serif;
+      margin: 10px auto;
+  }
+  .sustainability__timeline__item__description p {
+      margin: 0px;
+  }
+  .sustainability__timeline__title {
+      padding-left: 15px;
+      padding-right: 15px;
+  }
+  @media only screen and (max-width: 767px){
+    .sustainability__timeline__item{
+      width: 76.333333vw;
+    }
+    .sustainability__timeline h1, .sustainability__timeline .sustainability__timeline__item__title__month, .sustainability__timeline span{
+      font-family: var(--font-heading-family), var(--font-body-family), sans-serif;
+      font-size: 36px;
+      line-height: normal;
+    }
+    .sustainability__timeline__list,
+    .sustainability__timeline{
+          padding: 20px 0;
+    }
+  .sustainability__timeline span{
+      font-family: var(--font-heading-family), var(--font-body-family), sans-serif;
+      font-size: 30px;
+      line-height: normal;
+    }
+
+  }
+  .sustainability__timeline__item {font-family: var(--font-heading-family), var(--font-body-family), sans-serif; font-size: 15px; font-weight: 500; color: #121212;}
+  .sustainability__timeline__item__description { line-height: normal; }
+
+</style>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const carousel = document.getElementById("my-carousel");
+      let isDown = false;
+      let startX;
+      let scrollLeft;
+
+      carousel.addEventListener("mousedown", (e) => {
+          isDown = true;
+          startX = e.pageX - carousel.offsetLeft;
+          scrollLeft = carousel.scrollLeft;
+          carousel.style.cursor = "grabbing";
+      });
+
+      carousel.addEventListener("mouseleave", () => {
+          isDown = false;
+          carousel.style.cursor = "grab";
+      });
+
+      carousel.addEventListener("mouseup", () => {
+          isDown = false;
+          carousel.style.cursor = "grab";
+      });
+
+      carousel.addEventListener("mousemove", (e) => {
+          if (!isDown) return;
+          e.preventDefault();
+          const x = e.pageX - carousel.offsetLeft;
+          const walk = (x - startX) * 2; // Adjust scroll sensitivity
+          carousel.scrollLeft = scrollLeft - walk;
+      });
+
+      carousel.addEventListener("touchstart", (e) => {
+          isDown = true;
+          startX = e.touches[0].pageX - carousel.offsetLeft;
+          scrollLeft = carousel.scrollLeft;
+      });
+
+      carousel.addEventListener("touchend", () => {
+          isDown = false;
+      });
+
+      carousel.addEventListener("touchmove", (e) => {
+          if (!isDown) return;
+          const x = e.touches[0].pageX - carousel.offsetLeft;
+          const walk = (x - startX) * 2;
+          carousel.scrollLeft = scrollLeft - walk;
+      });
+  });
+</script>

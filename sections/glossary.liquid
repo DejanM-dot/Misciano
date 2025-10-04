@@ -1,0 +1,463 @@
+{{ 'section-main-page.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+{%- endstyle -%}
+
+<style>
+  html {
+    scroll-behavior: smooth;
+  }
+  h2[id] {
+    scroll-margin-top: calc(var(--annbar-height) + var(--header-height) + var(--toolbar-height));
+  }
+  :root {
+    --ink: #0e0e0e;
+    --muted: #6b7280;
+    --bg: #faf9f7;
+    --card: #ffffff;
+    --line: #e9e7e4;
+    --accent: #d8c6b5;
+    /* doré sable Misciano */
+    --accent-ink: #3c2f26;
+    --radius: 16px;
+    --shadow: 0 10px 28px rgba(0, 0, 0, 0.06);
+  }
+
+  .relative {
+    position: relative;
+  }
+  .wrap {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+  }
+
+  /* Header */
+  .hero {
+    padding: 56px 18px 32px;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+    line-height: 1.15;
+    margin: 0 0 12px;
+    font-weight: 800;
+    letter-spacing: 0.2px;
+  }
+
+  .hero p {
+    max-width: 780px;
+    margin: 0 auto;
+    color: var(--muted);
+    font-size: 18px;
+  }
+
+  /* Search + Alphabet */
+  .toolbar {
+    position: sticky;
+    top: calc(var(--annbar-height) + var(--header-height));
+    background: linear-gradient(#fff, rgba(255, 255, 255, 0.85));
+    backdrop-filter: saturate(140%) blur(6px);
+    z-index: 5;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .toolbar-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 14px 20px;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .search {
+    flex: 1;
+    min-width: 260px;
+    position: relative;
+  }
+
+  .search input {
+    width: 100%;
+    appearance: none;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 12px 44px 12px 16px;
+    font-size: 15px;
+    background: #fff;
+  }
+
+  .search svg {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.6;
+  }
+
+  .alphabet {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .alphabet a,
+  .alphabet span {
+    display: inline-block;
+    min-width: 28px;
+    text-align: center;
+    padding: 6px 8px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 13px;
+    text-decoration: none;
+    color: #334155;
+    border: 1px solid transparent;
+  }
+
+  .alphabet a:hover {
+    border-color: var(--accent);
+    background: #fff;
+  }
+
+  .alphabet .off {
+    opacity: 0.35;
+  }
+
+  /* Sections */
+  .letter {
+    margin: 40px 0 12px;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+
+  .dl {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    border-top: 1px solid var(--line);
+  }
+
+  .dl:first-child {
+    border-top: none;
+  }
+
+  @media (max-width: 900px) {
+    .dl {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  .term {
+    padding: 18px 22px;
+    border-left: 6px solid transparent;
+    font-weight: 700;
+  }
+
+  .term a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(216, 198, 181, 0.5);
+  }
+
+  .def {
+    padding: 18px 22px;
+    color: #1f2937;
+  }
+
+  .def p {
+    margin: 0;
+  }
+
+  .dl:hover .term {
+    border-left-color: var(--accent);
+    background: linear-gradient(90deg, rgba(216, 198, 181, 0.08), transparent);
+  }
+
+  /* Chips (synonymes / longue traîne) */
+  .chips {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .chip {
+    font-size: 12px;
+    color: #374151;
+    background: #f4f1ee;
+    border: 1px solid #eadfd4;
+    border-radius: 999px;
+    padding: 4px 10px;
+  }
+
+  /* Back to top */
+  .backtop {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    background: var(--accent);
+    color: var(--accent-ink);
+    border: none;
+    border-radius: 999px;
+    padding: 10px 14px;
+    z-index: 99;
+    font-weight: 700;
+    box-shadow: var(--shadow);
+    cursor: pointer;
+  }
+
+  .backtop:hover {
+    filter: brightness(0.97);
+  }
+</style>
+
+{% comment %}
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const backtop = document.getElementById('backtop');
+      if (backtop) {
+        backtop.addEventListener('click', () => {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+    });
+  </script>
+{% endcomment %}
+
+<div class="--narrow section-{{ section.id }}-padding gd relative">
+  <div class="rte{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}">
+    {{ page.content }}
+    {% comment %}
+      <div class="wrap">
+        {% render 'glossary-a' %}
+        {% render 'glossary-b' %}
+        {% render 'glossary-c' %}
+        {% render 'glossary-d' %}
+        {% render 'glossary-e' %}
+        {% render 'glossary-f' %}
+        {% render 'glossary-g' %}
+        {% render 'glossary-h' %}
+        {% render 'glossary-i' %}
+        {% render 'glossary-j' %}
+        {% render 'glossary-k' %}
+        {% render 'glossary-l' %}
+        {% render 'glossary-m' %}
+        {% render 'glossary-n' %}
+        {% render 'glossary-o' %}
+        {% render 'glossary-p' %}
+        {% render 'glossary-q' %}
+        {% render 'glossary-r' %}
+        {% render 'glossary-s' %}
+        {% render 'glossary-t' %}
+        {% render 'glossary-u' %}
+        {% render 'glossary-v' %}
+        {% render 'glossary-w' %}
+        {% render 'glossary-x' %}
+        {% render 'glossary-y' %}
+        {% render 'glossary-z' %}
+      </div>
+    {% endcomment %}
+    <div class="wrap">
+
+      <h2 id="A" class="letter">A</h2>
+      <section class="card" data-letter="A">
+        {{ page.metafields.custom.glossary_a1 | raw }}
+        {{ page.metafields.custom.glossary_a2 | raw }}
+        {{ page.metafields.custom.glossary_a3 | raw }}
+      </section>
+      <h2 id="B" class="letter">B</h2>
+      <section class="card" data-letter="B">
+        {{ page.metafields.custom.glossary_b1 | raw }}
+        {{ page.metafields.custom.glossary_b2 | raw }}
+      </section>
+
+      {% assign glossary_keys = 'c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z' | split: ',' %}
+
+      {% for key in glossary_keys %}
+        {% assign handle = "glossary_" | append: key %}
+        {% assign metafield = page.metafields.custom[handle] %}
+        {% if metafield != blank %}
+          {{ metafield | raw }}
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+  <!-- Back to top -->
+  <button
+    aria-label="Revenir en haut"
+    id="backtop"
+    class="backtop"
+    onclick="window.scrollTo({ top: 0, behavior: 'smooth' });"
+  >
+    ↑
+  </button>
+</div>
+
+<script>
+  function updateToolbarHeight() {
+    const toolbar = document.querySelector(".toolbar");
+    if (toolbar) {
+      const height = toolbar.offsetHeight + "px";
+      document.documentElement.style.setProperty("--toolbar-height", height);
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded", updateToolbarHeight);
+  window.addEventListener("resize", updateToolbarHeight);
+
+  const toolbar = document.querySelector(".toolbar");
+  if (toolbar && "ResizeObserver" in window) {
+    const observer = new ResizeObserver(updateToolbarHeight);
+    observer.observe(toolbar);
+  }
+
+  const q = document.getElementById('q');
+  const blocks = Array.from(document.querySelectorAll('.card .dl'));
+  const letters = Array.from(document.querySelectorAll('.letter'));
+  const sections = Array.from(document.querySelectorAll('.card[data-letter]'));
+  const alphabetLinks = Array.from(document.querySelectorAll('.alphabet a, .alphabet span'));
+
+  q.addEventListener('input', (e) => {
+    const v = e.target.value.trim().toLowerCase();
+    
+    if (v === '') {
+      blocks.forEach((row) => {
+        row.style.display = 'grid';
+      });
+      sections.forEach((section) => {
+        section.style.display = 'block';
+      });
+      letters.forEach((letter) => {
+        letter.style.display = 'block';
+      });
+      alphabetLinks.forEach((link) => {
+        link.style.display = 'inline-block';
+      });
+      return;
+    }
+    
+    blocks.forEach((row) => {
+      const txt = row.innerText.toLowerCase();
+      row.style.display = txt.includes(v) ? 'grid' : 'none';
+    });
+
+    sections.forEach((section) => {
+      const letter = section.getAttribute('data-letter');
+      const letterHeader = document.getElementById(letter);
+      
+      const sectionRows = section.querySelectorAll('.dl');
+      const visibleRows = Array.from(sectionRows).filter(row => {
+        return row.style.display !== 'none';
+      });
+      const hasVisibleContent = visibleRows.length > 0;
+
+      if (letterHeader) {
+        letterHeader.style.display = hasVisibleContent ? 'block' : 'none';
+      }
+      section.style.display = hasVisibleContent ? 'block' : 'none';
+
+      const alphabetLink = alphabetLinks.find(link => 
+        link.textContent.trim().toUpperCase() === letter?.toUpperCase() ||
+        link.getAttribute('href') === `#${letter}`
+      );
+      if (alphabetLink) {
+        alphabetLink.style.display = hasVisibleContent ? 'inline-block' : 'none';
+      }
+    });
+  });
+
+  {% comment %} document.querySelectorAll('.alphabet a').forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault(); // stop default jump
+
+      const targetId = this.getAttribute('href').substring(1);
+      const targetElement = document.getElementById(targetId);
+
+      if (targetElement) {
+        const elementPosition = targetElement.getBoundingClientRect().top + window.pageYOffset;
+        const offset = 200; // pixels from top
+
+        window.scrollTo({
+          top: elementPosition - offset,
+          behavior: 'smooth'
+        });
+      }
+    });
+  }); {% endcomment %}
+</script>
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTermSet",
+    "name": "Glossaire Misciano",
+    "description": "Lexique A-Z de la mode et des tissus par Misciano.",
+    "hasDefinedTerm": [
+      { "@type": "DefinedTerm", "name": "Maille", "url": "https://misciano.com/collections/mailles" },
+      { "@type": "DefinedTerm", "name": "Crochet", "url": "https://misciano.com/collections/crochet" },
+      { "@type": "DefinedTerm", "name": "Jacquard", "url": "https://misciano.com/collections/jacquard" }
+    ]
+  }
+</script>
+
+{% schema %}
+{
+  "name": "Glossary Page",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ],
+  "presets": [
+    {
+      "name": "Glossary Page"
+    }
+  ]
+}
+{% endschema %}

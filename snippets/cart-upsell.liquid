@@ -1,0 +1,99 @@
+<!-- Upsell -->
+<div class="upsell_drawer">
+  <p class="upsell_heading">As-tu oublié quelque chose ?</p>
+  <div class="cart-drawer__collection_upsell">
+    <div class="collection_upsell_list">
+      {% assign collection = collections.all %}
+      {% for product in collection.products limit: 10 %}
+        <div class="upsell-grid" data-collectionname="{{ product.collections.first.handle }}">
+          <div class="media_upsell">
+            <img src="{{ product.featured_image | img_url:'medium' }}" loading="lazy">
+          </div>
+          <div class="upsell_information">
+            <div class="caption-with-letter-spacing light vendor_info">
+              <font style="vertical-align: inherit;"
+                ><font style="vertical-align: inherit;">{{ product.vendor }}</font></font
+              >
+            </div>
+            <span class="card__heading h5">
+              <a href="{{ product.url }}" class="full-unstyled-link">
+                {{ product.title }}
+              </a>
+            </span>
+            <div class="price-upsell">{{ product.price | money }}</div>
+
+            <!--
+              <div class="collection_upsell_button responsive_upsell_button">
+                <div class="lsp_options">
+                  {% if product.variants.size > 1 %}
+
+                  {% endif %}
+                  <button
+                    id="Collection_addtocard"
+                    newid="{{ product.first_available_variant.id }}"
+                    class="
+                      product_size
+                      {% if product.metafields.custom.free_product != blank %}add_cart_product{% endif %}
+                    "
+                  >
+                    <span class="quick-view-open" data-product-url="{{ product.url }}">QUICK ADD TO BAG</span>
+                  </button>
+
+
+                </div>
+              </div>
+            -->
+            <div class="collection_add_to_cart">
+              <div class="inner_add_coll">
+                <button
+                  id="quickadd-submit"
+                  type="submit"
+                  class="quick-add__submit show_cart_button_custom {% if product.has_only_default_variant %}not_contain_variants{% else %}contain_variants{% endif %}"
+                  data-id-variant="{{ product.selected_or_first_available_variant.id }}"
+                >
+                  <span class="quickstart-button-inner">{{ 'products.product.add_to_cart' | t }}</span>
+                </button>
+                <div class="variant-checkboxes">
+                  <div>
+                    {% for variant in product.variants %}
+                      <label
+                        for="option-{{ forloop.index }}"
+                        class="{% if variant.available %}variant-available{% else %}variant-unavailable{% endif %}"
+                        data-id-variant="{{ variant.id }}"
+                      >
+                        <input
+                          type="radio"
+                          id="option-{{ forloop.index }}"
+                          name="options"
+                          value="{{ variant.title }}"
+                          data-id-variant="{{ variant.id }}"
+                        >
+                        {{ variant.title }}
+                        {% unless forloop.last -%}
+                          <span>|</span>
+                        {%- endunless %}
+                      </label>
+                    {% endfor %}
+                  </div>
+                </div>
+              </div>
+
+              <div class="wishlist-button-bar">
+                <button
+                  aria-label="Add to Wishlist"
+                  data-with-epi="true"
+                  class="swym-button swym-add-to-wishlist-view-product product_{{product.id}}"
+                  data-swaction="addToWishlist"
+                  data-product-id="{{product.id | json}}"
+                  data-variant-id="{{product.variants[0].id}}"
+                  data-product-url="{{ shop.url }}/products/{{ product.handle }}"
+                ></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+<!-- End Upsell -->

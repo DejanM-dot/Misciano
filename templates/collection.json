@@ -1,0 +1,164 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "settings": {
+        "show_collection_description": false,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "sub_collections_CRXynC": {
+      "type": "sub-collections",
+      "blocks": {
+        "collection_AezQyf": {
+          "type": "collection",
+          "settings": {
+            "coll": "combinaisons"
+          }
+        },
+        "collection_LUXtVE": {
+          "type": "collection",
+          "settings": {
+            "coll": "les-robes-blanches"
+          }
+        },
+        "collection_rYBrQq": {
+          "type": "collection",
+          "settings": {
+            "coll": "robes-noires"
+          }
+        },
+        "collection_WpajBe": {
+          "type": "collection",
+          "settings": {
+            "coll": "robes-longues"
+          }
+        },
+        "collection_qFcB3m": {
+          "type": "collection",
+          "settings": {
+            "coll": "tops"
+          }
+        }
+      },
+      "block_order": [
+        "collection_AezQyf",
+        "collection_LUXtVE",
+        "collection_rYBrQq",
+        "collection_WpajBe",
+        "collection_qFcB3m"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "blocks": {
+        "collection_WM8DJH": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "coll": "combinaisons"
+          }
+        },
+        "collection_gJAhaD": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "coll": "les-robes-blanches"
+          }
+        },
+        "collection_ma6y9y": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "coll": "robes-noires"
+          }
+        },
+        "collection_Tdm4LX": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "coll": "robes-longues"
+          }
+        },
+        "collection_pegcrx": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "coll": "tops"
+          }
+        }
+      },
+      "block_order": [
+        "collection_WM8DJH",
+        "collection_gJAhaD",
+        "collection_ma6y9y",
+        "collection_Tdm4LX",
+        "collection_pegcrx"
+      ],
+      "settings": {
+        "products_per_page": 24,
+        "columns_desktop": 5,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "drawer",
+        "enable_sorting": true,
+        "columns_mobile": "2",
+        "padding_top": 16,
+        "padding_bottom": 36
+      }
+    },
+    "dynamic_text_wrapper_rMLhdR": {
+      "type": "dynamic-text-wrapper",
+      "name": "t:sections.dynamic-text-wrapper.presets.name",
+      "settings": {}
+    },
+    "17575754866acdf49c": {
+      "type": "apps",
+      "blocks": {
+        "whatmore_shoppable_videos_app_block_collections_PbfxyH": {
+          "type": "shopify://apps/whatmore-shoppable-videos/blocks/app-block-collections/20db8a72-315a-4364-8885-64219ee48303",
+          "disabled": true,
+          "settings": {
+            "collectionHeading": "W",
+            "template-type": "template-collections-b",
+            "tile-size": 60,
+            "tile-size-portrait": 60,
+            "min-height": 250,
+            "collectionId": "0"
+          }
+        }
+      },
+      "block_order": [
+        "whatmore_shoppable_videos_app_block_collections_PbfxyH"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "sub_collections_CRXynC",
+    "product-grid",
+    "dynamic_text_wrapper_rMLhdR",
+    "17575754866acdf49c"
+  ]
+}

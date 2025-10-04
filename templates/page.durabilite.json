@@ -1,0 +1,331 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_K4M98X": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_t9rWTi": {
+          "type": "heading",
+          "settings": {
+            "heading": "QUALIT<strong>É</strong>",
+            "heading_size": "hxxl"
+          }
+        }
+      },
+      "block_order": [
+        "heading_t9rWTi"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-ea86ad35-7073-4b41-9989-58dc08f8af79",
+        "full_width": true,
+        "padding_top": 80,
+        "padding_bottom": 52
+      }
+    },
+    "text_with_heading_qncPMy": {
+      "type": "text-with-heading",
+      "settings": {
+        "heading": "L'engagement MISCINANO",
+        "content": "<p>Chez Misciano, la qualité est bien plus qu’un engagement, c’est une véritable philosophie. Chaque création que nous concevons est le fruit d’un savoir-faire artisanal d’exception. Nous sélectionnons avec soin des matières premières nobles et raffinées, garantissant des produits à la fois élégants, durables et intemporels.</p><p>Notre exigence s’exprime à chaque étape de la fabrication, où précision et souci du détail sont les maîtres-mots. Nous mettons un point d'honneur à offrir à nos clients des pièces qui allient confort, esthétique et excellence, pour une expérience unique et authentique.</p><p>Parce que vous méritez ce qu’il y a de mieux, nous restons à l’écoute de vos attentes et veillons à vous proposer des produits qui incarnent toute la passion et l’exigence de Misciano.</p>"
+      }
+    },
+    "durabilite_image_overlay_QnQ4Dn": {
+      "type": "durabilite-image-overlay",
+      "settings": {
+        "text_center": false,
+        "image": "shopify://shop_images/STORY1.jpg",
+        "mob_image": "shopify://shop_images/STORY2.jpg",
+        "heading": "",
+        "content": "<p>« Nous avons imaginé Misciano comme une marque qui célèbre chaque personne à travers l’élégance, l’authenticité et le savoir-faire. </p><p>Nous avons ressenti le besoin de proposer un luxe accessible, où la qualité des matières et l’excellence des coupes se conjuguent avec une vision moderne et inclusive. </p><p>Misciano incarne cette ambition : offrir des créations uniques, intemporelles et conçues avec une attention minutieuse aux détails, tout en maîtrisant chaque étape, de la conception à la livraison. Au-delà du produit, nous nous engageons à valoriser les talents et à bâtir des relations solides avec nos partenaires, nos artisans et notre communauté. </p><p>Nous savons que la perfection est un idéal en constante évolution, mais nous avançons avec conviction pour bâtir un avenir plus responsable, où notre passion se traduit par un impact positif sur nos clients, notre environnement et ceux qui donnent vie à Misciano.\"<br/><br/>- L'équipe Misciano</p>",
+        "sub_title": "",
+        "btn_link": ""
+      }
+    },
+    "durabilite_mail_to_UnE8Hw": {
+      "type": "durabilite-mail-to",
+      "settings": {
+        "heading": "VOTRE AVIS COMPTE",
+        "content": "<p>Chez Misciano, nous croyons en un luxe qui traverse le temps et qui évolue avec vous. Nous sommes à l’écoute de vos suggestions et de vos idées pour créer une mode durable, alliant savoir-faire, qualité et responsabilité. <br/>Partagez avec nous votre vision afin que, ensemble, nous construisions un avenir où le luxe allie harmonieusement raffinement et durabilité.</p>",
+        "btnText": "FAITES NOUS PART DE VOS OPINIONS",
+        "btnLink": "mailto:contact@misciano.com"
+      }
+    },
+    "durabilite_image_block_a3VWYH": {
+      "type": "durabilite-image-block",
+      "blocks": {
+        "content_UXpbar": {
+          "type": "content",
+          "settings": {
+            "blk_img": "shopify://shop_images/BOX.jpg",
+            "title": "NOS PRODUITS",
+            "cnt": "Nous créons des pièces d’exception, conçues pour être chéries et durer toute une vie.",
+            "sub_title": "EN SAVOIR PLUS",
+            "popup_cnt": "<p>Chez Misciano, chaque pièce est conçue avec une exigence absolue de qualité et un savoir-faire d’exception, afin d’être chérie et transmise au fil du temps. Nous croyons en une mode durable et responsable, où chaque création est pensée pour durer.</p><p>Notre engagement va au-delà de la simple conception : nous encourageons une consommation plus réfléchie en proposant des conseils d’entretien respectueux de l’environnement et des solutions pour prolonger la vie de nos produits. Grâce à des pratiques de réparation, de restauration et de circularité, nous veillons à ce que la grande majorité de nos pièces puissent être revendues ou revalorisées.</p><p>Pour limiter notre impact environnemental, nous mettons également en place des procédés innovants, comme le rafraîchissement des articles grâce à un traitement à l’ozone, leur redonnant une seconde jeunesse. </p><p>Chez Misciano, nous façonnons un luxe durable, où chaque pièce raconte une histoire et continue de vivre bien au-delà des tendances.</p>"
+          }
+        },
+        "content_WEJttk": {
+          "type": "content",
+          "settings": {
+            "blk_img": "shopify://shop_images/PLANETE.jpg",
+            "title": "NOTRE PLANETE",
+            "cnt": "Nous concevons chaque pièce avec soin et exigence, en privilégiant une production maîtrisée et responsable, loin de la surproduction.",
+            "sub_title": "EN SAVOIR PLUS",
+            "popup_cnt": "<p>Chez Misciano, nous nous engageons à réduire notre impact environnemental en privilégiant des matériaux durables et responsables. Nos étiquettes et emballages contiennent au moins 50 % de matériaux certifiés recyclés ou issus de sources éthiques, garantissant une approche plus respectueuse de la planète. Nos sacs d’expédition, conçus à partir de matériaux circulaires, sont réutilisables et recyclables, limitant ainsi la production de plastique neuf et la pollution.</p><p>Nous proposons des options de livraison à faible impact. Dans une démarche continue d’amélioration, nous mesurons notre empreinte carbone et mettons en place des actions concrètes pour réduire nos émissions de CO₂ à chaque étape de nos opérations.</p><p>Nous avons également adopté la facturation sans papier, économisant plus de 800 000 feuilles de papier – soit l’équivalent d’une tonne ou de 70 à 80 arbres. Chez Misciano, chaque détail compte pour construire un avenir plus durable, sans compromis sur l’excellence et l’élégance.</p>"
+          }
+        },
+        "content_e4XG3k": {
+          "type": "content",
+          "settings": {
+            "blk_img": "shopify://shop_images/TEAM_28f3a83d-e118-4b91-bf4f-6935d23453f2.jpg",
+            "title": "NOTRE ÉQUIPE",
+            "cnt": "Nous sommes fiers de notre équipe exceptionnelle et de nos clients passionnés, qui incarnent et partagent notre vision avec enthousiasme.",
+            "sub_title": "EN SAVOIR PLUS",
+            "popup_cnt": "<p>Chez Misciano, nous sommes fiers de notre équipe talentueuse et de nos clients fidèles qui partagent notre vision, notre exigence et notre passion. Nous croyons en la valorisation des talents et en l’autonomisation des individus à travers nos créations et notre organisation.</p><p>Fondée sur des valeurs d’inclusion et de diversité, Misciano s’engage à créer un environnement de travail épanouissant, où chaque collaborateur a l’opportunité de grandir et d’évoluer. Nous offrons des avantages complets favorisant le bien-être mental, physique et financier de nos employés, tout en encourageant leur développement personnel grâce à un accompagnement sur mesure.</p><p>L’inclusivité est au cœur de tout ce que nous faisons, de la conception de nos collections à l’accessibilité de notre site web. Nos collections de vêtements sont reconnues à l’international.</p><p>Chez Misciano, nous croyons en une mode qui va au-delà de l’esthétique : une mode qui rassemble, valorise et célèbre la singularité de chacun.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "content_UXpbar",
+        "content_WEJttk",
+        "content_e4XG3k"
+      ],
+      "settings": {}
+    },
+    "durabilite_image_overlay_VwdGqi": {
+      "type": "durabilite-image-overlay",
+      "disabled": true,
+      "settings": {
+        "text_center": true,
+        "image": "shopify://shop_images/SUSTAINABILITY-IMAGE-PRE-LOVED_0eda2fd2-e256-41ce-a4ac-065127f96410.jpg",
+        "mob_image": "shopify://shop_images/SUSTAINABILITY-IMAGE_PRE-LOVED.jpg",
+        "heading": "PRE-AIME",
+        "content": "",
+        "sub_title": "EN SAVOIR PLUS",
+        "btn_link": ""
+      }
+    },
+    "durabilite_progress_kQbUbt": {
+      "type": "durabilite-progress",
+      "blocks": {
+        "content_eRKtdg": {
+          "type": "content",
+          "settings": {
+            "count": "100",
+            "cnt": "Nos emballages sont conçus dans une démarche écoresponsable et contiennent au minimum 60 % de matériaux recyclés. Nous nous engageons à réduire notre empreinte environnementale en privilégiant des solutions durables qui limitent l’utilisation de ressources vierges tout en garantissant une protection optimale de nos produits."
+          }
+        },
+        "content_g7WyG3": {
+          "type": "content",
+          "settings": {
+            "count": "95",
+            "cnt": "La totalité de notre chaîne d’approvisionnement est rigoureusement cartographiée, nous permettant une traçabilité complète à chaque étape du processus de production. Cette transparence garantit le respect de nos standards élevés en matière de qualité, d’éthique et de durabilité, tout en assurant une meilleure gestion des ressources."
+          }
+        },
+        "content_HQpcNP": {
+          "type": "content",
+          "settings": {
+            "count": "95",
+            "cnt": "La majorité de nos fournisseurs affichent d'excellents résultats en matière d’audit social et partagent notre engagement pour une production responsable. Ils s’impliquent activement dans la lutte contre le gaspillage et privilégient l’utilisation de matériaux naturels, garantissant ainsi des pratiques respectueuses de l’environnement et des personnes."
+          }
+        },
+        "content_qdtqRp": {
+          "type": "content",
+          "settings": {
+            "count": "100",
+            "cnt": "Notre priorité est d’offrir une expérience irréprochable à chacun de nos clients. Nous nous engageons à atteindre un niveau de satisfaction de 100 % en proposant des produits d’exception, un service client attentif et des solutions adaptées à chaque besoin. Votre confiance est au cœur de notre engagement, et nous mettons tout en œuvre pour la mériter jour après jour."
+          }
+        }
+      },
+      "block_order": [
+        "content_eRKtdg",
+        "content_g7WyG3",
+        "content_HQpcNP",
+        "content_qdtqRp"
+      ],
+      "settings": {
+        "heading": "NOTRE ENGAGEMENT"
+      }
+    },
+    "calender_durabilite_eUGbxh": {
+      "type": "calender-durabilite",
+      "blocks": {
+        "timeline_item_UjHCLN": {
+          "type": "timeline_item",
+          "settings": {
+            "add_year": "2010",
+            "add_Month": "Janvier",
+            "calendor_Description": "Naissance de Misciano, avec la volonté de proposer un luxe authentique et accessible, alliant savoir-faire italien et qualité exceptionnelle"
+          }
+        },
+        "timeline_item_wKVdym": {
+          "type": "timeline_item",
+          "settings": {
+            "add_year": "2015",
+            "add_Month": "FéVRIER",
+            "calendor_Description": "Lancement de notre première collection, mettant en avant des matières nobles et des designs intemporels 100% made in Italy"
+          }
+        },
+        "timeline_item_7pwUDk": {
+          "type": "timeline_item",
+          "settings": {
+            "add_year": "2018",
+            "add_Month": "AOUT",
+            "calendor_Description": "Introduction de nos pratiques de réparation et de restauration pour prolonger la durée de vie de nos produits."
+          }
+        },
+        "timeline_item_dqhTYd": {
+          "type": "timeline_item",
+          "settings": {
+            "add_year": "2020",
+            "add_Month": "JUIN",
+            "calendor_Description": "Mise en place de notre engagement en faveur de la durabilité, en intégrant des matériaux recyclés et responsables dans nos créations."
+          }
+        },
+        "timeline_item_UxHmgC": {
+          "type": "timeline_item",
+          "settings": {
+            "add_year": "2023",
+            "add_Month": "JUILLET",
+            "calendor_Description": "Développement de nos emballages écoresponsables, contenant au moins 60 % de matériaux recyclés."
+          }
+        },
+        "timeline_item_8iDXqn": {
+          "type": "timeline_item",
+          "settings": {
+            "add_year": "2023",
+            "add_Month": "NOVEMBRE",
+            "calendor_Description": "Adoption de la facturation sans papier, économisant plus de 800 000 feuilles de papier et réduisant considérablement notre empreinte environnementale."
+          }
+        },
+        "timeline_item_CaRNkq": {
+          "type": "timeline_item",
+          "settings": {
+            "add_year": "2024",
+            "add_Month": "FEVRIER",
+            "calendor_Description": "Lancement de notre fabrication de soies et cachemires 100 % made in Italy, garantissant une qualité inégalée et une production locale respectueuse du savoir-faire artisanal."
+          }
+        },
+        "timeline_item_ALy7qJ": {
+          "type": "timeline_item",
+          "settings": {
+            "add_year": "2025",
+            "add_Month": "AUJOURD'HUI",
+            "calendor_Description": "Misciano continue d’innover avec des collections toujours plus responsables et un engagement renforcé envers la transparence et la traçabilité de notre chaîne d’approvisionnement."
+          }
+        },
+        "timeline_item_RHMNd9": {
+          "type": "timeline_item",
+          "disabled": true,
+          "settings": {
+            "add_year": "2024",
+            "add_Month": "JANVIER",
+            "calendor_Description": "Partenariat avec BOOMBA, marque de vêtements éthiques et abordables offrant des opportunités et de la croissance aux communautés locales."
+          }
+        },
+        "timeline_item_X3Mtb4": {
+          "type": "timeline_item",
+          "disabled": true,
+          "settings": {
+            "add_year": "2024",
+            "add_Month": "MARS",
+            "calendor_Description": "Nous avons établi un partenariat avec DHL dans le cadre de leur initiative « GoGreen Plus » pour réduire les émissions de carbone liées à nos expéditions internationales."
+          }
+        },
+        "timeline_item_iR7Mce": {
+          "type": "timeline_item",
+          "disabled": true,
+          "settings": {
+            "add_year": "2024",
+            "add_Month": "Mai",
+            "calendor_Description": "Nous avons lancé notre premier programme de sensibilisation à la santé mentale au siège, comprenant des séances de Pilates, des massages, des sessions de libre accès et bien plus encore, afin de mieux prendre soin de nous-mêmes et des autres."
+          }
+        },
+        "timeline_item_rbU4WC": {
+          "type": "timeline_item",
+          "disabled": true,
+          "settings": {
+            "add_year": "2024",
+            "add_Month": "Juin",
+            "calendor_Description": "DPD a rapporté que près de 33% de nos livraisons au Royaume-Uni ont été effectuées de manière plus respectueuse de l'environnement au cours du premier trimestre."
+          }
+        },
+        "timeline_item_dGDJwK": {
+          "type": "timeline_item",
+          "disabled": true,
+          "settings": {
+            "add_year": "2024",
+            "add_Month": "Juillet",
+            "calendor_Description": "Introduction de la formation aux premiers secours en santé mentale au sein de la marque ; nous avons désormais 7 employés qualifiés dans notre siège à Manchester et 2 autres dans notre entrepôt. Lancement de notre page Depop, ce qui nous a permis d’économiser 8 710 kg d’émissions de gaz à effet de serre."
+          }
+        },
+        "timeline_item_Edej8U": {
+          "type": "timeline_item",
+          "disabled": true,
+          "settings": {
+            "add_year": "2024",
+            "add_Month": "Aout",
+            "calendor_Description": "Partenariat avec des sources désignées pour les étiquettes et emballages dans tous les territoires d’approvisionnement. Nous pouvons désormais suivre et tracer chaque pourcentage de notre consommation de plastique."
+          }
+        },
+        "timeline_item_fGJXJM": {
+          "type": "timeline_item",
+          "disabled": true,
+          "settings": {
+            "add_year": "2024",
+            "add_Month": "Septembre",
+            "calendor_Description": "DPD a rapporté la livraison de 20 019 colis, permettant d’économiser plus de 5 525 kg de CO2 (premier, deuxième et troisième trimestres). Royal Mail a rapporté 515 008 colis livrés, ce qui a permis d’économiser plus de 112 tonnes de CO2 (premier, deuxième et troisième trimestres). Nous avons atteint 7 000 unités vendues via Depop au cours des trois premiers mois, économisant près de 30 tonnes d’eau potable."
+          }
+        }
+      },
+      "block_order": [
+        "timeline_item_UjHCLN",
+        "timeline_item_wKVdym",
+        "timeline_item_7pwUDk",
+        "timeline_item_dqhTYd",
+        "timeline_item_UxHmgC",
+        "timeline_item_8iDXqn",
+        "timeline_item_CaRNkq",
+        "timeline_item_ALy7qJ",
+        "timeline_item_RHMNd9",
+        "timeline_item_X3Mtb4",
+        "timeline_item_iR7Mce",
+        "timeline_item_rbU4WC",
+        "timeline_item_dGDJwK",
+        "timeline_item_Edej8U",
+        "timeline_item_fGJXJM"
+      ],
+      "settings": {
+        "main-head_top": "NOTRE PARCOURS"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_K4M98X",
+    "text_with_heading_qncPMy",
+    "durabilite_image_overlay_QnQ4Dn",
+    "durabilite_mail_to_UnE8Hw",
+    "durabilite_image_block_a3VWYH",
+    "durabilite_image_overlay_VwdGqi",
+    "durabilite_progress_kQbUbt",
+    "calender_durabilite_eUGbxh"
+  ]
+}

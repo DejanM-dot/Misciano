@@ -1,0 +1,90 @@
+<section class="sustainability__img-block">
+  <div class="sustainability__img-block__container">
+    {% for block in section.blocks %}
+      <div class="sustainability__img-block__item">
+        {% if block.settings.blk_img != blank %}
+          <img
+            src="{{ block.settings.blk_img | img_url:'master' }}"
+            class="sustainability__img-block__item__img"
+            loading="lazy"
+          >
+        {% endif %}
+        <div class="sustainability__img-block__item__container">
+          <div class="sustainability__img-block__item__text-wrapper">
+            {% if block.settings.title != blank %}
+              <h2>{{ block.settings.title }}</h2>
+            {% endif %}
+            {% if block.settings.cnt != blank %}
+              <p>{{ block.settings.cnt }}</p>
+            {% endif %}
+            {% if block.settings.sub_title != blank %}
+              <span>{{ block.settings.sub_title }} &gt;</span>
+            {% endif %}
+          </div>
+        </div>
+        {% if block.settings.popup_cnt != blank %}
+          <div class="sustainability__img-block__container__overlay">
+            <div class="sustainability__img-block__container__overlay__content">
+              <div class="sustainability__img-block__container__overlay__close">
+                <img
+                  src="//clubllondon.fr/cdn/shop/t/213/assets/icon-close.svg?v=111873067824451626101680599573"
+                  width="15"
+                >
+              </div>
+              <div class="sustainability__img-block__container__overlay__paragraph">
+                {{ block.settings.popup_cnt }}
+              </div>
+            </div>
+          </div>
+        {% endif %}
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Durabilite image block",
+  "class": "durabilite-image-block",
+  "settings": [
+  ],
+   "blocks": [
+    {
+      "type": "content",
+      "name": "content",
+      "settings": [
+       {
+         "type":"image_picker",
+         "id":"blk_img",
+         "label":"Image"
+       },
+        {
+          "type":"text",
+          "id":"title",
+          "label":"Title"
+        },
+        {
+          "type":"textarea",
+          "id":"cnt",
+          "label":"Content"
+        },
+        {
+          "type":"text",
+          "id":"sub_title",
+          "label":"Sub title"
+        },
+        {
+          "type":"richtext",
+          "id":"popup_cnt",
+          "label":"Popup content"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Durabilite image block"
+    }
+  ]
+}
+{% endschema %}

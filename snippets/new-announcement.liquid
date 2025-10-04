@@ -1,0 +1,19 @@
+<style>
+  .ann-msg{
+    color: {{section.settings.txt_clr}};
+  }
+</style>
+<div
+  class="custom-announcement"
+  style="background-color:{{ section.settings.back_clr }}; color:{{ section.settings.back_clr }};"
+>
+  {% if section.settings.announcement_1 != blank %}
+    <div class="ann-msg">{{ section.settings.announcement_1 }}</div>
+  {% endif %}
+  {% if section.settings.announcement_2 != blank %}
+    <div class="ann-msg">{{ section.settings.announcement_2 }}</div>
+  {% endif %}
+  {% if section.settings.announcement_3 != blank %}
+    <div class="ann-msg">{{ section.settings.announcement_3 }}</div>
+  {% endif %}
+</div>

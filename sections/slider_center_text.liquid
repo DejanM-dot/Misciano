@@ -1,0 +1,212 @@
+<style>
+  .slide_background_image {
+      width: 100%;
+      height: 1000px;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+  }
+    .slide_header {
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+  }
+    .text_left {
+      /* font-family: 'FreightBigProMedium-Regular'; */
+      font-size: 46px;
+      /* font-weight: 400; */
+      line-height: 48px;
+      padding: 10px 0;
+      user-select: none;
+      color: #fff;
+  }
+    .text_right {
+      /* font-family: '"Domine", serif'; */
+      font-size: 16px;
+      /* font-weight: 400; */
+      line-height: 22px;
+      padding: 10px 0;
+      user-select: none;
+      color: #fff;
+  }
+    .slide_info_para {
+      font-size: 25px;
+      /* font-weight: 400; */
+      line-height: 28px;
+      padding: 10px 0;
+      user-select: none;
+      color: #fff;
+      /* font-family: '"Domine", serif'; */
+  }
+    .slide_container_wrapper .slick-prev, .slide_container_wrapper .slick-next {
+      color: #fff;
+  }
+    .slide_container_wrapper button.slick-prev.slick-arrow {
+      left: 0px;
+  }
+    .slide_container_wrapper button.slick-next.slick-arrow {
+      right: 0px;
+  }
+    .slide_content_wrapper {
+      position: relative;
+      width: 100%;
+      height: 100%;
+  }
+    .slide_content_inner {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+  }
+    .slide_information {
+      max-width: 400px;
+      width: 100%;
+      margin: 0px auto;
+      border-radius: 50%;
+      height: 400px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+  }
+    .slide_info_head {
+      /* font-family: freight-big-pro; */
+      font-size: 46px;
+      /* font-weight: 400; */
+      line-height: 48px;
+      padding: 10px 0;
+      user-select: none;
+      color: #fff;
+  }
+    .circle_svg {
+      color: #fff;
+      width: 650px;
+      height: 650px;
+      padding-bottom: 650px;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      overflow: hidden;
+      z-index: 2;
+  }
+    .slide_container ul.slick-dots {
+      bottom: 15px;
+  }
+</style>
+<div class="slide_container_wrapper">
+  <div class="brand-campaign__title">
+    {{ section.settings.heading }}
+  </div>
+  <div class="slide_container">
+    {% for block in section.blocks %}
+      <div class="slide_content">
+        <div
+          class="slide_background_image"
+          style="background-image:url('{{ block.settings.bg_image|img_url:'master' }}');"
+        >
+          <div class="slide_content_wrapper">
+            <div class="slide_header">
+              <div class="text_left">{{ block.settings.text_left }}</div>
+              <div class="text_right">{{ block.settings.text_right }}</div>
+            </div>
+            <div class="slide_content_inner">
+              <div class="slide_information">
+                <div class="slide_info_wrapper">
+                  <div class="circle_svg">
+                    <svg data-trans="1.6" viewBox="0 0 120 120" style="visibility: inherit; opacity: 1;">
+                      <circle cx="60" cy="60" r="54" fill="none" stroke="#fff" stroke-width="0.3039" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0,1.0066"></circle>
+                      <circle id="percentage_slider" cx="60" cy="60" r="54" fill="none" stroke="#fff" stroke-width="0.5039" stroke-dasharray="339.292" stroke-dashoffset="301.44" style="stroke-dashoffset: 339.292px;"></circle>
+                    </svg>
+                  </div>
+                  <div class="slide_info_head">{{ block.settings.text_head }}</div>
+                  <div class="slide_info_para">{{ block.settings.text_info }}</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Slider Text",
+  "settings": [
+    {
+      "type":"richtext",
+      "id":"heading",
+      "label":"Content"
+    }
+  ],
+  "blocks": [
+    {
+      "type":"slide_txt",
+      "name":"Slide Content",
+      "settings": [
+        {
+          "type":"text",
+          "id":"text_left",
+          "label": "Text Left"
+        },
+        {
+          "type":"text",
+          "id":"text_right",
+          "label": "Text Right"
+        },
+        {
+          "type":"image_picker",
+          "id":"bg_image",
+          "label":"Background Image"
+        },
+        {
+          "type": "text",
+          "id":"text_head",
+          "label":"Text Head"
+        },
+        {
+          "type":"text",
+          "id":"text_info",
+          "label":"Text Info"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Slider Text"
+    }
+  ]
+}
+{% endschema %}
+{% javascript %}
+    $('.slide_container').slick({
+  infinite: true,
+  slidesToShow: 1,
+  slidesToScroll: 1,
+  speed: 1000, 
+  cssEase: 'cubic-bezier(0.25, 1, 0.5, 1)', 
+  swipeToSlide: true, 
+  touchThreshold: 10, 
+  waitForAnimate: false, 
+  arrows: true,
+  dots:true,
+      fade: true,
+  prevArrow: `<button class="slick-prev" aria-label="Previous">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </button>`,
+  nextArrow: `<button class="slick-next" aria-label="Next">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>`,
+});
+{% endjavascript %}

@@ -1,0 +1,282 @@
+<div class="contact-cont">
+  <div class="main-desc">
+    <p>{{ section.settings.desc }}</p>
+  </div>
+  <div class="flex-cont">
+    <div class="left-block">
+      <span>{{ section.settings.h1 }}</span>
+      <p>{{ section.settings.desc1 }}</p>
+      <div class="contact-links">
+         {% for block in section.blocks %}
+        <div class="l1">
+          <a href="{{ block.settings.btn-url }}">{{ block.settings.btn-text }}</a>
+        </div>
+           {% endfor %}
+      </div>
+        <span>{{ section.settings.h2 }}</span>
+      <p>{{ section.settings.desc2 }} </p>
+      {% if section.settings.b1 != blank %}
+   <div class="contact-page__btn ">
+                            <a href="{{ section.settings.u1 }}">{{ section.settings.b1 }}</a>
+                        </div>
+      {% endif %}
+    </div>
+      <div class="left-block2">
+      <span>{{ section.settings.h3 }}</span>
+      <p>{{ section.settings.desc3 }} </p>
+        {% if section.settings.b2 != blank %}
+      <div class="contact-page__btn ">
+                            <a href="{{ section.settings.u2 }}">{{ section.settings.b2 }}</a>
+                        </div>
+           {% endif %}
+        {% if section.settings.b3 != blank %}
+        <div class="contact-page__btn ">
+                            <a href="{{ section.settings.u3 }}">{{ section.settings.b3 }}</a>
+                        </div>
+           {% endif %}
+    </div>
+    </div>
+</div>
+<style>
+ .contact-cont{
+   width:100%;
+   max-width:1200px;
+   margin:0 auto;
+ }
+  .contact-cont .main-desc p {
+   /* font-family: "Domine", serif; */
+    font-size: 16px;
+    /* font-weight: 400; */
+    line-height: 17px;
+    padding: 10px;
+    user-select: none;
+   text-align:center;
+    margin:0;
+}
+  .flex-cont{
+    width:100%;
+    display:flex;
+    gap:40px;
+    padding:10px;
+  }
+  .flex-cont .left-block span{
+    /* font-family: "Domine", serif; */
+    font-family: var(--font-heading-family), var(--font-body-family), sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 24px;
+    padding: 20px 20px 10px 10px;
+    color: #333;
+  }
+    .flex-cont .left-block2 span{
+    font-family: var(--font-heading-family), var(--font-body-family), sans-serif;
+    /* font-family: "Domine", serif; */
+    text-transform: capitalize;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 24px;
+    padding: 20px 20px 10px 10px;
+     color: #333;
+  }
+ .flex-cont .left-block , .flex-cont .left-block2{
+    width:48%;
+  }
+  .flex-cont .left-block2 p , .flex-cont .left-block p{
+    /* font-family: "Domine", serif; */
+    font-size: 16px;
+    /* font-weight: 400; */
+    line-height: 18px;
+    padding: 10px;
+  }
+  .flex-cont .left-block .contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+  .flex-cont .left-block .contact-links .l1{
+        text-decoration: underline;
+    text-underline-offset: 3px;
+    padding: 0 10px 0px;
+    border: none;
+  }
+  .flex-cont .left-block .contact-links .l1 a{
+    text-decoration: none;
+    color: #000;
+    /* font-family: "Domine", serif; */
+    font-size: 16px;
+    /* font-weight: 400; */
+    line-height: 16px;
+    padding: 10px 10px 10px 0;
+  }
+ .flex-cont .left-block .contact-page__btn {
+    width: auto;
+    height: auto;
+    border: 1px #000 solid;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 18px;
+    margin: 10px;
+}
+  .flex-cont .left-block2 .contact-page__btn {
+    width: auto;
+    height: auto;
+    border: 1px #000 solid;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 18px;
+    margin: 10px;
+}
+  .flex-cont .left-block .contact-page__btn a {
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #000;
+    text-decoration:none;
+      
+}
+    .flex-cont .left-block2 .contact-page__btn a {
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #000;
+    text-decoration:none;
+}
+  @media screen and (max-width: 1300px){
+     .contact-cont{
+ padding:0 40px;
+ }
+  }
+   @media screen and (max-width: 768px){
+     .flex-cont{
+       flex-direction:column;
+     }
+      .flex-cont .left-block , .flex-cont .left-block2{
+    width:100%;
+  }
+      .contact-cont{
+ padding:0 20px;
+ }
+     .flex-cont .left-block2 span{
+      text-transform: capitalize;
+           padding: 0px 20px 10px 10px;
+     }
+     .contact-cont .main-desc p{
+       font-size:12px;
+       line-height:12px;
+     }
+     .flex-cont .left-block span ,  .flex-cont .left-block2 span{
+      text-transform: capitalize;
+       font-size:14px;
+       line-height:14px;
+     }
+     .flex-cont .left-block2 p, .flex-cont .left-block p{
+        font-size:12px;
+       line-height:12px;
+     }
+     .page-nous-contacter .gd{
+       padding: 30px 20px 12px !important;
+     }
+   .flex-cont .left-block2 span {
+    text-transform: capitalize;
+margin-top:-5px;
+    }
+   }
+</style>
+{% schema %}
+  {
+    "name": "contact-us",
+    "settings": [
+      {
+      "type": "text",
+      "id": "desc",
+      "label": "add main content"
+    },
+        {
+      "type": "text",
+      "id": "h1",
+      "label": "add heading1"
+    },
+        {
+      "type": "textarea",
+      "id": "desc1",
+      "label": "add description1"
+    },
+        {
+      "type": "text",
+      "id": "h2",
+      "label": "add heading2"
+    },
+        {
+      "type": "textarea",
+      "id": "desc2",
+      "label": "add description2"
+    },
+       {
+      "type": "text",
+      "id": "h3",
+      "label": "add heading2"
+    },
+        {
+      "type": "textarea",
+      "id": "desc3",
+      "label": "add description2"
+    },
+      {
+          "type": "text",
+          "id": "b1",
+          "label": "add button1 text"
+        },
+        {
+          "type": "url",
+          "id": "u1",
+          "label": "add botton1 url"
+        },
+       {
+          "type": "text",
+          "id": "b2",
+          "label": "add button2 text"
+        },
+        {
+          "type": "url",
+          "id": "u2",
+          "label": "add botton2 url"
+        },
+       {
+          "type": "text",
+          "id": "b3",
+          "label": "add button3 text"
+        },
+        {
+          "type": "url",
+          "id": "u3",
+          "label": "add botton3 url"
+        },
+       ],
+       "blocks": [
+    {
+      "type": "link-blocks",
+      "name": "add link Blocks",
+      "settings": [
+        {
+          "type": "text",
+          "id": "btn-text",
+          "label": "add button text"
+        },
+        {
+          "type": "url",
+          "id": "btn-url",
+          "label": "add botton url"
+        },
+       
+         
+      ]
+    }
+ 
+    ],
+     "presets": [
+    {
+      "name": "contact-us"
+    }
+  ]
+  }
+{% endschema %}

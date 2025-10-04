@@ -1,0 +1,208 @@
+<style>
+        .image_slider_conatiner {
+          padding: 50px 0px;
+      }
+      .image_slider_container {
+        position: relative;
+        width: 100%;
+        max-width: 1440px;
+        margin: 0 auto;
+        overflow: hidden;
+        padding: 30px 0;
+      }
+      .image_slider {
+        display: flex;
+        gap: 50px;
+        justify-content: center;
+        align-items: center;
+      }
+      .image_slide {
+        position: relative;
+        flex: 0 0 auto;
+        transition: transform 0.4s ease-in-out, opacity 0.4s ease-in-out;
+        opacity: 0.7;
+      }
+      .slick-center .image_slide {
+        transform: scale(1.15);
+        opacity: 1;
+      }
+      .image_media {
+          position: relative;
+          width: 100%;
+          height: 100%;
+          overflow: hidden;
+          box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+          background: #fff;
+          padding: 20px;
+      }
+      /* .slick-slide.slick-cloned.slick-active  .image_media{
+        position: relative;
+          width: 340px;
+          height: 480px;
+          overflow: hidden;
+          box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+          background: #fff;
+          margin: 20px;
+      } */
+      .image_media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .image_content span {
+        display: block;
+      }
+      .slick-prev, .slick-next {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #000;
+        width:80px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        z-index: 2;
+      }
+      .slick-prev:hover, .slick-next:hover, .slick-next:focus, .slick-prev:hover{
+        color:#000;
+      }
+
+      .slick-next:before, .slick-prev:before{
+        display:none;
+      }
+        button.slick-prev.slick-arrow {
+          left: 50px;
+      }
+        button.slick-next.slick-arrow {
+          right: 70px;
+      }
+        .slick-prev svg, .slick-next svg {
+          width: 80px;
+          height: 80px;
+          stroke-width: 1;
+      }
+        /* .slick-slide.slick-cloned .image_media {
+          width: 340px;
+          height: 420px;
+          margin: 50px 0px;
+      } */
+        .slick-dots li{
+          margin:0px 0px;
+        }
+      .slick-dots li button:before {
+          font-size: 0px;
+          background: #000;
+          border-radius: 50%;
+          width: 8px;
+          height: 8px;
+          margin: 0px;
+          opacity: 0.2;
+        top:6px;
+        left:6px;
+      }
+        .image_slider_conatiner ul.slick-dots {
+          bottom: -35px;
+      }
+      @media (max-width: 768px) {
+        .image_media {
+          width: 100%;
+          height: 100%;
+          margin: 0;
+        }
+    .image_slide{
+      opacity:1;
+    }
+        .image_slider_conatiner .slick-prev, .image_slider_conatiner .slick-next {
+                  width: 70px;
+          height: 70px;
+          color: #fff !important;
+        }
+        .image_slider_conatiner button.slick-prev.slick-arrow{
+          left: 0;
+        }
+        .image_slider_conatiner button.slick-next.slick-arrow {
+      right: 0;
+  }
+      }
+</style>
+<div class="image_slider_conatiner">
+  <div class="image_slider">
+    {% for block in section.blocks %}
+      <div class="image_slide">
+        <div class="image_media">
+          <img src="{{ block.settings.slide_image |img_url:'master' }}">
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Image Slider Center",
+  "settings": [
+
+  ],
+  "blocks": [
+    {
+      "type":"slide",
+      "name":"Slide",
+      "settings": [
+        {
+          "type":"image_picker",
+          "id": "slide_image",
+          "label": "Image"
+        },
+        {
+          "type":"richtext",
+          "id":"slide_txt",
+          "label": "Heading"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Image Slider Center"
+    }
+  ]
+}
+{% endschema %}
+{% javascript %}
+$('.image_slider').slick({
+  centerMode: true,
+  centerPadding: '100px',
+  infinite: true,
+  slidesToShow: 3,
+  slidesToScroll: 1,
+  speed: 800, 
+  cssEase: 'cubic-bezier(0.25, 1, 0.5, 1)', 
+  swipeToSlide: true, 
+  touchThreshold: 10, 
+  waitForAnimate: false, 
+  arrows: true,
+  dots:true,
+  prevArrow: `<button class="slick-prev" aria-label="Previous">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </button>`,
+  nextArrow: `<button class="slick-next" aria-label="Next">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>`,
+   responsive: [ 
+    {
+      breakpoint: 768,
+      settings: {
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        centerMode: false
+      }
+    } 
+  ]
+});
+{% endjavascript %}

@@ -1,0 +1,131 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement-bar-0": {
+          "type": "announcement",
+          "settings": {
+            "text": "Bienvenue chez Misciano",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement-bar-0"
+      ],
+      "settings": {
+        "new_anouncement": true,
+        "back_clr": "#121212",
+        "txt_clr": "#ffffff",
+        "announcement_1": "<p>Livraison rapide & sécurisée</p>",
+        "announcement_2": "<p>Livraison gratuite en France dès 99€</p>",
+        "announcement_3": "<p>Retours faciles</p>",
+        "color_scheme": "scheme-1",
+        "show_line_separator": true,
+        "show_social": false,
+        "auto_rotate": true,
+        "change_slides_speed": 5,
+        "enable_country_selector": false,
+        "enable_language_selector": false
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "market_popup_PnixjE": {
+          "type": "market-popup",
+          "disabled": true,
+          "settings": {
+            "cntry_name_1": "FR",
+            "flag_1": "shopify://shop_images/flag-fr.jpg",
+            "mt_link_1": "https://misciano.com",
+            "cntry_name_2": "IT",
+            "flag_2": "shopify://shop_images/download_1.png",
+            "mt_link_2": "https://misciano.com/en",
+            "cntry_name_3": "EU",
+            "flag_3": "shopify://shop_images/de.png",
+            "mt_link_3": "https://misciano.com/de",
+            "cntry_name_4": "",
+            "mt_link_4": "",
+            "cntry_name_5": "",
+            "mt_link_5": "",
+            "cntry_name_6": "",
+            "mt_link_6": ""
+          }
+        },
+        "mega_menu_content_tkffAh": {
+          "type": "mega-menu-content",
+          "settings": {
+            "slide_menu": false,
+            "blk_title": "occasion",
+            "menu1": "footer",
+            "menu2": "",
+            "mega_img1": "shopify://shop_images/WB_CL131058005-WaverlyWhiteRacer-NeckSleevelessSkaterMiniDress9__1-Feb15_10_04_43_1200x_000c1be8-2c36-453b-99ca-9f7661176138.jpg",
+            "img_link1": "",
+            "mega_img2": "shopify://shop_images/WB_CL131058005-WaverlyWhiteRacer-NeckSleevelessSkaterMiniDress5__4-Feb15_10_04_43_1200x_39e64cf3-6d86-4c8e-af0e-28acd4c22193.jpg",
+            "img_link2": "",
+            "img_link3": "",
+            "img_link4": "",
+            "img_link5": "",
+            "img_link6": ""
+          }
+        },
+        "mega_menu_content_9D9X6A": {
+          "type": "mega-menu-content",
+          "settings": {
+            "slide_menu": false,
+            "blk_title": "robes",
+            "menu1": "footer-2",
+            "menu2": "footer-1",
+            "img_link1": "",
+            "img_link2": "",
+            "img_link3": "",
+            "img_link4": "",
+            "img_link5": "",
+            "img_link6": ""
+          }
+        }
+      },
+      "block_order": [
+        "market_popup_PnixjE",
+        "mega_menu_content_tkffAh",
+        "mega_menu_content_9D9X6A"
+      ],
+      "settings": {
+        "header_transparent": true,
+        "enable_mega": false,
+        "sing_up": "",
+        "logo_position": "top-center",
+        "menu": "no-mega-menu",
+        "menu_type_desktop": "dropdown",
+        "sticky_header_type": "on-scroll-up",
+        "show_line_separator": true,
+        "color_scheme": "scheme-1",
+        "menu_color_scheme": "scheme-1",
+        "enable_country_selector": true,
+        "enable_language_selector": false,
+        "enable_customer_avatar": true,
+        "mobile_logo_position": "center",
+        "margin_bottom": 0,
+        "padding_top": 20,
+        "padding_bottom": 20
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "header"
+  ]
+}

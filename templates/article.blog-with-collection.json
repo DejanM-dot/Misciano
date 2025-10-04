@@ -1,0 +1,109 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-article",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "blog_show_date": true,
+            "blog_show_author": false
+          }
+        },
+        "featured_image": {
+          "type": "featured_image",
+          "settings": {
+            "image_height": "adapt"
+          }
+        },
+        "content": {
+          "type": "content",
+          "settings": {}
+        },
+        "share": {
+          "type": "share",
+          "disabled": true,
+          "settings": {
+            "share_label": "Share"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "featured_image",
+        "content",
+        "share"
+      ],
+      "settings": {}
+    },
+    "new_custom_blogs_8Q8fQT": {
+      "type": "new-custom-blogs",
+      "blocks": {
+        "content_block_3ipATH": {
+          "type": "content_block",
+          "settings": {
+            "image": "shopify://shop_images/dress-black-misicano-elegant.png",
+            "category": "robe longue",
+            "heading": "égégance et simplicité",
+            "description": "Quand la simplicité rencontre le raffinement, cela donne naissance à une pièce iconique : la robe longue noire Misciano à col bénitier plongeant. Confectionnée avec des matières de haute qualité, cette création incarne l’essence même de l’élégance contemporaine. Une silhouette sculptée, un col envoûtantLe détail qui capte tous les regards ? Son col bénitier plongeant, délicatement drapé, qui révèle le décolleté avec subtilité. Il offre une allure sensuelle, sans jamais tomber dans l’excès. Sa coupe fluide épouse les courbes sans les contraindre, créant un mouvement élégant à chaque pas.Le noir, éternel allié de la féminitéNoire, cette robe devient un incontournable du vestiaire chic. Polyvalente, elle se porte aussi bien lors d’un dîner d’été en terrasse qu’à une soirée plus formelle. Il suffit de l’accessoiriser avec des bijoux dorés ou argentés pour la faire briller, ou de rester minimaliste pour une élégance naturelle."
+          }
+        },
+        "content_block_633cpa": {
+          "type": "content_block",
+          "settings": {
+            "image": "shopify://shop_images/a-captivating-full-shot-features-a-fairskinned-his__44998.png",
+            "category": "la robe sequin asymétrique",
+            "heading": "Brillez de mille feux",
+            "description": "Quand la nuit tombe, certaines robes savent capturer la lumière comme nulle autre. Cette création signée Misciano en est l’exemple parfait. Véritable ode à la féminité affirmée, cette robe noire asymétrique à sequins incarne le glamour contemporain dans toute sa splendeur. Ornée de sequins noirs subtilement brillants, cette robe sublime chaque mouvement avec un effet scintillant irrésistible. Son col bénitier souple apporte une touche de sensualité tout en douceur, tandis que la coupe asymétrique dévoile la jambe avec audace et raffinement."
+          }
+        },
+        "content_block_eGz6WT": {
+          "type": "content_block",
+          "settings": {
+            "image": "shopify://shop_images/stunning-full-shot-captures-misciano.png",
+            "category": "Tulle & Strass",
+            "heading": "Élégance Sculpturale",
+            "description": "Cette robe noire incarne la modernité sophistiquée à l’italienne. Conçue pour sublimer la silhouette avec justesse, elle allie structure minimaliste et détails spectaculaires. Son buste épuré se prolonge dans une coupe longue près du corps, mettant en valeur chaque ligne avec grâce. Ce qui fait toute la différence ? Ses manches longues en tulle transparent délicatement rehaussées de strass qui créent un jeu de lumière subtil et captivent le regard dès le premier instant."
+          }
+        },
+        "content_block_HKw8Mm": {
+          "type": "content_block",
+          "settings": {
+            "image": "shopify://shop_images/a-full-body-shot-for-misciano-black-dress.png",
+            "category": "L’audace scintillante",
+            "heading": "la robe asymétrique qui casse les codes",
+            "description": "Certaines robes ne se contentent pas de suivre les tendances, elles les redéfinissent. C’est exactement ce que fait cette sublime robe noire asymétrique signée Misciano. Une pièce d’exception qui mêle avec brio élégance couture et insolence moderne, incarnée ici par l’association inattendue avec une paire de baskets blanches. Et pourtant… ça fonctionne à merveille. Entièrement brodée de sequins et de perles, la robe joue sur des motifs géométriques brillants qui captent la lumière à chaque mouvement. Son décolleté asymétrique met en valeur l’épaule avec audace, tandis que des chaînes de perles tombantes accentuent l’effet bijou sur le bras. La fente haute sur la jambe apporte un souffle de sensualité maîtrisée, sans jamais en faire trop."
+          }
+        }
+      },
+      "block_order": [
+        "content_block_3ipATH",
+        "content_block_633cpa",
+        "content_block_eGz6WT",
+        "content_block_HKw8Mm"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "split_view_collection_chjx33": {
+      "type": "split-view-collection",
+      "settings": {
+        "selected_collection": "robes-de-soiree"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "new_custom_blogs_8Q8fQT",
+    "split_view_collection_chjx33"
+  ]
+}

@@ -1,0 +1,258 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "affiliate_section_kaCEd3": {
+      "type": "affiliate-section",
+      "blocks": {
+        "content_aBHWqN": {
+          "type": "content",
+          "settings": {
+            "affiliate_card_title": "COMMISSION",
+            "affiliate_card_img": "shopify://shop_images/commissions_icon_531a2b63-2468-40de-a592-1841919bfa95.png",
+            "affiliate_card_desc": "Devenez membre et gagnez jusqu'à 8% de commission."
+          }
+        },
+        "content_PUAnxJ": {
+          "type": "content",
+          "settings": {
+            "affiliate_card_title": "COMMUNICATION",
+            "affiliate_card_img": "shopify://shop_images/updates_icon_0624f33b-c6aa-4393-a430-f1796e945504.png",
+            "affiliate_card_desc": "Communication régulière sur nos dernières offres."
+          }
+        },
+        "content_4HBxBD": {
+          "type": "content",
+          "settings": {
+            "affiliate_card_title": "NOTIFICATIONS",
+            "affiliate_card_img": "shopify://shop_images/notifications_icon_f9ce0610-6d6e-4d3b-ae3c-f14a01b5ec53.png",
+            "affiliate_card_desc": "Accedez à nos feeds régulièrement mises à jour"
+          }
+        },
+        "content_NWYVPt": {
+          "type": "content",
+          "settings": {
+            "affiliate_card_title": "COOKIES",
+            "affiliate_card_img": "shopify://shop_images/cookies_icon_01210f4f-d1e5-4bab-abe4-e0bf8b9ae598.png",
+            "affiliate_card_desc": "30 jours de cookies et une structure commissionnaire"
+          }
+        },
+        "content_NNYfiP": {
+          "type": "content",
+          "settings": {
+            "affiliate_card_title": "EXCLUSIVITE",
+            "affiliate_card_img": "shopify://shop_images/exclusive_icon_7de3b697-e258-4eab-a83a-05a258a3968b.png",
+            "affiliate_card_desc": "Votre avis sur la création"
+          }
+        },
+        "content_nqf98T": {
+          "type": "content",
+          "settings": {
+            "affiliate_card_title": "REDUCTIONS",
+            "affiliate_card_img": "shopify://shop_images/discounts_icon_0ca50beb-526e-463a-a8dd-c4ed765b91dc.png",
+            "affiliate_card_desc": "Des réductions exclusives disponible en échange de votre exposition sur les réseaux"
+          }
+        }
+      },
+      "block_order": [
+        "content_aBHWqN",
+        "content_PUAnxJ",
+        "content_4HBxBD",
+        "content_NWYVPt",
+        "content_NNYfiP",
+        "content_nqf98T"
+      ],
+      "custom_css": [],
+      "settings": {
+        "affiliate_bg": "shopify://shop_images/afiliate_5af1297a-593a-4e13-a702-44bddf28efb9.jpg",
+        "affiliate_bg2": "shopify://shop_images/afiliate_mobile.jpg",
+        "affiliate_title": "NOTRE PROGRAMME D'AFFILIATION",
+        "affiliate_heading": "Découvrez le programme Misciano",
+        "affiliate_desc": "Chez Misciano, nos valeurs sont au cœur de notre savoir-faire. Nous célébrons l’élégance et la confiance en proposant une mode raffinée, conçue pour sublimer tout le monde. Animés par une passion pour l’excellence, nous créons des pièces intemporelles et tendance, fabriquées en Italie avec des matières d’exception.  \n\nFidèles à notre engagement depuis nos débuts, nous renouvelons constamment nos collections avec des designs exclusifs, alliant modernité et artisanat. Chez Misciano, chaque création est une invitation à l’élégance et à l’affirmation de soi.",
+        "affiliate_sub_heading": "Misciano accompagne chaque moment précieux avec des créations élégantes et raffinées. Nos collections allient style, confort et savoir-faire italien pour sublimer chaque occasion avec une touche d’exception.",
+        "affiliate_card_heading": "POURQUOI NOUS CHOISIR ?",
+        "affiliate_btn_url": "shopify://pages/nous-contacter",
+        "affiliate_btn_txt": "CONTACTEZ-NOUS"
+      }
+    },
+    "test_VdWRyr": {
+      "type": "test",
+      "blocks": {
+        "category_WET77j": {
+          "type": "category",
+          "settings": {
+            "svg": "",
+            "category_title": "Delivery",
+            "article_count": "12",
+            "question_1": "",
+            "answer_1": "",
+            "question_2": "",
+            "answer_2": "",
+            "question_3": "",
+            "answer_3": "",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": "",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        },
+        "category_TiWTwC": {
+          "type": "category",
+          "settings": {
+            "svg": "",
+            "category_title": "Delivery",
+            "article_count": "12",
+            "question_1": "",
+            "answer_1": "",
+            "question_2": "",
+            "answer_2": "",
+            "question_3": "",
+            "answer_3": "",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": "",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        },
+        "category_8zmhMC": {
+          "type": "category",
+          "settings": {
+            "svg": "",
+            "category_title": "Delivery",
+            "article_count": "12",
+            "question_1": "",
+            "answer_1": "",
+            "question_2": "",
+            "answer_2": "",
+            "question_3": "",
+            "answer_3": "",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": "",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        },
+        "category_HF4iVF": {
+          "type": "category",
+          "settings": {
+            "svg": "",
+            "category_title": "Delivery",
+            "article_count": "12",
+            "question_1": "",
+            "answer_1": "",
+            "question_2": "",
+            "answer_2": "",
+            "question_3": "",
+            "answer_3": "",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": "",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        },
+        "category_FnAeKD": {
+          "type": "category",
+          "settings": {
+            "svg": "",
+            "category_title": "Delivery",
+            "article_count": "12",
+            "question_1": "",
+            "answer_1": "",
+            "question_2": "",
+            "answer_2": "",
+            "question_3": "",
+            "answer_3": "",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": "",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_WET77j",
+        "category_TiWTwC",
+        "category_8zmhMC",
+        "category_HF4iVF",
+        "category_FnAeKD"
+      ],
+      "disabled": true,
+      "settings": {
+        "background": "",
+        "text1": "",
+        "help_title": "",
+        "urlba": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "affiliate_section_kaCEd3",
+    "test_VdWRyr"
+  ]
+}

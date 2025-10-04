@@ -1,0 +1,12 @@
+{% assign widths = widths | default: '80' | split: ',' %}
+{% assign line = line | default: 1 %}
+{% assign line_height = line_height | default: '16' %}
+{% assign max = line | minus: 1 %}
+
+<div class="skeleton-text-wrapper">
+  {% for i in (0..max) %}
+    {% assign width_index = forloop.index0 %}
+    {% assign width = widths | slice: width_index, 1 | first %}
+    <div class="skeleton-line" style="width: {{ width | default: widths[0] }}%; height: {{ line_height }}px"></div>
+  {% endfor %}
+</div>

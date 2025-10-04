@@ -1,0 +1,222 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "mp4_video_ywThTx": {
+      "type": "mp4-video",
+      "settings": {
+        "video": "shopify://files/videos/atelier-desk.mp4",
+        "mob_video": "shopify://files/videos/atelier-mob.mp4"
+      }
+    },
+    "home_image_hnaG4f": {
+      "type": "home-image",
+      "settings": {
+        "banner": "shopify://shop_images/BANNER-LH-FR.jpg",
+        "mob_banner": "shopify://shop_images/BANNER-LH-2-FR.jpg",
+        "link": ""
+      }
+    },
+    "home_collections_6wApcb": {
+      "type": "home-collections",
+      "blocks": {
+        "collection_CzLTeJ": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/BLOCKS-15.jpg"
+          }
+        },
+        "collection_9BG6rc": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/BLOCKS-13.jpg"
+          }
+        },
+        "collection_HptgPY": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/BLOCKS-8.jpg"
+          }
+        },
+        "collection_BfUEEg": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/BLOCKS-14.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "collection_CzLTeJ",
+        "collection_9BG6rc",
+        "collection_HptgPY",
+        "collection_BfUEEg"
+      ],
+      "settings": {}
+    },
+    "home_image_4DY4th": {
+      "type": "home-image",
+      "settings": {
+        "banner": "shopify://shop_images/BANNER-LH-2-FR_1.jpg",
+        "mob_banner": "shopify://shop_images/BANNER-LH-2-FR_2.jpg",
+        "link": ""
+      }
+    },
+    "home_collections_7nE7tg": {
+      "type": "home-collections",
+      "blocks": {
+        "collection_CYWhqY": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/BLOCKS-11.jpg"
+          }
+        },
+        "collection_Y8zwcM": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/BLOCKS-7.jpg"
+          }
+        },
+        "collection_Ak7eac": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/BLOCKS-12.jpg"
+          }
+        },
+        "collection_hgcEUV": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/BLOCKS-15_1.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "collection_CYWhqY",
+        "collection_Y8zwcM",
+        "collection_Ak7eac",
+        "collection_hgcEUV"
+      ],
+      "settings": {}
+    },
+    "home_collections_6FKNaj": {
+      "type": "home-collections",
+      "blocks": {
+        "collection_chxadF": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/MINI-LANDSCAPE-LH-2.jpg"
+          }
+        },
+        "collection_H9GHGq": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/MINI-LANDSCAPE-LH-1.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "collection_chxadF",
+        "collection_H9GHGq"
+      ],
+      "settings": {}
+    },
+    "rich_text_xQEyyL": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_yfpPLw": {
+          "type": "heading",
+          "settings": {
+            "heading": "L'ATELIER CLUB L",
+            "heading_size": "h1"
+          }
+        },
+        "button_VYmpzG": {
+          "type": "button",
+          "settings": {
+            "button_label": "ACHETER LA COLLECTION",
+            "button_link": "#",
+            "button_style_secondary": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_yfpPLw",
+        "button_VYmpzG"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "featured_collection_z3iQhy": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "invitee-a-un-mariage",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "full_width": true,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": true,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "mp4_video_ywThTx",
+    "home_image_hnaG4f",
+    "home_collections_6wApcb",
+    "home_image_4DY4th",
+    "home_collections_7nE7tg",
+    "home_collections_6FKNaj",
+    "rich_text_xQEyyL",
+    "featured_collection_z3iQhy"
+  ]
+}

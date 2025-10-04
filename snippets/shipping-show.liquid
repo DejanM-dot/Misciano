@@ -1,0 +1,33 @@
+<div id="shipping-cost-message">
+  <p>Calculating shipping cost...</p>
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    fetch("https://ipapi.co/json/")
+      .then(res => res.json())
+      .then(location => {
+        const country = location.country_code;
+        const postal = location.postal;
+        const productId = "{{ product.id }}";
+        const apiUrl = `https://misciano.com/get-shipping?country=${country}&postal=${postal}&product_id=${productId}`;
+alert(apiUrl);
+        fetch(apiUrl)
+          .then(res => res.json())
+          .then(data => {
+            const shippingMsg = document.getElementById("shipping-cost-message");
+            if (data.shipping_cost) {
+              shippingMsg.innerHTML = `<p>Shipping: ${data.shipping_cost}</p>`;
+            } else {
+              shippingMsg.innerHTML = `<p>Shipping: Calculated at checkout</p>`;
+            }
+          })
+          .catch(() => {
+            document.getElementById("shipping-cost-message").innerHTML = `<p>Shipping: Calculated at checkout</p>`;
+          });
+      })
+      .catch(() => {
+        document.getElementById("shipping-cost-message").innerHTML = `<p>Shipping: Calculated at checkout</p>`;
+      });
+  });
+</script>

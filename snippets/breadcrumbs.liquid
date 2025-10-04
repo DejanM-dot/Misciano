@@ -1,0 +1,114 @@
+<style>
+  .breadcrumbs {
+    padding: 2px 37px;
+  }
+
+  .breadcrumbs__list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .breadcrumbs__item {
+    display: inline-block;
+    margin-right: 4px;
+    font-size: 12px;
+  }
+
+  .breadcrumbs__item:not(:last-child):after {
+    content: '/';
+    display: inline-block;
+    height: 0.2em;
+    position: relative;
+  }
+
+  .breadcrumbs__link {
+    text-decoration: unset;
+    color: #000;
+  }
+
+  .breadcrumbs__link[aria-current='page'] {
+    color: #000;
+    /* font-weight: normal; */
+    text-decoration: none;
+  }
+
+  .breadcrumbs__link[aria-current='page']:hover,
+  .breadcrumbs__link[aria-current='page']:focus {
+    text-decoration: unset;
+  }
+</style>
+
+{%- unless template == 'index' or template == 'cart' -%}
+  <nav class="breadcrumb" role="navigation" aria-label="breadcrumbs">
+    <a href="/" title="Home">Home</a>
+  </nav>
+{%- endunless -%}
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    let breadcrumbContainers = document.querySelectorAll('.breadcrumb');
+    if (!breadcrumbContainers.length) return;
+
+    let breadcrumbHTML = '<a href="/">Home</a>'; // Start with Home link
+
+    // 🔍 Step 1: Identify which breadcrumb structure to use
+    let activeCategory = document.querySelector('.header__active-menu-item'); // 2-level
+    let activeSubCategory = document.querySelector('.list-menu__item--active'); // 3-level
+    let activeBlog = document.querySelector('.article-template__title'); // blog-level
+
+    // For Blog Breadcrumb
+    if (!activeCategory && !activeSubCategory && !activeBlog) {
+      console.warn('⚠️ No active menu item found!');
+      breadcrumbContainer.innerHTML = breadcrumbHTML + ' <span></span>';
+      return;
+    }
+
+    console.log('✅ Active elements found:', { activeCategory, activeSubCategory });
+
+    // 🔹 Case 1: Two-level (Home > Category)
+    if (activeCategory && !activeSubCategory) {
+      let categoryText = activeCategory.textContent.trim();
+      let categoryHref = activeCategory.getAttribute('href') || '#';
+
+      breadcrumbHTML += ` <span>${categoryText}</span>`;
+    }
+
+    // 🔹 Case 2: Three-level (Home > Category > Subcategory)
+    if (activeCategory && activeSubCategory) {
+      let categoryText = activeCategory.textContent.trim();
+      let categoryHref = activeCategory.getAttribute('href') || '#';
+
+      let subCategoryText = activeSubCategory.textContent.trim();
+      let subCategoryHref = activeSubCategory.getAttribute('href') || '#';
+
+      breadcrumbHTML += `  <a href="${categoryHref}">${categoryText}</a>`;
+      breadcrumbHTML += `  <span>${subCategoryText}</span>`;
+    }
+
+    // 🔹 Case 3: Four-level (Home > Blog)
+    if (!activeCategory && activeSubCategory && !activeBlog) {
+      if (activeSubCategory.classList.contains('list-menu__item--link')) {
+        breadcrumbHTML += ` <span>${activeSubCategory.textContent.trim()}</span>`;
+      }
+    }
+
+    // 🔹 Case 4: Four-level (Home > Blog > Article)
+    if (activeBlog) {
+      {% comment %} let blogLink = document.querySelector('a.list-menu__item--link[href*="/blogs"]'); {% endcomment %}
+      if (activeSubCategory) {
+        let blogText = activeSubCategory.textContent.trim();
+        let blogHref = activeSubCategory.getAttribute('href') || '#';
+        let articleText = activeBlog.textContent.trim();
+
+        breadcrumbHTML += `  <a href="${blogHref}">${blogText}</a>`;
+        breadcrumbHTML += `  <span>${articleText}</span>`;
+      }
+    }
+
+    // ✅ Update breadcrumb display
+    breadcrumbContainers.forEach(container => {
+      container.innerHTML = breadcrumbHTML;
+    });
+  });
+</script>

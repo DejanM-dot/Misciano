@@ -1,0 +1,64 @@
+<div class="image-with-text-slider">
+  {% for block in section.blocks %}
+    <div class="image-text-slide">
+      <div class="slide-text">
+        {% if block.settings.heading != blank %}
+          <h2>{{ block.settings.heading }}</h2>
+        {% endif %}
+        {% if block.settings.content != blank %}
+          <p class="image-text-slide__text">{{ block.settings.content }}</p>
+        {% endif %}
+      </div>
+      <div class="slide-image">
+        {% if block.settings.img1 != blank %}
+          <img class="primary-img" src="{{ block.settings.img1 | img_url:'master' }}">
+        {% endif %}
+        {% if block.settings.img2 != blank %}
+          <img class="secondary-img" src="{{ block.settings.img2 | img_url:'master' }}">
+        {% endif %}
+      </div>
+    </div>
+  {% endfor %}
+</div>
+
+{% schema %}
+{
+  "name": "Image text slider",
+  "class": "image-text-slider",
+  "settings": [
+  ],
+   "blocks": [
+    {
+      "type": "content",
+      "name": "content",
+      "settings": [
+        {
+          "type":"text",
+          "id":"heading",
+          "label":"Heading"
+        },
+        {
+          "type":"richtext",
+          "id":"content",
+          "label":"Content"
+        },
+        {
+          "type":"image_picker",
+          "id":"img1",
+          "label":"Image"
+        },
+        {
+          "type":"image_picker",
+          "id":"img2",
+          "label":"Image"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Image text slider"
+    }
+  ]
+}
+{% endschema %}

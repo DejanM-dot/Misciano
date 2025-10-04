@@ -1,0 +1,84 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "link_list_DLFiwg": {
+          "type": "link_list",
+          "settings": {
+            "heading": "MISCIANO",
+            "menu": "footer-1"
+          }
+        },
+        "link_list_Y8GWin": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Aide",
+            "menu": "footer-2"
+          }
+        },
+        "link_list_7LNCge": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Plus d'informations",
+            "menu": "footer-3"
+          }
+        },
+        "newsletter_dzXG6m": {
+          "type": "newsletter",
+          "settings": {
+            "news_heading": "Restons connectés",
+            "cnt": "Inscrivez-vous à notre Newsletter",
+            "apple_pay": "shopify://shop_images/App_Store.png",
+            "google_play": "shopify://shop_images/Google_Play.png",
+            "show_social": true
+          }
+        },
+        "footer_copy_dhh4yW": {
+          "type": "footerCopy",
+          "settings": {
+            "copy_right": "<p>Copyright  © Misciano Paris</p>",
+            "link_1": "<p><a href=\"/pages/conditions-generales-de-vente\" title=\"conditions generales de vente\">Conditions générales</a></p>",
+            "link_2": "<p><a href=\"/pages/politique-de-confidentialite\" title=\"politique de confidentialite\">Politique de Confidentialité</a></p>",
+            "link_3": "<p><a href=\"/pages/politique-de-cookies\" title=\"politique de cookies\">Politique sur les cookies</a></p>"
+          }
+        }
+      },
+      "block_order": [
+        "link_list_DLFiwg",
+        "link_list_Y8GWin",
+        "link_list_7LNCge",
+        "newsletter_dzXG6m",
+        "footer_copy_dhh4yW"
+      ],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "newsletter_enable": false,
+        "newsletter_heading": "Subscribe to our emails",
+        "enable_follow_on_shop": false,
+        "show_social": false,
+        "enable_country_selector": true,
+        "enable_language_selector": false,
+        "payment_enable": true,
+        "show_policy": true,
+        "margin_top": 0,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

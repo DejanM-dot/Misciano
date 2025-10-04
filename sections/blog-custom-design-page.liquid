@@ -1,0 +1,441 @@
+<div class="blogContainer">
+  <div class="slidercontainer">
+    <div class="sliderCustom">
+      {%- for article in blog.articles limit: 3 -%}
+        <div class="articleSlider" style="position:relative">
+          {%- if forloop.first -%}
+            {{
+              article.image
+              | image_url: width: 1600
+              | image_tag:
+                alt: article.title,
+                loading: 'eager',
+                fetchpriority: 'high',
+                widths: '800,1200,1600',
+                sizes: '(max-width:768px) 100vw, 50vw',
+                class: 'article-img'
+            }}
+          {%- else -%}
+            {{
+              article.image
+              | image_url: width: 1600
+              | image_tag:
+                alt: article.title,
+                loading: 'lazy',
+                widths: '800,1200,1600',
+                sizes: '(max-width:768px) 100vw, 50vw',
+                class: 'article-img'
+            }}
+          {%- endif -%}
+
+          <div class="overlapContent">
+            <p>{{ article.metafields.custom.category_title }}</p>
+            <span>{{ article.title | truncatewords: 10 }}</span>
+            <a href="{{ article.url }}">LIRE L'ARTICLE</a>
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+  <div class="stikcyArticlesContent">
+    <div class="IStloopBlog">
+      {%- for article in blog.articles -%}
+        {% assign mod = forloop.index | modulo: 2 %}
+        {% if mod != 0 %}
+          <div class="articleMixMatchcontent">
+            <img src="{{ article.image | img_url: 'master' }}" alt="{{ article.title }}" loading="lazy">
+            <div class="overlapContent">
+              <p>{{ article.metafields.custom.category_title }}</p>
+              <span>{{ article.title }}</span>
+              <a href="{{ article.url }}">LIRE L'ARTICLE</a>
+            </div>
+          </div>
+        {% endif %}
+      {%- endfor -%}
+    </div>
+    <div class="secondloopBlog">
+      {%- for article in blog.articles -%}
+        {% assign mod = forloop.index | modulo: 2 %}
+        {% if mod == 0 %}
+          {% if forloop.index == 2 %}
+            <div class="blog-home-social" bis_skin_checked="1">
+              <h4 class="blog-home-container__subtitle">Misciano</h4>
+              <h2>Le JOURNAL</h2>
+              <hr>
+              <div class="blog-home-social__links" bis_skin_checked="1">
+                <a href="https://fr.pinterest.com/miscianoparis/">
+                  <img
+                    src="//clubllondon.fr/cdn/shop/files/pinterest_9d34c254-d453-453f-a7cf-b9f929761a00_40x.png?v=1727859560"
+                    width="40"
+                    height="40"
+                  >
+                </a>
+                <a href="https://www.instagram.com/miscianoparis/">
+                  <img
+                    src="//clubllondon.fr/cdn/shop/files/instagram_73969b20-66b3-4f12-a6f3-a6c30cc4926c_40x.png?v=1727859573"
+                    width="40"
+                    height="40"
+                  >
+                </a>
+                <a href="https://www.tiktok.com/@miscianoparis">
+                  <img
+                    src="//clubllondon.fr/cdn/shop/files/TikTok_885d9077-a35b-4ed8-aa94-c6067abec83c_40x.png?v=1727859586"
+                    width="40"
+                    height="40"
+                  >
+                </a>
+              </div>
+            </div>
+          {% endif %}
+            <div class="articleMixMatchcontent">
+              <img src="{{ article.image | img_url: 'master' }}" alt="{{ article.title }}" loading="lazy">
+              <div class="overlapContent">
+                <p>{{ article.metafields.custom.category_title }}</p>
+                <span>{{ article.title }}</span>
+                <a href="{{ article.url }}">LIRE L'ARTICLE</a>
+              </div>
+            </div>
+          {% comment %} {% endif %} {% endcomment %}
+        {% endif %}
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+{% style %}
+    .blogContainer {
+    display: flex;
+    margin: revert-layer;
+    margin-top: 42px;
+    padding-bottom: 50px;
+
+    }
+    .blogContainer > div {
+    flex: 0 0 50%;
+    }
+    .blogContainer img {
+    width: 100%;
+    }
+    .blogContainer .articleMixMatchcontent img {
+    width: 100%;
+    object-fit:cover;
+    aspect-ratio: 1 / 1;
+    }
+    .sliderCustom .articleSlider img {
+    max-height: calc(100vh - 168px);
+    object-fit:cover;
+    object-position: 50% 0%;
+    }
+    .sliderCustom .articleSlider .overlapContent{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    bottom: 0;
+    width: calc(100% - 80px);
+    word-wrap: break-word;
+    height: auto;
+    min-height: 350px;
+    margin: 0 40px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, .6);
+    backdrop-filter: blur(4px);
+    z-index:1;
+    }
+    .sliderCustom .articleSlider .overlapContent span{
+    font-family: var(--font-heading-family), var(--font-body-family), sans-serif;
+    font-size: 72px;
+    /* font-weight: 400; */
+    line-height: 65px;
+    text-transform: uppercase;
+    user-select: none;
+    color: #000;
+    /* font-family: FreightBigProMedium-Regular; */
+    margin: 15px 0;
+    text-align:center;
+    }
+    .articleMixMatchcontent .overlapContent span{
+    font-family: var(--font-heading-family), var(--font-body-family), sans-serif;
+    font-size: 45px;
+    /* font-weight: 400; */
+    line-height: 44px;
+    text-transform: uppercase;
+    user-select: none;
+    color: #000;
+    /* font-family: FreightBigProMedium-Regular; */
+    margin: 15px 0;
+    text-align:center;
+    word-wrap: break-word;   /* old syntax */
+    overflow-wrap: break-word; /* modern syntax */
+    hyphens: auto;   
+    }
+    .sliderCustom .articleSlider .overlapContent p, .overlapContent p {
+    padding: 6px 0 0;
+    user-select: none;
+    color: #000;
+    font-size: 10px;
+    line-height: 10px;
+    margin: 0;
+    /* font-family: '"Domine", serif'; */
+    letter-spacing: 5px;
+    text-align:center;
+    }
+    .sliderCustom .articleSlider .overlapContent a, .overlapContent a{
+    transition: all 0.35s ease;
+    text-decoration: none;
+    padding: 10px 20px;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 600;
+    color: #000;
+    user-select: none;
+    margin: 0 0 15px;
+    border: 1px solid #000;
+    /* font-family: '"Domine", serif'; */
+    }
+    .blogContainer .stikcyArticlesContent {
+    display: grid;
+    gap: 10px;
+    padding: 0 0px 0 10px;
+    grid-template-columns: 1fr 1fr;
+    }
+    .slidercontainer {
+    position: sticky;
+    top: 160px;
+    height: 100vh;
+    }
+     .stikcyArticlesContent .overlapContent a {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+    .stikcyArticlesContent .blog-home-social {
+        display: flex;
+        flex-direction: column;
+        width: auto;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 25px 0;
+    }
+    .stikcyArticlesContent .blog-home-social a:hover {
+      background:unset;
+    }
+    .blog-home-social h4 {
+    /* font-family: brandon-grotesque, sans-serif; */
+    font-size: 16px;
+    /* font-weight: 400; */
+    line-height: 22px;
+    padding: 10px;
+    user-select: none;
+    color: #000;
+    }
+    .blog-home-social h2 {
+    /* /* font-family: FreightBigProMedium-Regular; */ */
+    font-size: 72px;
+    /* font-weight: 400; */
+    line-height: 65px;
+    text-transform: uppercase;
+    user-select: none;
+    color: #000;
+    margin: 15px 0;
+    }
+    .blog-home-social hr {
+    border-top: 1px solid #6e6e6e;
+    width: 40px;
+    margin: 30px auto 15px;
+    }
+    .blog-home-social__links {
+    margin: 15px auto 30px;
+    }
+    .blog-home-social__links {
+    display: flex;
+    }
+    .blogContainer .slidercontainer {
+    max-width: 50%;
+    }
+    /* .slidercontainer .slick-slide {
+    width:100%;
+    max-width:calc(100% - 50%);
+    } */
+    .slidercontainer .slick-dots li button {
+    display: none !important;
+    }
+    .slidercontainer ul.slick-dots {
+    display: flex;
+    position: absolute;
+    bottom: 20px;
+    z-index: 2;
+    left: 50%;
+    gap: 10px;
+    transform: translateX(-22px);
+    }
+    .slidercontainer .slick-dots li{
+    height: 10px;
+    width: 10px;
+    background: #878280;
+    border-radius: 50%;
+    padding: 0;
+    margin: 0;
+    }
+    .slidercontainer .slick-dots li::marker{
+    display:none !important;
+    }
+    .slidercontainer .slick-dots li.slick-active{;
+    background: #000;
+    opacity:1;
+    }
+    .articleMixMatchcontent .overlapContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    }
+    @media screen and (min-width:1500px){
+    .slidercontainer {
+    top: 120px;
+    }
+    .sliderCustom .articleSlider img {
+    max-height: calc(100vh - 130px);
+    }
+    .blogContainer {
+    margin-top: 0px;
+    }
+    }
+    .blogContainer a:hover{
+      background:#000;
+    color:#eee !important;
+    }
+      @media screen and (max-width:1400px){
+        .sliderCustom .articleSlider .overlapContent span{
+          font-family: var(--font-heading-family), var(--font-body-family), sans-serif;
+          font-size:45px;
+          line-height:50px;
+        }
+            .articleMixMatchcontent .overlapContent span {
+            font-family: var(--font-heading-family), var(--font-body-family), sans-serif;
+            font-size: 23px;
+            line-height: 25px;
+        }
+            .sliderCustom .articleSlider .overlapContent span, .blog-home-social span {
+            font-family: var(--font-heading-family), var(--font-body-family), sans-serif;
+            font-size: 35px;
+            line-height: 35px;
+        }
+        .sliderCustom .articleSlider .overlapContent a, .overlapContent a, .blog-home-social h4 {
+            font-size: 14px;
+            line-height: 14px;
+        }
+      }
+        @media screen and (max-width:990px){
+          .slidercontainer{
+            top:120px;
+          }
+          .blogContainer{
+            margin-top:0px;
+          }
+        }
+      @media screen and (max-width:768px){
+        .slidercontainer{
+          position:unset;
+        }
+        .blogContainer{
+          flex-direction:column;
+          margin-top:0px;
+        }
+        .blogContainer .slidercontainer {
+          /* max-height: 300px; */
+        max-width: 100%;
+          overflow:hidden;
+    }
+        .sliderCustom .articleSlider .overlapContent h2 , .blog-home-social h2 {
+        font-size: 30px;
+        line-height: 28px;
+        }
+        .sliderCustom .articleSlider .overlapContent{
+          min-height:200px;
+        }
+        .sliderCustom .articleSlider .overlapContent a, .overlapContent a , .blog-home-social h4{
+          font-size:12px;
+          line-height:12px;
+        }
+        .articleMixMatchcontent .overlapContent span{
+            font-family: var(--font-heading-family), var(--font-body-family), sans-serif;
+            font-size: 22px;
+            line-height: 18px;
+        }
+        .blogContainer .slick-dotted.slick-slider {
+        margin-bottom: 10px;
+    }
+        .blogContainer .stikcyArticlesContent{
+          padding:0px;
+        }
+        .sliderCustom .articleSlider img {
+        max-height: 100%;
+        height: AUTO;
+        aspect-ratio: 114 / 71;
+    }
+        .sliderCustom .articleSlider .overlapContent{
+          background: transparent;
+          backdrop-filter: none;
+          min-height: 0 !important;
+        }
+        .sliderCustom .articleSlider .overlapContent span {
+          display: none !important;
+        }
+        .blog-home-social h4 {
+            margin: 0;
+        }
+        .stikcyArticlesContent .blog-home-social{
+          padding:0;
+        }
+        .blog-home-social__links {
+        margin: 15px auto 10px;
+    }
+        .blog-home-social hr {
+        border-top: 1px solid #6e6e6e;
+        width: 40px;
+        margin: 20px auto 15px;
+    }
+        .articleMixMatchcontent .overlapContent{
+          margin:20px auto;
+        }
+  .sliderCustom:not(.slick-initialized) {
+    overflow: hidden;
+  }
+
+  .sliderCustom:not(.slick-initialized) .articleSlider {
+    display: none;
+  }
+  .sliderCustom:not(.slick-initialized) .articleSlider:first-child {
+    display: block;
+  }
+
+  @media (max-width: 768px) {
+    .sliderCustom:not(.slick-initialized) {
+      min-height: calc(100vh - 168px);
+    }
+    .sliderCustom:not(.slick-initialized) .articleSlider > img {
+      width: 100%;
+      display: block;
+      aspect-ratio: 3/2;
+      height: auto;
+      object-fit: cover;
+      object-position: 50% 0%;
+    }
+  }
+
+      }
+{% endstyle %}
+
+{% schema %}
+{
+  "name": "Custom Blog",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Designed Blog"
+    }
+  ]
+}
+{% endschema %}

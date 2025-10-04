@@ -1,0 +1,299 @@
+{% assign return_cta = section.blocks | where: 'type', 'return_cta' %}
+{% assign main_blocks = section.blocks | where: 'type', 'main_accordion' %}
+{% assign sub_blocks = section.blocks | where: 'type', 'sub_accordion' %}
+{% assign return_block = section.blocks | where: 'type', 'return_block' %}
+<div class="retour_heading">
+  <div class="retour_title">
+    <h1>{{ section.settings.title }}</h1>
+  </div>
+  <div class="retour_cta">
+    <div class="retour_desc">
+      {{ section.settings.desc }}
+    </div>
+    <div class="retour_info">
+      <p>{{ section.settings.retour_info }}</p>
+    </div>
+    <div class="retour_cta__button">
+      {% for return_btn in return_cta %}
+        <a href="{{ return_btn.settings.return_cta_url }}">
+          {{ return_btn.settings.return_cta }}
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+<div class="return_accordion">
+  <div class="accordion-container">
+    {% for main_block in main_blocks %}
+      <div class="accordion-main" id="main-{{ main_block.settings.main_id }}">
+        <div class="accordion-main-title">
+          <span>{{ main_block.settings.main_title }}</span>
+          <span class="accordion-toggle">{% render 'accordion_arrow' %}</span>
+        </div>
+        <div class="accordion-main-content">
+          {% for sub_block in sub_blocks %}
+            {% if sub_block.settings.parent_main_id == main_block.settings.main_id %}
+              <div class="accordion-sub">
+                <div class="accordion-sub-title">
+                  <span>{{ sub_block.settings.sub_title }}</span>
+                  <span class="sub-toggle">{% render 'accordion_arrow' %}</span>
+                </div>
+                <div class="accordion-sub-content">
+                  {% if sub_block.settings.faq_heading != blank %}
+                    <span class="step_heading">{{ sub_block.settings.faq_heading }}</span>
+                  {% endif %}
+                  <div class="faq_step_content">{{ sub_block.settings.faq_content }}</div>
+                  {% if sub_block.settings.step_content != blank %}
+                    <div class="step_content">{{ sub_block.settings.step_content }}</div>
+                  {% endif %}
+                  {% if sub_block.settings.step_btn_text != blank %}
+                    <a class="step_btn" href="{{ sub_block.settings.step_btn_url }}">
+                      {{- sub_block.settings.step_btn_text -}}
+                    </a>
+                  {% endif %}
+                </div>
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+<div class="returns-info_cont">
+  <div class="returns-infoblock">
+    {% for return_content in return_block %}
+      <div class="returns_info_wrapper">
+        <div class="returns_info_icon">
+          <img src="{{ return_content.settings.return_info_img| img_url:'master' }}">
+        </div>
+        <div class="returns-info_text">
+          <p>{{ return_content.settings.return_heading }}</p>
+          <span>{{ return_content.settings.return_subheading }}</span>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Returns Content",
+  "settings": [
+    {
+      "type":"text",
+      "id":"title",
+      "label":"Add Title",
+      "default": "Retours"
+    },
+    {
+      "type":"richtext",
+      "id":"desc",
+      "label":"Add Description"
+    },
+    {
+      "type":"text",
+      "id":"retour_info",
+      "label":"Add Return Info"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "return_cta",
+      "name": "Return CTA",
+      "settings": [
+        {
+          "type": "url",
+          "id": "return_cta_url",
+          "label": "Retours Button URL"
+        },
+        {
+          "type": "text",
+          "id": "return_cta",
+          "label": "Retours Button Text"
+        }
+      ]
+    },
+    {
+      "type": "main_accordion",
+      "name": "Main Accordion",
+      "settings": [
+        {
+          "type": "text",
+          "id": "main_title",
+          "label": "Main Title"
+        },
+        {
+          "type": "text",
+          "id": "main_id",
+          "label": "Unique ID for this accordion",
+          "info": "Use a unique identifier like 'faq1', 'guide2' etc."
+        }
+      ]
+    },
+    {
+      "type": "sub_accordion",
+      "name": "Sub Accordion",
+      "settings": [
+        {
+          "type": "text",
+          "id": "sub_title",
+          "label": "Sub Title"
+        },
+        {
+          "type": "text",
+          "id": "faq_heading",
+          "label": "Add Heading"
+        },
+        {
+          "type": "html",
+          "id": "faq_content",
+          "label": "Add Content"
+        },
+        {
+          "type": "html",
+          "id": "step_content",
+          "label": "Add Steps Content"
+        },
+        {
+          "type": "url",
+          "id": "step_btn_url",
+          "label": "Add Button URL"
+        },
+        {
+          "type": "text",
+          "id": "step_btn_text",
+          "label": "Add Button Text"
+        },
+        {
+          "type": "text",
+          "id": "parent_main_id",
+          "label": "Parent Main Accordion ID",
+          "info": "Enter the 'Unique ID' of the main accordion this belongs to."
+        }
+      ]
+    },
+    {
+      "type": "return_block",
+      "name": "Return Block",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "return_info_img",
+          "label": "Add Image"
+        },
+        {
+          "type": "text",
+          "id": "return_heading",
+          "label": "Add Heading"
+        },
+        {
+          "type": "text",
+          "id": "return_subheading",
+          "label": "Add Sub Heading"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Returns Content",
+      "blocks": [
+        {
+          "type": "return_cta"
+        },
+        {
+          "type": "main_accordion"
+        },
+        {
+          "type": "sub_accordion"
+        },
+        {
+          "type": "return_block"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+<style>
+  .retour_heading .retour_title { text-align: center; padding: 65px 40px 40px 40px; background-color: #f8f3ef; text-align: center; margin: 0 auto; width: 100%; }
+  .retour_heading .retour_title h1 { margin: 0; /* font-family: freight-big-pro; */ font-size: 72px; /* font-weight: 400; */ line-height: 65px; text-transform: uppercase;color: #333;}
+  .retour_heading .retour_desc { padding: 0 40px 20px; text-align: center; margin: 40px auto; }
+  .retour_heading .retour_desc p { /* font-family: 'BrandonGrotesque'; */ font-size: 16px; /* font-weight: 400; */line-height: 23px;}
+  .retour_heading .retour_info p { font-family: var(--font-heading-family), var(--font-body-family), sans-serif; font-size: 16px; font-weight: 700; text-align: center; margin: 0; }
+  .retour_heading .retour_cta__button { display: flex ; align-items: center; justify-content: center; gap: 15px; }
+  .retour_heading .retour_cta__button a { background: #000; color: #fff; padding: 15px 60px; text-decoration: none; /* font-family: 'BrandonGrotesque'; */ font-size: 16px; /* font-weight: 400; */    line-height: 20px; }
+  .retour_heading .retour_cta__button { display: flex ; align-items: center; justify-content: center; gap: 15px; margin: 40px auto 50px; }
+  .return_accordion .accordion-container { max-width: 100%; display: flex ; flex-direction: column; gap: 20px; }
+  .return_accordion .accordion-main {background: #f8f3ef;}
+  .return_accordion .accordion-main-content {background: #fff;}
+  .return_accordion .accordion-main-title,.return_accordion .accordion-sub-title{display: flex ; cursor: pointer; font-weight: 700; max-width: 1200px; margin: 0 auto; /* font-family: 'BrandonGrotesque'; */ font-size: 16px; font-weight: bold; color: #000; line-height: 30px;}
+  .return_accordion .accordion-main-title {justify-content: space-between;padding: 20px; }
+  .return_accordion .accordion-sub-title {justify-content: center;padding: 20px;    gap: 8px; }
+  .return_accordion .accordion-main-content,.return_accordion .accordion-sub-content{display:none;padding:40px 20px 20px;color:#333}
+  .return_accordion .accordion-toggle,.return_accordion .sub-toggle{position: relative;top: 4px;}
+  .return_accordion .accordion-main-title.active svg, .return_accordion .accordion-sub-title.active svg {rotate: 180deg;transition: transform .1s ease-out;}
+  .return_accordion .accordion-sub-content span { font-family: var(--font-heading-family), var(--font-body-family), sans-serif; font-size: 20px; font-weight: 600; line-height: 28px; text-align: center; margin: 0; }
+  .return_accordion .faq_step_content { /* font-family: 'BrandonGrotesque'; */ font-size: 16px; /* font-weight: 400; */ text-align: center; line-height: 25px; padding: 15px 0; }
+  .return_accordion .accordion-sub-content {max-width: 1600px; margin: 0 auto;border-top: 1px solid #ccc; padding: 20px 0;text-align: center;}
+  .return_accordion .accordion-sub-content a.step_btn { background: #000; color: #fff; padding: 15px 60px; text-decoration: none; /* font-family: 'BrandonGrotesque'; */ font-size: 16px; /* font-weight: 400; */ line-height: 20px;display: inline-block; margin: 0 auto 40px;}
+  .returns-accordion_steps {display: grid;grid-template-columns: 1fr 1fr 1fr;}
+  .returns-accordion_steps_block div, .returns-faqs_steps_block div {font-family: var(--font-heading-family), var(--font-body-family), sans-serif; padding: 10px 20px; }
+  .returns-accordion_steps_number, .returns-faqs_steps_number { font-size: 15px; display: block; position: relative; border: 1px #000 solid; margin: -3px auto 0; width: fit-content; }
+  .returns-accordion_steps_block p{/* font-family: 'BrandonGrotesque'; */ font-size: 16px; /* font-weight: 400; */ line-height: 22px;margin: 0;padding: 10px 20px;}
+  .return_accordion .faq_step_content a {color: #000;}
+  .returns-info_cont {background: #f8f3ef;}
+  .returns-infoblock { background: #f8f3ef; margin-top: 20px; display: flex ; max-width: 1600px; margin: 20px auto 0; padding:35px 20px; position: relative; gap: 20px; justify-content: center; align-items: center; }
+  .returns_info_wrapper { display: flex ; flex: 1; gap: 20px; position: relative; align-items: center; justify-content: center;}
+  .returns_info_icon img {width: 75px;}
+  .returns-info_text p { font-family: var(--font-heading-family), var(--font-body-family), sans-serif; font-size: 20px; font-weight: 700; line-height: 28px; margin: 0;}
+  .returns-info_text span { font-family: var(--font-heading-family), var(--font-body-family), sans-serif; font-size: 16px; /* font-weight: 500; */ margin: 0;}
+
+  @media screen and (max-width: 768px) {
+  .retour_heading .retour_cta__button {flex-direction: column;}
+  .returns_info_wrapper {flex-direction: column;}
+  .returns-infoblock {flex-direction: column;}
+  .retour_heading .retour_cta__button a { padding: 15px 40px; font-size: 13px; min-width: 260px;text-align: center; }
+  .returns-info_text h3 { text-align: center; font-size: 14px; line-height: 16px; }
+  .returns-info_text div {font-family: var(--font-heading-family), var(--font-body-family), sans-serif;text-align: center;margin: 6px 0 0 0;font-size: 12px;}
+  .retour_heading .retour_title h1 {font-size: 30px;line-height: 28px;}
+  .retour_heading .retour_desc p {font-size: 14px;line-height: 20px;}
+  .retour_heading .retour_desc {padding: 0 30px 20px;}
+  .retour_heading .retour_info div {font-family: var(--font-heading-family), var(--font-body-family), sans-serif;font-size: 12px;padding: 0 20px;}
+  .return_accordion .accordion-main-title, .return_accordion .accordion-sub-title {font-size: 12px;}
+  .return_accordion .accordion-sub-content h2 {font-size: 14px; line-height: 20px;}
+  .return_accordion .faq_step_content {font-size: 12px; line-height: 20px;}
+  .return_accordion .accordion-sub-content a.step_btn {padding: 10px 60px; font-size: 12px; line-height: 20px; width: 200px;}
+  .return_accordion .accordion-sub-title { text-align: center; line-height: 22px; display: flex ; align-items: center; }
+  .returns-accordion_steps {display: flex;flex-direction: column; gap: 10px;}
+  .returns-accordion_steps_block p {font-size: 12px; line-height: 18px;}
+  .returns-accordion_steps_block div {font-family: var(--font-heading-family), var(--font-body-family), sans-serif;font-size: 12px;}
+  }
+</style>
+<script>
+  $(document).ready(function() {
+    $(".accordion-main-title").click(function() {
+      $(this).next(".accordion-main-content").slideToggle();
+      $(this).parent().find(".accordion-main-title").toggleClass("active");
+    });
+    $(".accordion-sub-title").click(function() {
+      $(this).next(".accordion-sub-content").slideToggle();
+      $(this).parent().find(".accordion-sub-title").toggleClass("active");
+    });
+  });
+</script>
+
+<script>
+(function normalizeHeadings(){
+  function swapH4s() {
+    document.querySelectorAll('h4.returns-accordion_steps_number').forEach(h => {
+      const d = document.createElement('div');
+      d.className = h.className;
+      d.innerHTML = h.innerHTML;
+      h.replaceWith(d);
+    });
+  }
+  swapH4s();
+  new MutationObserver(swapH4s).observe(document.documentElement, {childList: true, subtree: true});
+})();
+</script>

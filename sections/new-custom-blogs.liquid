@@ -1,0 +1,128 @@
+<div class="new-custom-blogs">
+  {% for block in section.blocks %}
+<div class="articlemain loop-index{{ forloop.index }}">
+     {% if block.settings.image %}<div class="blogs-loop"><img src="{{ block.settings.image | img_url: 'master' }}" loading="lazy"></div>  {% endif %}
+<div class="article-content">
+<p class="cat">{{ block.settings.category }}</p>
+<h2>{{ block.settings.heading }}</h2>
+  <div class="desc"><p>{{ block.settings.description }}</p></div>
+</div>
+</div>
+{%- endfor -%}
+  </div>
+  <style>
+    .new-custom-blogs{
+      width:100%;
+    }
+    .new-custom-blogs .articlemain{
+     display:flex;
+      flex-direction:row;
+    }
+    .blogs-loop img {
+    width: 100%;
+    height: 100%;
+}
+    .articlemain .article-content , .articlemain .blogs-loop{
+      width:50%;
+    }
+    .articlemain.loop-index2 , .articlemain.loop-index4 , .articlemain.loop-index6 , .articlemain.loop-index8{
+    flex-direction: row-reverse;
+}
+    .article-content p.cat {
+    font-size: 10px;
+    line-height: 10px;
+    color: #6e6e6e;
+    letter-spacing: 7px;
+    text-transform: uppercase;
+}
+   .article-content h2 {
+    font-size: 3.75vw;
+    font-weight: 400;
+    line-height: 3.385vw;
+    text-transform: uppercase;
+    user-select: none;
+    color: #000;
+    margin: 10px 0;
+    text-align: center;
+}
+    .articlemain .article-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+      padding: 0  7.813vw;
+    }
+    .article-content .desc p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+    user-select: none;
+    color: #000;
+}
+@media (max-width:768px){
+      .new-custom-blogs .articlemain {
+    display: flex;
+    flex-direction: column;
+}
+ .articlemain .article-content , .articlemain .blogs-loop{
+      width:100%;
+    }
+  .articlemain .article-content{
+    padding: 10px 10px;
+  }
+  .article-content h2{
+            font-size: 30px;
+        line-height: 28px;
+    margin: 0 0;
+  }
+  .article-content .desc p {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 16px;
+    user-select: none;
+    color: #000;
+    text-align: left;
+}
+}
+  </style>
+{% schema %}
+{
+  "name": "Simple Custom Section",
+  "blocks": [
+    {
+      "type": "content_block",
+      "name": "Content Block",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "category",
+          "label": "Category Title",
+          "default": "Category"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Your Heading Here"
+        },
+        {
+          "type": "text",
+          "id": "description",
+          "label": "Description",
+          "default": "Write a short description for this block."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Simple Section",
+    }
+  ]
+}
+{% endschema %}

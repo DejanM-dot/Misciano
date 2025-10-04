@@ -1,0 +1,90 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 64,
+        "padding_bottom": 12
+      }
+    },
+    "contact_us_Lx7P9x": {
+      "type": "contact-us",
+      "blocks": {
+        "link_blocks_PCFDeq": {
+          "type": "link-blocks",
+          "settings": {
+            "btn-text": "QUESTIONS FRÉQUENTES ( FAQ )",
+            "btn-url": "shopify://pages/centre-d-aide-et-faq"
+          }
+        },
+        "link_blocks_6xY3GT": {
+          "type": "link-blocks",
+          "disabled": true,
+          "settings": {
+            "btn-text": "REMBOURSEMENTS & PAIEMENTS",
+            "btn-url": "#"
+          }
+        },
+        "link_blocks_HbaJn4": {
+          "type": "link-blocks",
+          "disabled": true,
+          "settings": {
+            "btn-text": "LIVRAISON",
+            "btn-url": "#"
+          }
+        },
+        "link_blocks_fF3yjj": {
+          "type": "link-blocks",
+          "disabled": true,
+          "settings": {
+            "btn-text": "RETOURS",
+            "btn-url": "#"
+          }
+        },
+        "link_blocks_7dgtQH": {
+          "type": "link-blocks",
+          "disabled": true,
+          "settings": {
+            "btn-text": "AUTRE",
+            "btn-url": "#"
+          }
+        }
+      },
+      "block_order": [
+        "link_blocks_PCFDeq",
+        "link_blocks_6xY3GT",
+        "link_blocks_HbaJn4",
+        "link_blocks_fF3yjj",
+        "link_blocks_7dgtQH"
+      ],
+      "settings": {
+        "desc": "Que ce soit pour un retour, des informations sur les tailles ou une alerte de réapprovisionnement, nos experts Misciano sont à votre disposition pour répondre à toutes vos questions. Vous trouverez également les réponses aux demandes les plus fréquentes dans notre FAQ, accessible en bas de page.",
+        "h1": "Les questions fréquentes",
+        "desc1": "Pour plus d'informations sur notre politique des retours, nos transporteurs, comment nous contacter et bien plus, rendez-vous sur notre page des FAQ ou cliquez sur le lien ci-dessous.",
+        "h2": "",
+        "desc2": "",
+        "h3": "service client",
+        "desc3": "Notre assistance est disponible du lundi au vendredi.\n \nVous pouvez contacter notre équipe par e-mail. Nous répondons généralement sous un à deux jours ouvrés. Toutefois, les périodes de forte demande et les envois d’e-mails en double peuvent rallonger ce délai.  \n\nPour un traitement plus rapide, veillez à inclure toutes les informations nécessaires dès votre premier message : numéro de commande, photos ou tout détail utile à votre demande.",
+        "b1": "",
+        "u1": "#",
+        "b2": "",
+        "u2": "#",
+        "b3": "EMAIL",
+        "u3": "mailto:contact@misciano.com"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "contact_us_Lx7P9x"
+  ]
+}

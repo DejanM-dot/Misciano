@@ -1,0 +1,48 @@
+<div class="sustainability__cta">
+  <div class="sustainability__cta__title">
+    <span>{{ section.settings.heading }}</span>
+  </div>
+  <div class="sustainability__cta__subtitle">
+    {{ section.settings.content }}
+  </div>
+
+  <div class="sustainability__cta__button">
+    <a href="{{ section.settings.btnLink }}">
+      <span class="sustainability__cta__button__text">{{ section.settings.btnText }}</span>
+    </a>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Durabilite email text",
+  "class": "durabilite-image-overlay",
+  "settings": [
+{
+  "type":"text",
+  "id":"heading",
+  "label":"Heading"
+},
+    {
+      "type":"richtext",
+      "id":"content",
+      "label":"Content"
+    },
+    {
+      "type":"text",
+      "id":"btnText",
+      "label":"Button text"
+    },
+    {
+      "type":"url",
+      "id":"btnLink",
+      "label":"Button link"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Durabilite email with text"
+    }
+  ]
+}
+{% endschema %}

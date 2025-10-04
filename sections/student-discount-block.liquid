@@ -1,0 +1,59 @@
+<section class="studentdiscount-discountblock">
+  {{ section.settings.title }}
+  <div class="studentdiscount-discountblock__content">
+    {% for block in section.blocks %}
+      <div class="studentdiscount-discountblock__button">
+        <a
+          class="studentdiscount-discountblock__button-link"
+          href="{{ block.settings.button_link }}"
+        >
+          <img src="{{ block.settings.img_block | img_url:'master' }}">
+
+          <h5 class="btn">S'inscrire ici</h5>
+        </a>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Student discount block",
+  "class": "discount-block",
+  "settings": [
+    {
+      "type":"richtext",
+      "id":"title",
+      "label":"Title"
+    }
+  ],
+   "blocks": [
+    {
+      "type": "collection",
+      "name": "Collection",
+      "settings": [
+       {
+         "type":"image_picker",
+         "id":"img_block",
+         "label":"Image"
+       },
+        {
+          "type":"text",
+          "id":"button_txt",
+          "label":"Button text"
+        },
+        {
+          "type":"url",
+          "id":"button_link",
+          "label":"Button link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Student discount block"
+    }
+  ]
+}
+{% endschema %}

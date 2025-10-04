@@ -1,0 +1,273 @@
+<div class="container">
+  <div class="fabric-care__hero__subtitle">
+    <p>{{ section.settings.desc }}</p>
+  </div>
+  <div class="guides mn">
+     {% for block in section.blocks %}
+    <div class="guide-blocks">
+      <div class="hang-img">
+        <img src="{{ block.settings.image | img_url: 'master' }}">
+        <p>{{ block.settings.img-text }}</p>
+      </div>
+      <div class="desc">
+        <p>{{ block.settings.descp }} </p>
+    
+      </div>
+      <div class="next-desc">
+        <p>{{ block.settings.head }}</p>
+        <p>{{ block.settings.desc1 }} </p>
+      </div>
+    </div>
+       {% endfor %}
+  </div>
+  <div class="guides slc">
+     {% for block in section.blocks %}
+    <div class="guide-blocks">
+      <div class="hang-img">
+        <img src="{{ block.settings.image | img_url: 'master' }}">
+        <p>{{ block.settings.img-text }}</p>
+      </div>
+      <div class="desc">
+        <p>{{ block.settings.descp }} </p>
+    
+      </div>
+      <div class="next-desc">
+        <p>{{ block.settings.head }}</p>
+        <p>{{ block.settings.desc1 }} </p>
+      </div>
+    </div>
+       {% endfor %}
+  </div>
+</div>
+<style>
+  .container{
+    width:100%;
+  }
+  .container .fabric-care__hero__subtitle {
+    flex: 1;
+    max-width: 2000px;
+    padding: 20px 40px;
+    text-align: center;
+    margin: 0 auto;
+}
+.container .fabric-care__hero__subtitle p {
+   /* font-family: "Domine", serif; */
+    font-size: 16px;
+    /* font-weight: 400; */
+    line-height: 22px;
+    padding: 10px;
+    user-select: none;
+
+}
+  .guides.mn{
+    padding:30px;
+    margin:0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .guide-blocks .hang-img img {
+    height: 60px;
+    width: 60px;
+}
+  .guide-blocks .hang-img {
+    text-align: center;
+    padding:15px;
+}
+  .guide-blocks .hang-img p {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+    user-select: none;
+    /* font-family: '"Domine", serif'; */
+}
+  .guides .guide-blocks {
+    border-right: 1px solid #ddd ;
+}
+ .guide-blocks .desc p {
+    /* font-family: "Domine", serif; */
+    font-size: 15px;
+    /* font-weight: 400; */
+    line-height: 22px;
+    padding: 10px;
+    user-select: none;
+    text-align: center;
+    color: black;
+}
+ .guide-blocks .desc {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+   .guide-blocks .next-desc p {
+    /* font-family: "Domine", serif; */
+    font-size: 15px;
+    /* font-weight: 400; */
+    line-height: 22px;
+    padding:0 10px;
+    user-select: none;
+    text-align: center;
+    color: black;
+     /* margin:0; */
+}
+   .guide-blocks .next-desc p {
+    /* font-family: "Domine", serif; */
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 22px;
+    padding: 10px;
+    user-select: none;
+    text-align: center;
+    color: black;
+     margin-bottom:0px;
+}
+  .guides .guide-blocks:last-child {
+    border-right: none;
+}
+  .guides.slc{
+    display:none;
+  }
+    @media screen and (max-width: 767px){
+            .guides.slc {
+        display: block;
+        text-align: center;
+        width: 100%;
+        overflow: hidden;
+        padding: 20px 20px 50px 20px;
+        margin-bottom: 0px;
+    }
+      .guides.mn{
+         display:none;
+      }
+      .guide-blocks .hang-img {
+    text-align: center;
+    padding: 15px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+          .container .fabric-care__hero__subtitle {
+        padding: 10px 20px;
+    }
+      .container .fabric-care__hero__subtitle p{
+    font-size: 12px;
+    line-height: 12px;
+    padding: 0px;
+    margin: 0;
+      }
+      .guide-blocks .hang-img p {
+    font-size: 14px;
+    line-height: 16px;
+    margin: 0;
+}
+      .guide-blocks .desc p{
+    font-size: 12px;
+    line-height: 12px;
+    padding: 10px 0;
+    color: black;
+    margin: 0;
+      }
+      .guide-blocks .desc{
+        padding:0px;
+      }
+      .guide-blocks .next-desc p{
+    font-size: 12px;
+    line-height: 12px;
+    padding: 10px;
+    margin: 0;
+      }
+      .guide-blocks .next-desc p {
+    font-size: 12px;
+    /* font-weight: 400; */
+    line-height: 12px;
+    padding: 0;
+}
+      .guides.slc .slick-dots{
+        bottom:-5px;
+      }
+       .guides.slc .slick-dots li{
+         margin:0;
+       }
+      .guides.slc .slick-dots li button:before{
+        font-size:10px;
+      }
+.guides.slc li.slick-active button:before {
+    font-size: 15px;
+}
+      .guides.slc .next-desc , .guides.slc .desc{
+        width:85%;
+        margin:0 auto;
+      }
+      .guides.slc .slick-prev{
+    left: 0%;
+}
+     .guides.slc .slick-next{
+    right: 9%;
+}
+    }
+   @media screen and (max-width: 500px){
+     .guides.slc .slick-prev{
+    left: -3%;
+} 
+   }
+</style>
+<script>
+$('.guides.slc').slick({
+  dots: true,
+  infinite: false,
+  speed: 300,
+    nextArrow: '<button type="button" class="slick-next"><div class="next-btn" style="height:54px;width:54px;border-radius:50%;"><i class="fa fa-chevron-right" aria-hidden="true" style="position: absolute;font-size: 19px; color: #000000bd;"></i></div></button>',
+      prevArrow: '<button type="button" class="slick-prev"><div class="prev-btn" style="height:54px;width:54px;border-radius:50%;z-index: 1;position: relative;"><i class="fa fa-chevron-left" aria-hidden="true" style="position: absolute;font-size: 19px;color: #000000bd;"></i></div></button>',
+  slidesToShow: 1,
+  adaptiveHeight: true
+});
+</script>
+{% schema %}
+  {
+    "name": "care-guide",
+    "settings": [
+      {
+      "type": "text",
+      "id": "desc",
+      "label": "add content"
+    },
+       ],
+       "blocks": [
+    {
+      "type": "content-blocks",
+      "name": "content Block",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Select Image"
+        },
+        {
+          "type": "text",
+          "id": "img-text",
+          "label": "add image text"
+        },
+        {
+          "type": "richtext",
+          "id": "descp",
+          "label": "add your content"
+        },
+         {
+          "type": "text",
+          "id": "head",
+          "label": "add another heading"
+        },
+         {
+          "type": "richtext",
+          "id": "desc1",
+          "label": "add your content"
+        },
+      ]
+    }
+ 
+    ],
+     "presets": [
+    {
+      "name": "care-guide"
+    }
+  ]
+  }
+{% endschema %}

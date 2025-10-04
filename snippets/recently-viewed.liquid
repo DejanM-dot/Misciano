@@ -1,0 +1,303 @@
+<style>
+  @media only screen and (min-width: 750px)
+  {
+    .js-recentPdpBlock{ display: grid; grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr; column-gap: var(--grid-desktop-horizontal-spacing); padding: 0 10px;}
+    .recently-title h2 { margin-bottom: 40px; color: #000; /* font-family: freight-big-pro; */ font-size: 40px; /* font-weight: 400; */ text-transform: uppercase; text-align: center; margin-top: 40px; }
+  }
+  @media only screen and (max-width: 576px)
+  {
+    .js-recentPdpBlock{ display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--grid-desktop-horizontal-spacing); }
+    .c-product img{ height: 230px !important; }
+  }
+  .recently-title h2 {margin-bottom: 40px; color: #000; /* font-family: freight-big-pro; */ font-size: 40px; /* font-weight: 400; */ text-transform: uppercase; text-align: center; margin-top: 40px; }
+  .c-product{ cursor: pointer; }
+  .c-product img { width: 100%; object-fit: cover; }
+  .c-product p.c-productPrice { color: #000; text-align: center; /* font-family: "Domine", serif; */ font-size: 17px; /* font-weight: 100; */ margin-top: 0; }
+  .c-product p.c-product__title { line-height: 18px; padding-bottom: 10px; font-size: 12px; font-weight: 300 !important; min-height: 28.8px; text-transform: uppercase; color: #333; padding: 0 8px; text-align: center; }
+  a.c-product__url{ position: relative; }
+</style>
+
+<script>
+function setRecentlyViewedPdp() {
+  const KEY   = 'recently_viewed';
+  const LIMIT = 10;                    
+  const locale = {{ routes.root_url | json }};
+
+  const rec = {
+    productTitle : {{ product.title | json }},
+    productImg   : {{ product.featured_image | img_url: '' | json }},
+    productPrice : {{ product.price | money | json }},
+    productUrl   : {{ product.url | json }},
+    productId    : Number({{ product.id | json }}),
+    productVariantId : {{ product.variants[0].id | json }},
+    producthandle: {{ product.handle | json }},
+    productVendor: {{ product.vendor | json }},
+    productvariantslength : {{ product.variants.size | json }},
+    shopurl : {{ shop.url | json }},
+    variantsAvailability: ({{ product.variants | json }} || []).map(v => ({ variantId: v.id, available: v.available })),
+    id: Number({{ product.id | json }}),
+    seenAt: Date.now(),
+    handles: {},
+    meta: {}
+  };
+
+  rec.handles[locale] = rec.producthandle;
+  rec.meta[locale] = { title: rec.productTitle, img: rec.productImg, price: rec.productPrice, vendor: rec.productVendor, url: rec.productUrl };
+
+  let list = [];
+  try { list = JSON.parse(localStorage.getItem(KEY)) || []; } catch(e){}
+
+  const byId = {};
+  list.forEach(p => {
+    const pid = Number(p.productId || p.id);
+    if (!pid) return;
+    const cur = byId[pid] || { productId: pid, id: pid, handles: {}, meta: {}, seenAt: 0 };
+    Object.assign(cur, p);
+    Object.assign(cur.handles, p.handles || {});
+    Object.assign(cur.meta,    p.meta    || {});
+    cur.seenAt = Math.max(cur.seenAt || 0, p.seenAt || 0);
+    byId[pid] = cur;
+  });
+
+  if (byId[rec.productId]) {
+    const cur = byId[rec.productId];
+    Object.assign(cur, rec);
+    cur.handles = Object.assign({}, cur.handles, rec.handles);
+    cur.meta[locale] = rec.meta[locale];
+    cur.seenAt = Date.now();
+  } else {
+    byId[rec.productId] = rec;
+  }
+
+  const merged = Object.values(byId).sort((a,b)=> (b.seenAt||0)-(a.seenAt||0)).slice(0, LIMIT);
+  try { localStorage.setItem(KEY, JSON.stringify(merged)); } catch(e){}
+}
+setRecentlyViewedPdp();
+</script>
+
+<div class="recently-title">
+  <div class="title inline-richtext scroll-trigger animate--slide-in h2 related-products__heading">ARTICLES RÉCEMMENT CONSULTÉS</div>
+</div>
+<div class="js-recentPdpBlock"></div>
+
+<script>
+(function getRecentPdp () {
+  const KEY    = 'recently_viewed';
+  const locale = {{ routes.root_url | json }};
+  const contentBlocks = document.querySelectorAll('.js-recentPdpBlock');
+  const locPrefix = (loc) => (loc === '/' ? '' : loc);
+
+  let data = [];
+  try { data = JSON.parse(localStorage.getItem(KEY)) || []; } catch(e){}
+  const byId = {};
+  data.forEach(p => {
+    const pid = Number(p.productId || p.id);
+    if (!pid) return;
+    if (!byId[pid] || (p.seenAt||0) > (byId[pid].seenAt||0)) byId[pid] = p;
+  });
+  const items = Object.values(byId).sort((a,b)=> (b.seenAt||0)-(a.seenAt||0));
+
+  const html = items.map(item => {
+    const meta = item.meta || {};
+    const mLocal = meta[locale] || {};
+    const mAny = mLocal.title ? mLocal : (meta[Object.keys(meta)[0]] || {});
+    const url    = mLocal.url || item.productUrl || mAny.url || '';
+    const title  = mLocal.title || item.productTitle || mAny.title || '';
+    const img    = mLocal.img   || item.productImg   || mAny.img   || '';
+    const price  = mLocal.price || item.productPrice || mAny.price || '';
+    const vendor = mLocal.vendor|| item.productVendor|| mAny.vendor|| '';
+
+    const productId   = Number(item.productId || item.id);
+
+    return `
+      <section id="Recent" data-pid="${productId}">
+        <div class="c-product">
+          <div class="c-product__img">
+            <a class="rv-link" href="${url}"><img class="rv-img" src="${img}" alt="${title}"></a>
+          </div>
+          ${vendor ? `<div class="caption-with-letter-spacing light vendor_info rv-vendor">${vendor}</div>` : `<div class="caption-with-letter-spacing light vendor_info rv-vendor" style="display:none"></div>`}
+          <p class="c-product__title rv-title">${title}</p>
+          ${price ? `<p class="c-productPrice rv-price">${price}</p>` : `<p class="c-productPrice rv-price" style="display:none"></p>`}
+
+          <div class="collection_add_to_cart">
+            <div class="inner_add_coll">
+              <!-- KEEPING YOUR ORIGINAL ADD TO CART MARKUP/LOGIC -->
+              <button
+                id="quickadd-submit"
+                type="submit"
+                class="quick-add__submit show_cart_button_custom ${Number(item.productvariantslength)>1 ? 'contain_variants' : 'not_contain_variants'}"
+                data-id-variant ="${item.productVariantId}"
+              >
+                <span class="quickstart-button-inner">{{ 'products.product.add_to_cart' | t }}</span>
+              </button>
+              <div class="variant-checkboxes variant-checkboxes-${productId}">
+                <div class="variant-checkboxes-inner" id="variant-checkboxes-inner-${productId}"></div>
+              </div>
+            </div>
+            <div class="wishlist-button-bar">
+              <button
+                aria-label="Add to Wishlist"
+                data-with-epi="true"
+                class="swym-button swym-add-to-wishlist-view-product product_${productId}"
+                data-swaction="addToWishlist"
+                data-product-id="${productId}"
+                data-variant-id="${item.productVariantId}"
+                data-product-url="${ item.shopurl }/products/${ item.producthandle }"
+              ></button>
+            </div>
+          </div>
+        </div>
+      </section>`;
+  }).join('');
+  
+  contentBlocks.forEach(el => el.innerHTML = html);
+
+  items.forEach(item => localizeCard(item, locale));
+
+  async function localizeCard(item, loc){
+    const pid = Number(item.productId || item.id);
+    const sect = document.querySelector(`section#Recent[data-pid="${pid}"]`);
+    if (!sect) return;
+
+    let url = (item.meta && item.meta[loc] && item.meta[loc].url) || null;
+    if (!url) {
+      const knownUrl = item.productUrl || (item.meta && Object.values(item.meta).find(m => m && m.url)?.url);
+      if (knownUrl) {
+        try {
+          const html = await fetch(knownUrl, { credentials: 'same-origin' }).then(r=>r.ok?r.text():'');
+          if (html) {
+            const doc = new DOMParser().parseFromString(html, 'text/html');
+            const found = {};
+            doc.querySelectorAll('link[rel="alternate"][hreflang]').forEach(link => {
+              const href = link.getAttribute('href');
+              try {
+                const u = new URL(href, location.origin);
+                const m = u.pathname.match(/\/products\/([^\/?#]+)/);
+                if (!m) return;
+                const handle = decodeURIComponent(m[1]);
+                const mLoc = u.pathname.match(/^\/([a-zA-Z-]{2,5})\//);
+                const root = mLoc ? `/${mLoc[1]}` : '/';
+                found[root] = { handle, url: u.pathname };
+              } catch(e){}
+            });
+
+            let raw = localStorage.getItem(KEY), list=[];
+            try { list = JSON.parse(raw) || []; } catch(e){}
+            const rec = list.find(r => Number(r.productId || r.id) === pid);
+            if (rec) {
+              rec.handles = Object.assign({}, rec.handles || {});
+              rec.meta    = Object.assign({}, rec.meta    || {});
+              Object.entries(found).forEach(([k,v]) => {
+                rec.handles[k] = v.handle;
+                rec.meta[k] = Object.assign({}, rec.meta[k] || {}, { url: v.url });
+              });
+              try { localStorage.setItem(KEY, JSON.stringify(list)); } catch(e){}
+            }
+
+            if (found[loc]) url = found[loc].url;
+          }
+        } catch(e){}
+      }
+
+      if (!url && item.producthandle) {
+        url = `${locPrefix(loc)}/products/${item.producthandle}`;
+      }
+    }
+
+    if (url) {
+      const a = sect.querySelector('.rv-link');
+      if (a) a.href = url;
+    }
+
+    try {
+      if (url) {
+        const html = await fetch(url, { credentials: 'same-origin' }).then(r=>r.ok?r.text():'');
+        if (html) {
+          const doc = new DOMParser().parseFromString(html, 'text/html');
+          const og = doc.querySelector('meta[property="og:title"]');
+          const ogImg = doc.querySelector('meta[property="og:image"]');
+
+          const img = sect.querySelector('.rv-img');
+          const t   = sect.querySelector('.rv-title');
+          const vEl = sect.querySelector('.rv-vendor');
+
+          if (og && og.content && t) { t.textContent = og.content; if (img) img.alt = og.content; }
+          if (ogImg && ogImg.content && img) img.src = ogImg.content;
+
+          let localizedVendor = null;
+          const scripts = Array.from(doc.querySelectorAll('script[type="application/ld+json"]'));
+          for (const s of scripts) {
+            try {
+              const json = JSON.parse(s.textContent.trim());
+              const nodes = Array.isArray(json) ? json : [json];
+              for (const n of nodes) {
+                if (n && (n['@type'] === 'Product' || (Array.isArray(n['@type']) && n['@type'].includes('Product')))) {
+                  if (!og && typeof n.name === 'string' && t) t.textContent = n.name;
+                  if (n.brand) {
+                    if (typeof n.brand === 'string') localizedVendor = n.brand;
+                    else if (typeof n.brand.name === 'string') localizedVendor = n.brand.name;
+                  }
+                }
+              }
+            } catch(e){}
+          }
+          if (vEl) {
+            if (localizedVendor) { vEl.textContent = localizedVendor; vEl.style.display = ''; }
+          }
+
+          try {
+            let raw = localStorage.getItem(KEY), list=[];
+            try { list = JSON.parse(raw) || []; } catch(e){}
+            const rec = list.find(r => Number(r.productId || r.id) === pid);
+            if (rec) {
+              rec.meta = rec.meta || {};
+              rec.meta[locale] = Object.assign({}, rec.meta[locale] || {}, {
+                url,
+                title: (t && t.textContent) || '',
+                vendor: (vEl && vEl.textContent) || '',
+                img: (img && img.src) || rec.productImg
+              });
+              try { localStorage.setItem(KEY, JSON.stringify(list)); } catch(e){}
+            }
+          } catch(e){}
+        }
+      }
+    } catch(e){}
+
+    let handle = (item.handles && item.handles[loc]) || item.producthandle || null;
+    if (handle) {
+      try {
+        const resp = await fetch(`${locPrefix(loc)}/products/${handle}.json`);
+        if (!resp.ok) throw new Error('product.json not ok');
+        const data = await resp.json();
+        const product = data.product || {};
+        const variants = product.variants || [];
+
+        const variantContainer = sect.querySelector(`#variant-checkboxes-inner-${pid}`);
+        if (variantContainer) {
+          const variantsAvailable = Array.isArray(item.variantsAvailability) ? item.variantsAvailability : [];
+          const variantsHtml = variants.map((variant,index) => {
+            const availability = variantsAvailable.find(avail => avail.variantId === variant.id);
+            return `
+              <label for="option-${index+1}" class="${availability ? (availability.available ? 'variant-available' : 'variant-unavailable') : 'Unknown'}" data-id-variant="${variant.id}">
+                <input type="radio" id="option-${index+1}" name="options" value="${variant.title}" data-id-variant="${variant.id}">
+                ${variant.title}
+                <span>|</span>
+              </label>
+            `;
+          }).join('');
+          variantContainer.innerHTML = variantsHtml;
+        }
+      } catch(e){}
+    }
+  }
+})();
+</script>
+
+<style>
+  @media screen and (max-width: 991px) {
+    .js-recentPdpBlock {
+      display: block !important;
+    }
+  }
+</style>

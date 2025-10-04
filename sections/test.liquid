@@ -1,0 +1,350 @@
+<div class="help-center">
+ <a href="{{ section.settings.urlba }}">{{ section.settings.text1 }}</a>
+  {{ section.settings.help_title }} 
+  <div class="search-container">
+   
+    <input type="text" id="faq-search" placeholder="Search for help...">
+    <button id="clear-search" style="display: none;">✖</button>
+ <span class="kb-icon" ><svg viewBox="0 0 24 24"><path d="M11 4C7.13401 4 4 7.13401 4 11C4 14.866 7.13401 18 11 18C12.9333 18 14.6819 17.2176 15.9497 15.9497C17.2176 14.6819 18 12.9333 18 11C18 7.13401 14.866 4 11 4ZM2 11C2 6.02944 6.02944 2 11 2C15.9706 2 20 6.02944 20 11C20 13.1246 19.2628 15.0784 18.0319 16.6176L21.7071 20.2929C22.0976 20.6834 22.0976 21.3166 21.7071 21.7071C21.3166 22.0976 20.6834 22.0976 20.2929 21.7071L16.6176 18.0319C15.0784 19.2628 13.1246 20 11 20C6.02944 20 2 15.9706 2 11Z"></path></svg></span>
+    
+    </div>
+  <div id="search-results" class="faq-accordion" style="display:none"></div>
+  
+  <div class="faq-container">
+    {% for block in section.blocks %}
+      <div class="faq-category-card" data-category="category-{{ forloop.index }}">
+        <div class="faq-category-header">
+          <span>
+            {% if block.settings.svg != blank %}
+            {{ block.settings.svg }}
+            {% else %}
+              {% if block.settings.imgs != blank %}
+            <img src="{{ block.settings.imgs | img_url:'master' }}" />
+                {% endif %}
+              {% endif %}
+          </span>
+          <p>{{ block.settings.category_title }}</p>
+          <hr>
+          <span>{{ block.settings.article_count }} articles</span>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+<div class="nav_button"  style="display: none;">
+<span><span class="nav_back"><svg width="22px" height="22px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M11.336 2.253a1 1 0 0 1 1.328 0l9 8a1 1 0 0 1-1.328 1.494L20 11.45V19a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-7.55l-.336.297a1 1 0 0 1-1.328-1.494l9-8zM6 9.67V19h3v-5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v5h3V9.671l-6-5.333-6 5.333zM13 19v-4h-2v4h2z" fill="#fff"/></svg>/</span> <span class="slash"></span></span>
+</div>
+  {% for block in section.blocks %}
+  <div class="faq-details" style="display: none;" data-category="category-{{ forloop.index }}">
+    <div class="help-faq-accordion">
+      {% for i in (1..10) %}
+          {% assign quest = 'question_' | append: i %}
+          {% assign question = block.settings[quest] %}
+          {% assign ans = 'answer_' | append: i %}
+          {% assign answer = block.settings[ans] %}
+      <div class="help-accordion-head">{{ question }}</div>
+       <div class="help-accordion-content">{{ answer }}</div>
+        {% endfor %}
+    </div>
+  </div>
+    {% endfor %}
+  
+<style>
+body.page-help .faq-container { display: flex; flex-wrap: wrap; gap: 28px; justify-content: center; padding:50px 0 ; }
+body.page-help .faq-category-card { width: 352px; background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); cursor: pointer; transition: transform 0.3s ease}
+body.page-help .faq-category-header { display: flex; justify-content: space-between; align-items: center;flex-direction: column; }
+body.page-help .faq-details { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); width: 50%; margin: auto; }
+body.page-help .back-button { background: #007BFF; color: white; padding: 10px; border: none; cursor: pointer; margin-bottom: 10px; }
+body.page-help .accordion-item { border-bottom: 1px solid #ddd; }
+body.page-help .accordion-button { width: 100%; padding: 10px; text-align: left; background: #f9f9f9; border: none; cursor: pointer; }
+body.page-help .accordion-content { padding: 10px; background: #fff; display: none; }
+body.page-help .search-container { position: relative; width: 100%; }
+#faq-search { width: 100%; padding: 10px; margin-bottom: 20px; }
+#clear-search { position: absolute; right: 10px; top: 10px; background: transparent; border: none; cursor: pointer; font-size: 16px; }
+body.page-help{background-image: url('{{ section.settings.background }}');background-size: cover;background-position: center top;background-repeat: no-repeat;background-attachment: fixed;}
+body.page-help:after {background-color: rgba(0, 0, 0, 0.6);content:"";position:fixed;top:0;left:0;height:100%;width:100%;z-index:-1}
+body.page-help main#MainContent {margin: 0;}
+body.page-help header ,body.page-help footer, body.page-help .custom-announcement{display:none !important;}
+body.page-help .help-center h1{font-weight: 400 ;text-transform: uppercase;font-size: 85px;line-height: 65px;color: #fff;text-align: center;margin: 0;/* font-family: FreightBigProMedium-Regular; */}
+body.page-help .help-center a{font-family: var(--font-heading-family);text-decoration: none;color: #fff;font-size: 30px;font-weight: 500;display: flex;align-items: center;justify-content: center;padding: 40px 0;}
+body.page-help .help-center > p{margin: 0;color:rgba(255, 255, 255, 0.8);font-size:18px;text-align: center;padding: 12px 0 15px;/* font-family: "Domine", serif; */font-weight:500;}
+body.page-help .search-container {max-width: 40%;margin: 0 auto;}
+body.page-help #faq-search {width: 100%;padding: 10px 20px 10px 40px;margin-bottom: 20px;min-height: 60px;border-radius: 10px;border: 4px solid #424342;position:relative;}
+body.page-help .search-container #faq-search::placeholder {font-size:18px;/* font-family: "Domine", serif; */color:#757575;font-weight:600;}
+body.page-help .search-container .kb-icon svg {height: 22px;width: 22px;fill: #424342;}
+body.page-help .search-container  span.kb-icon {position: absolute;top: 44%;left: 14px;transform: translateY(-54%);}
+body.page-help .faq-category-card .faq-category-header p{font-family: var(--font-heading-family), var(--font-body-family), sans-serif; text-transform: uppercase !important;color: #000;/* font-family: FreightBigProMedium-Regular; */font-weight: 700;margin: 1rem 0;}
+body.page-help .faq-category-card .faq-category-header hr {color: black;height: 1px;width: 87px;margin: 2rem 0;}
+body.page-help .faq-category-card:hover{transform: translateY(-10px);cursor:pointer;}
+.nav_button svg{height: 22px;width: 22px;fill:rgb(0 0 0 / 70%);margin-right: 7px;display: inline-flex;position: relative;top: 4px;}
+body.page-help .nav_button span {display: flex;gap: 7px;align-items: baseline;color: #fff;font-size: 18px;}
+.help-accordion-content{overflow:hidden;transition:max-height .4s ease-in-out,padding .3s ease-in-out;padding:0 15px}
+.help-accordion-head{cursor:pointer;padding:10px 15px;/* font-weight: 400; */transition:background .3s ease-in-out;/* font-family:brandon-grotesque,sans-serif; */ position: relative;}
+.help-accordion-head:after { content: "+"; position: absolute; right: 20px; /* top: 53%; */ top: 18px; display: flex ; width: 12px; font-size: 20px; /* font-family: brandon-grotesque, sans-serif; */ height: 12px; align-items: center; justify-content: center; text-align: center; }
+.open.help-accordion-head:after {content: "-";}
+.help-accordion-content.active{max-height:500px;padding:15px;margin-bottom:20px}
+.page-help .nav_button {width: 50%;margin: auto;}
+span.nav_back {cursor: pointer;}
+.faq-category-header img {max-width: 100px;width: 100%;}
+</style>
+
+<script>
+ $(document).ready(function() {
+    $(".faq-details").hide(); 
+    $(".faq-category-card").on("click", function() {
+        let category = $(this).data("category"); 
+      let headname = $(this).find("p").text();
+      $(".slash").text(headname);
+        $(".faq-details").hide(); 
+      $('.help-center').hide();
+      $('.nav_button').show();
+        $(".faq-details[data-category='" + category + "']").show(); 
+    });
+       $(".help-accordion-content").hide(); 
+    $(".help-accordion-head").on("click", function () {
+        let content = $(this).next(".help-accordion-content");
+      $(this).toggleClass('open');
+        $(".help-accordion-content").not(content).slideUp();
+        content.slideToggle();
+    });
+   $(".nav_back").on("click", function () {
+     $('.faq-details').hide();
+     $('.nav_button').hide();
+     $('.help-center').show();
+    });
+});
+
+  document.addEventListener("DOMContentLoaded", function () {
+    const searchInput = document.getElementById("faq-search");
+    const clearButton = document.getElementById("clear-search");
+    const faqCards = document.querySelectorAll(".faq-category-card");
+    const faqDetails = document.querySelectorAll(".faq-details");
+
+    function filterFAQs() {
+        const searchText = searchInput.value.toLowerCase();
+
+        if (searchText === "") {
+            // Show all categories and questions when search is empty
+            faqCards.forEach(card => card.style.display = "block");
+            faqDetails.forEach(detail => {
+                detail.style.display = "none"; // Hide details initially
+                detail.querySelectorAll(".help-accordion-head, .help-accordion-content").forEach(item => {
+                    item.style.display = "block"; // Show all questions
+                });
+            });
+            clearButton.style.display = "none"; // Hide clear button
+            return;
+        }
+        let hasResults = false;
+        faqCards.forEach(card => {
+            const categoryText = card.querySelector("p").textContent.toLowerCase();
+            const category = card.getAttribute("data-category");
+            const relatedDetail = document.querySelector(`.faq-details[data-category="${category}"]`);
+            let questionMatched = false;
+
+            if (relatedDetail) {
+                const questions = relatedDetail.querySelectorAll(".help-accordion-head");
+                questions.forEach(question => {
+                    const questionText = question.textContent.toLowerCase();
+                    const answerContent = question.nextElementSibling;
+                    if (questionText.includes(searchText)) {
+                        question.style.display = "block";
+                        answerContent.style.display = "block";
+                        questionMatched = true;
+                        hasResults = true;
+                    } else {
+                        question.style.display = "none";
+                        answerContent.style.display = "none";
+                    }
+                });
+                relatedDetail.style.display = questionMatched ? "block" : "none";
+            }
+            if (categoryText.includes(searchText) || questionMatched) {
+                card.style.display = "block";
+                hasResults = true;
+            } else {
+                card.style.display = "none";
+            }
+        });
+        clearButton.style.display = searchText ? "inline-block" : "none";
+    }
+
+    // Event listener for search input
+    searchInput.addEventListener("input", filterFAQs);
+
+    // Clear button functionality
+    clearButton.addEventListener("click", function () {
+        searchInput.value = "";
+        filterFAQs(); // Call filter function to reset everything
+    });
+});
+
+</script>
+
+  
+
+
+  {% schema %}
+{
+  "name": "Help Center",
+  "settings": [
+    {
+"type": "url",
+ "id": "background",
+    "label": "Background Image for Body only url"
+},
+  {
+    "type": "text",
+    "id": "text1",
+    "label": "Add text For Back to Home"
+  },
+    {
+      "type":"richtext",
+      "id":"help_title",
+      "label":"Help title"
+    },
+    {
+"type": "url",
+ "id": "urlba",
+    "label": "Add Url for page redirect if click"
+}
+  ],
+  "blocks": [
+    {
+      "type": "category",
+      "name": "FAQ Category",
+      "settings": [
+         {
+          "type": "html",
+          "id": "svg",
+          "label": "Add Svg"
+        },
+        {
+          "type":"image_picker",
+          "id":"imgs",
+          "label":"Image"
+        },
+        {
+          "type": "text",
+          "id": "category_title",
+          "label": "Category Title"
+        },
+        {
+          "type": "text",
+          "id": "article_count",
+          "label": "Number of Articles"
+        },
+        {
+          "type":"header",
+          "content":"Accordion content"
+        },
+        {
+          "type":"text",
+          "id":"question_1",
+          "label":"Question"
+        },
+        {
+          "type":"richtext",
+          "id":"answer_1",
+          "label":"Answer"
+        },
+        {
+          "type":"text",
+          "id":"question_2",
+          "label":"Question"
+        },
+        {
+          "type":"richtext",
+          "id":"answer_2",
+          "label":"Answer"
+        },
+        {
+          "type":"text",
+          "id":"question_3",
+          "label":"Question"
+        },
+        {
+          "type":"richtext",
+          "id":"answer_3",
+          "label":"Answer"
+        },
+        {
+          "type":"text",
+          "id":"question_4",
+          "label":"Question"
+        },
+        {
+          "type":"richtext",
+          "id":"answer_4",
+          "label":"Answer"
+        },
+        {
+          "type":"text",
+          "id":"question_5",
+          "label":"Question"
+        },
+        {
+          "type":"richtext",
+          "id":"answer_5",
+          "label":"Answer"
+        },
+        {
+          "type":"text",
+          "id":"question_6",
+          "label":"Question"
+        },
+        {
+          "type":"richtext",
+          "id":"answer_6",
+          "label":"Answer"
+        },
+        {
+          "type":"text",
+          "id":"question_7",
+          "label":"Question"
+        },
+        {
+          "type":"richtext",
+          "id":"answer_7",
+          "label":"Answer"
+        },
+        {
+          "type":"text",
+          "id":"question_8",
+          "label":"Question"
+        },
+        {
+          "type":"richtext",
+          "id":"answer_8",
+          "label":"Answer"
+        },
+        {
+          "type":"text",
+          "id":"question_9",
+          "label":"Question"
+        },
+        {
+          "type":"richtext",
+          "id":"answer_9",
+          "label":"Answer"
+        },
+        {
+          "type":"text",
+          "id":"question_10",
+          "label":"Question"
+        },
+        {
+          "type":"richtext",
+          "id":"answer_10",
+          "label":"Answer"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Help Center"
+    }
+  ]
+}
+{% endschema %}

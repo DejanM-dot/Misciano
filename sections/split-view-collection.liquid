@@ -1,0 +1,145 @@
+{% schema %}
+{
+  "name": "Split View Collection",
+  "settings": [
+    {
+      "type": "collection",
+      "id": "selected_collection",
+      "label": "Choose a collection"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Split View Collection"
+    }
+  ]
+}
+{% endschema %}
+
+<div class="split-view-section">
+  <div class="left-side">
+    {% if section.settings.selected_collection.products_count > 0 %}
+      {% assign first_product = section.settings.selected_collection.products.first %}
+      <a href="{{ first_product.url }}"
+        ><img src="{{ first_product.featured_image | img_url: 'master' }}" alt="{{ first_product.title }}"
+      ></a>
+    {% else %}
+      <p>No products in this collection.</p>
+    {% endif %}
+  </div>
+
+  <div class="right-side">
+    {% if section.settings.selected_collection.products_count > 0 %}
+      {% assign select = section.settings.selected_collection.handle %}
+      {% for product in collections[select].products limit: 8 %}
+        <a href="{{ product.url }}">
+          <div class="product-item">
+            <img src="{{ product.featured_image | img_url: 'master' }}" alt="{{ product.title }}">
+            {% comment %}    <p class="vendor">{{ product.vendor }}</p> {% endcomment %}
+            <p class="title">{{ product.title }}</p>
+            <p class="price">{{ product.price | money }}</p>
+            <p class="buy-here">acheter ici</p>
+          </div>
+        </a>
+      {% endfor %}
+    {% endif %}
+  </div>
+</div>
+
+<style>
+   .split-view-section {
+      display: flex;
+     gap:5px;
+  }
+
+  .split-view-section .left-side {
+      width: 50%;
+      padding-top: 5px;
+      position: sticky;
+      top: 100px;
+      height: 100vh;
+  }
+  .split-view-section .left-side a , .split-view-section a{
+    width:100%;
+        text-decoration: none;
+      color: #000;
+  }
+  .split-view-section .left-side img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover ;
+    object-position:top;
+  }
+  .split-view-section .right-side {
+      width: 50%;
+      right: 0;
+      top: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5px;
+        PADDING: 5px 5px 5px 0;
+  }
+
+    .split-view-section .product-item {
+      margin-bottom: 0px;
+      background: white;
+  }
+
+    .split-view-section .product-item img {
+      width: 100%;
+    }
+    .split-view-section .product-item p {
+      text-align: center;
+    }
+    .split-view-section .product-item p:last-child {
+      font-weight: normal;
+      color: #555;
+    }
+     .split-view-section p.vendor{
+          font-size: 15px;
+      line-height: 17px;
+      font-weight:400;
+       margin:0;
+    }
+    .split-view-section p.title {
+      font-size: 12px;
+      line-height: 14px;
+      padding: 0;
+      height: 18px;
+      margin: 5px 0;
+  }
+    .split-view-section p.price {
+      font-size: 18px;
+      font-weight: 500;
+      margin: 10px 0;
+  }
+     .split-view-section p.buy-here {
+      padding: 10px 20px;
+      width: auto;
+      text-transform: uppercase;
+      font-size: 13px;
+      color: #000;
+      user-select: none;
+      font-weight: 600;
+      border: 1px solid;
+      margin: 0;
+  }
+    @media (max-width:768px){
+      .split-view-section .left-side{
+        display:none;
+      }
+      .split-view-section .right-side{
+        width:100%;
+        padding:0 0;
+      }
+      .split-view-section p.buy-here{
+          border: 1px solid grey;
+      }
+      .split-view-section {
+      display: flex;
+      gap: 5px;
+      width: 100%;
+        padding: 30px 0;
+  }
+    }
+</style>

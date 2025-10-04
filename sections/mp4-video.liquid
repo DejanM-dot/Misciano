@@ -1,0 +1,66 @@
+{% assign dv = section.settings.video %}
+{% assign mv = section.settings.mob_video %}
+{% assign dprev = dv.preview_image %}
+{% assign mprev = mv.preview_image %}
+
+{% if dv.sources and dv.sources.size > 0 %}
+  {% assign durl = dv.sources[1].url | default: dv.sources[0].url %}
+  {% assign murl = mv.sources[1].url | default: mv.sources[0].url %}
+  {% assign d_pad = 56.25 %}
+  {% if dprev and dprev.width and dprev.height %}
+    {% assign d_pad = 100 | times: dprev.height | divided_by: dprev.width %}
+  {% endif %}
+  {% assign m_pad = 56.25 %}
+  {% if mprev and mprev.width and mprev.height %}
+    {% assign m_pad = 100 | times: mprev.height | divided_by: mprev.width %}
+  {% endif %}
+
+  <div class="custom_video">
+    <!-- Desktop -->
+    <div class="desktop_view" style="position:relative;width:100%;padding-top: {{ d_pad }}%;">
+      <video
+        autoplay loop muted playsinline preload="metadata"
+        {% if dprev %}poster="{{ dprev | image_url: width: 1600 }}"{% endif %}
+        style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;">
+        <source src="{{ durl }}" type="video/mp4">
+      </video>
+    </div>
+
+    <!-- Mobile -->
+    {% if murl %}
+      <div class="mobile_view" style="position:relative;width:100%;padding-top: {{ m_pad }}%;">
+        <video
+          autoplay loop muted playsinline preload="metadata"
+          {% if mprev %}poster="{{ mprev | image_url: width: 1200 }}"{% endif %}
+          style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;">
+          <source src="{{ murl }}" type="video/mp4">
+        </video>
+      </div>
+    {% endif %}
+  </div>
+{% endif %}
+
+
+{% schema %}
+{
+  "name": "Mp4 video",
+  "class": "mp4-video",
+  "settings": [
+    {
+      "type": "video",
+      "id": "video",
+      "label": "Upload video for desktop"
+    },
+    {
+      "type": "video",
+      "id": "mob_video",
+      "label": "Upload video for mobile"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Mp4 video"
+    }
+  ]
+}
+{% endschema %}

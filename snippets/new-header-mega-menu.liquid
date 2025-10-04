@@ -1,0 +1,102 @@
+<div class="navbar new-mega-menu">
+  {%- assign displayed_links = '' -%}
+  {%- for link in section.settings.menu.links -%}
+    {% assign link_added = false %}
+
+    {% for block in section.blocks %}
+      {% assign blk_title = block.settings.blk_title | handleize %}
+      {% assign lnk_title = link.title | handleize %}
+
+      {% if blk_title == lnk_title and link_added == false %}
+        <div class="dropdown">
+          <button class="dropbtn">{{ link.title }}</button>
+          <div class="dropdown-content">
+            <div class="row {% if block.settings.slide_menu %} slide-menu-image {% endif %}">
+              {% for i in (1..6) %}
+                {% assign mega_img = 'mega_img' | append: i %}
+                {% assign image = block.settings[mega_img] %}
+                {% assign mega_img_link = 'img_link' | append: i %}
+                {% assign mega_link = block.settings[mega_img_link] %}
+                {% if image != blank %}
+                  <div class="column">
+                    {% if mega_link != blank %} <a href="{{ mega_link }}"> {% endif %}
+                    <img src="{{ image | img_url:'master' }}">
+                    {% if mega_link != blank %} </a> {% endif %}
+                  </div>
+                {% endif %}
+              {% endfor %}
+              {% assign menu1 = block.settings.menu1.links %}
+              {% if menu1 != blank %}
+                <div class="column">
+                  {% for link in menu1 %}
+                    <div class="{% if link.links.size > 0 %}accordion-item {% endif %} text-menu">
+                      <a href="{{ link.url }}" class="menu_1 {% if link.links.size > 0 %}accordion-link{% endif %}">
+                        {{ link.title }}
+                        {% if link.links.size > 0 %}➛{% endif %}
+                      </a>
+
+                      {% if link.links.size > 0 %}
+                        <ul class="child-links">
+                          {% for child_link in link.links %}
+                            <li>
+                              <a href="{{ child_link.url }}">{{ child_link.title }}</a>
+                            </li>
+                          {% endfor %}
+                        </ul>
+                      {% endif %}
+                    </div>
+                  {% endfor %}
+                </div>
+              {% endif %}
+              {% assign menu2 = block.settings.menu2.links %}
+              {% if menu2 != blank %}
+                {% comment %}
+                  <div class="column">
+                    {% for link in menu2 %}
+                      <a href="{{ link.url }}" class="menu_2">{{ link.title }}</a>
+                      {% if link.links.size > 0 %}
+                        <!-- Add the accordion button once for the parent link -->
+                        <button class="accordion">{{ link.title }} Submenu</button>
+                        <div class="accordion-content">
+                          {% for childlink in link.links %}
+                            <a href="{{ childlink.url }}">{{ childlink.title }}</a>
+                          {% endfor %}
+                        </div>
+                      {% endif %}
+                    {% endfor %}
+                  </div>
+                {% endcomment %}
+                <div class="column">
+                  {% for link in menu2 %}
+                    <div class="{% if link.links.size > 0 %}accordion-item {% endif %} text-menu">
+                      <a href="{{ link.url }}" class="menu_1 {% if link.links.size > 0 %}accordion-link{% endif %}">
+                        {{ link.title }}
+                        {% if link.links.size > 0 %}➛{% endif %}
+                      </a>
+
+                      {% if link.links.size > 0 %}
+                        <ul class="child-links">
+                          {% for child_link in link.links %}
+                            <li>
+                              <a href="{{ child_link.url }}">{{ child_link.title }}</a>
+                            </li>
+                          {% endfor %}
+                        </ul>
+                      {% endif %}
+                    </div>
+                  {% endfor %}
+                </div>
+              {% endif %}
+            </div>
+          </div>
+        </div>
+        {%- assign link_added = true %}
+      {% endif %}
+    {% endfor %}
+
+    <!-- Only display normal link if it's not part of any dropdown -->
+    {% if link_added == false %}
+      <a class="mega-links" href="{{ link.url }}">{{ link.title }}</a>
+    {% endif %}
+  {%- endfor -%}
+</div>

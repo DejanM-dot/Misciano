@@ -1,0 +1,205 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_with_text_new_YFHAVt": {
+      "type": "image-with-text-new",
+      "settings": {
+        "banner": "shopify://shop_images/freepik__heres-your-revised-prompt-with-emphasis-on-maintai__63963.png",
+        "sub_heading": "<h3>DECOUVREZ LES</h3>",
+        "heading": "<h1>Codes Promo Misciano</h1>"
+      }
+    },
+    "student_discount_block_h7h8yB": {
+      "type": "student-discount-block",
+      "blocks": {
+        "collection_fMpPKV": {
+          "type": "collection",
+          "settings": {
+            "img_block": "shopify://shop_images/BLACK-StudentBeans_Wordmark_Violet_copy_1200x_39545511-3391-4f23-b6fb-e135abf4c42d.png",
+            "button_txt": "S'inscrire ici",
+            "button_link": "#"
+          }
+        },
+        "collection_VKHrMj": {
+          "type": "collection",
+          "settings": {
+            "img_block": "shopify://shop_images/GOCERTIFY_1200x_3d7de107-c5cd-4fe6-adf9-2045c7e84213.png",
+            "button_txt": "S'inscrire ici",
+            "button_link": "#"
+          }
+        },
+        "collection_j3f9Kc": {
+          "type": "collection",
+          "settings": {
+            "img_block": "shopify://shop_images/BLACK-YD_Long_Logo_copy_1_1200x_606eb80e-6acc-4edc-be52-5653dfc1a325.png",
+            "button_txt": "S'inscrire ici",
+            "button_link": "#"
+          }
+        }
+      },
+      "block_order": [
+        "collection_fMpPKV",
+        "collection_VKHrMj",
+        "collection_j3f9Kc"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "<p>Chez <strong>Misciano</strong>, nous avons à cœur de vous offrir des créations raffinées, conçues avec passion et savoir-faire en Italie. Chaque pièce est fabriquée à partir de matières de haute qualité pour garantir une élégance intemporelle et un confort absolu. Pour vous remercier de votre fidélité, nous mettons régulièrement à votre disposition des <strong>codes promo exclusifs</strong>, vous permettant d’accéder à nos collections à prix réduits.</p><h4></h4>"
+      }
+    },
+    "student_image_block_EeGx4E": {
+      "type": "student-image-block",
+      "blocks": {
+        "collection_JrcPtD": {
+          "type": "collection",
+          "settings": {
+            "img_block": "shopify://shop_images/STUDENT-IMAGE-01_14_1200x_99deffdf-0af5-42ed-a289-33632e3e0932.jpg",
+            "heading": "PROMOS ÉTUDIANTES",
+            "subheading": "Bonnes affaires pour étudiants",
+            "button_txt": "Acheter maintenant",
+            "button_link": "#"
+          }
+        },
+        "collection_Bjm6AV": {
+          "type": "collection",
+          "settings": {
+            "img_block": "shopify://shop_images/STUDENT-IMAGE-02_14_1200x_4bbd6e34-e87a-4446-aec0-5d63a164fd19.jpg",
+            "heading": "SOIRÉES ÉTUDIANTES",
+            "subheading": "Les essentiels de soirées",
+            "button_txt": "Acheter maintenant",
+            "button_link": "#"
+          }
+        },
+        "collection_XKrqy6": {
+          "type": "collection",
+          "settings": {
+            "img_block": "shopify://shop_images/STUDENT-IMAGE-03_14_1200x_dc2293ef-bdd8-457e-9774-5ef1669e154a.jpg",
+            "heading": "SILHOUETTES SOPHISTIQUEES",
+            "subheading": "Les essentiels formels",
+            "button_txt": "Acheter maintenant",
+            "button_link": "#"
+          }
+        }
+      },
+      "block_order": [
+        "collection_JrcPtD",
+        "collection_Bjm6AV",
+        "collection_XKrqy6"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": ""
+      }
+    },
+    "rich_text_93NGER": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_bmMBWn": {
+          "type": "heading",
+          "settings": {
+            "heading": "Les codes promo du moment",
+            "heading_size": "h1"
+          }
+        },
+        "text_hbjw9D": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Chez <strong>Misciano</strong>, nous avons à cœur de vous offrir des créations raffinées, conçues avec passion et savoir-faire en Italie. </p><p>Chaque pièce est fabriquée à partir de matières de haute qualité pour garantir une élégance intemporelle et un confort absolu. Pour vous remercier de votre fidélité, nous mettons régulièrement à votre disposition des <strong>codes promo exclusifs</strong>, vous permettant d’accéder à nos collections à prix réduits.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_bmMBWn",
+        "text_hbjw9D"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "multicolumn_chiLCF": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_NA8xeh": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Avis_de_recherche_1200_x_134_mm.png",
+            "title": "",
+            "text": "<p>Profitez d'une remise de 5% sur la collection beachwear avec le code promo  <strong>SUMMER2025</strong></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_R4b4Nm": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Avis_de_recherche_1200_x_134_mm_1.png",
+            "title": "",
+            "text": "<p>Profitez d'une remise de 5% toutes nos ceintures en cuir avec le code promo <strong>WELIKEBELT</strong></p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_ng9kQB": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/cachemire.png",
+            "title": "",
+            "text": "<p>Profitez d'une remise de 10% toutes nos cahemires avec le code promo <strong>CACHEMIRE10</strong></p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_NA8xeh",
+        "column_R4b4Nm",
+        "column_ng9kQB"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_new_YFHAVt",
+    "student_discount_block_h7h8yB",
+    "student_image_block_EeGx4E",
+    "rich_text_93NGER",
+    "multicolumn_chiLCF"
+  ]
+}

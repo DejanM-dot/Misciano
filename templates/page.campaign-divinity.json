@@ -1,0 +1,213 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "home_image_jePGjf": {
+      "type": "home-image",
+      "disabled": true,
+      "settings": {
+        "banner": "shopify://shop_images/DIVINITY-BLOCK-1-BANNER-FR.jpg",
+        "mob_banner": "shopify://shop_images/DIVINITY-BLOCK-1-BANNER-MOB-FR.jpg",
+        "link": ""
+      }
+    },
+    "rich_text_wFdbEN": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_qwrTGd": {
+          "type": "heading",
+          "settings": {
+            "heading": "Les tissus du programme Velaris",
+            "heading_size": "h0"
+          }
+        },
+        "text_fUiq7j": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Chez Misciano, l’élégance ne se conçoit jamais sans conscience. C’est dans cette quête d’allier raffinement et responsabilité que nous avons développé le programme <strong>Velaris. </strong> Les tissus issus du programme sont conçus à partir de matériaux recyclés, pensé pour conjuguer fluidité et durabilité.</p><h2>Un programme avant tout, bien plus qu’un tissu</h2><p><strong>Velaris c’est un véritable programme Misciano.</strong> Il incarne une vision globale où chaque étape – de la sélection des matériaux à la conception des pièces – s’inscrit dans une démarche responsable et transparente. Avec Velaris, nous avons imaginé un programme textile qui réunit innovation technologique, recyclage de ressources existantes et exigence esthétique. Chaque fil, chaque étoffe Velaris devient ainsi l’expression d’un engagement collectif : réduire l’impact environnemental tout en préservant l’excellence du vêtement. En choisissant Velaris, vous ne portez pas uniquement une matière, mais vous rejoignez une philosophie : celle d’une mode consciente, porté par l’avenir.</p><h2>Un programme né de l’innovation responsable</h2><p>Le <strong>Velaris</strong> est le fruit d’un procédé de transformation avancé qui redonne vie à des matériaux déjà existants. Plutôt que de puiser dans de nouvelles ressources, cette fibre raffinée est obtenue à partir de fragments recyclés soigneusement sélectionnés, puis sublimés en une matière d’exception.<br/><br/>Ce procédé, respectueux de l’environnement, s’inscrit dans la volonté de Misciano : créer des tissus nobles, à la fois responsables et luxueux, sans compromis sur la qualité.</p><h2>De la fabrication à la distribution</h2><p>La création de nos produits à partir du programme <strong>Velaris</strong> repose sur un cycle vertueux. Les matériaux recyclés sont collectés, purifiés et réduits en de fines particules. Ces dernières sont ensuite transformées en filaments d’une finesse extrême, qui serviront à tisser une étoffe souple et résistante.<br/><br/>Grâce à une technologie de filage innovante, les fibres Velaris acquièrent une texture lisse, un tombé fluide et une légèreté incomparable. Ce savoir-faire permet d’obtenir un textile aussi agréable à porter qu’élégant à contempler.</p><p>Le programme <strong>Velaris</strong> s’étend à l’ensemble de notre chaîne de production. Pratiquement tous nos fournisseurs et partenaires sont aujourd’hui intégrés à cette démarche. Chacun de nos sous-traitants adhère à une <strong>charte Velaris</strong>, un document exigeant qui définit des standards élevés en matière de transparence, de respect environnemental et de qualité textile. Cette charte engage nos partenaires à suivre des pratiques responsables à chaque étape, depuis la sélection des matières recyclées jusqu’aux finitions les plus délicates. Ainsi, Velaris devient un langage commun qui unit l’ensemble des acteurs Misciano autour d’une même vision : une mode éthique, partagée et durable.</p><h2>Les caractéristiques uniques des tissus Velaris</h2><ul><li><strong>Fluidité et élégance</strong> : un tombé soyeux qui épouse les lignes du corps et magnifie la silhouette.<br/></li><li><strong>Résistance et durabilité</strong> : un tissu pensé pour traverser les saisons et conserver sa tenue au fil du temps.<br/></li><li><strong>Respirabilité</strong> : une fibre qui laisse la peau respirer et accompagne le confort du quotidien.<br/></li><li><strong>Légèreté</strong> : un textile aérien qui sublime les mouvements et confère une sensation de douceur inégalée.<br/></li><li><strong>Responsabilité</strong> : issu exclusivement de matériaux recyclés, Velaris incarne l’engagement écologique de Misciano.<br/></li></ul><h2>Velaris, une nouvelle définition de la mode</h2><p>À travers <strong>Velaris</strong>, Misciano redéfinit l’idée même de la mode : non plus comme une simple expression esthétique, mais comme une alliance subtile entre innovation textile, respect de l’environnement et élégance intemporelle.<br/><br/>Ce tissu n’est pas seulement une matière : il est le symbole d’un style de vie, celui d’une femme qui choisit la beauté tout en restant fidèle à des valeurs de conscience et de durabilité.</p><h2>Des créations exclusives signées Misciano</h2><p>Misciano utilise son programme <strong>Velaris</strong> pour donner vie à des pièces d’exception : robes aériennes, ensembles fluides, tenues de plage raffinées… Chaque création révèle l’âme du tissu, entre douceur, éclat et intemporalité.<br/><br/>En choisissant une pièce confectionnée avec le programme Velaris, vous optez pour bien plus qu’un vêtement : une empreinte durable et élégante qui traverse le temps.</p><p><strong>Velaris est une exclusivité Misciano, un programme qui incarne la rencontre entre savoir-faire textile et engagement responsable.</strong></p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_qwrTGd",
+        "text_fUiq7j"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "mp4_video_JXPgcX": {
+      "type": "mp4-video",
+      "disabled": true,
+      "settings": {
+        "video": "shopify://files/videos/0a30c73c3102404dbc67df2eefe38bdc.mp4",
+        "mob_video": "shopify://files/videos/mobii.mp4"
+      }
+    },
+    "rich_text_aWW3GL": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_XgB6xH": {
+          "type": "heading",
+          "settings": {
+            "heading": "nos produits issus du programme velaris",
+            "heading_size": "h1"
+          }
+        },
+        "text_GBFfGa": {
+          "type": "text",
+          "settings": {
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_XgB6xH",
+        "text_GBFfGa"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "home_collections_pdP4UE": {
+      "type": "home-collections",
+      "blocks": {
+        "collection_BhwJpc": {
+          "type": "collection",
+          "settings": {
+            "coll": "jupes",
+            "coll_imgs": "shopify://shop_images/jupe-longue-pliseee-a-degrade-beige-9602842.jpg"
+          }
+        },
+        "collection_KVaMdj": {
+          "type": "collection",
+          "settings": {
+            "coll": "robes",
+            "coll_imgs": "shopify://shop_images/robe-drapee-en-crepe-beige-a-encolure-contrastee-3271126.jpg"
+          }
+        },
+        "collection_8YPYz9": {
+          "type": "collection",
+          "settings": {
+            "coll": "pulls-cardigans",
+            "coll_imgs": "shopify://shop_images/pull-blanc-ajoure-en-cachemire-a-col-montant-et-sequins-1309069.jpg"
+          }
+        },
+        "collection_iLPGjJ": {
+          "type": "collection",
+          "settings": {
+            "coll": "combinaisons",
+            "coll_imgs": "shopify://shop_images/combinaison-blanche-bustier-a-manches-illusion-perlees-2388959.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "collection_BhwJpc",
+        "collection_KVaMdj",
+        "collection_8YPYz9",
+        "collection_iLPGjJ"
+      ],
+      "settings": {}
+    },
+    "home_image_UVephe": {
+      "type": "home-image",
+      "disabled": true,
+      "settings": {
+        "banner": "shopify://shop_images/BANNER-DIVINITY_1.jpg",
+        "mob_banner": "shopify://shop_images/MOB-BANNER-DIVINITY_1.jpg",
+        "link": ""
+      }
+    },
+    "home_collections_PxaQAq": {
+      "type": "home-collections",
+      "blocks": {
+        "collection_b7yzxz": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/MINI-LANDSCAPE-DIVINITY-1_1.jpg"
+          }
+        },
+        "collection_zXCQnE": {
+          "type": "collection",
+          "settings": {
+            "coll": "",
+            "coll_imgs": "shopify://shop_images/MINI-LANDSCAPE-DIVINITY-2_1.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "collection_b7yzxz",
+        "collection_zXCQnE"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "featured_collection_8CHaHX": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "invitee-a-un-mariage",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "full_width": true,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": true,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "home_image_jePGjf",
+    "rich_text_wFdbEN",
+    "mp4_video_JXPgcX",
+    "rich_text_aWW3GL",
+    "home_collections_pdP4UE",
+    "home_image_UVephe",
+    "home_collections_PxaQAq",
+    "featured_collection_8CHaHX"
+  ]
+}

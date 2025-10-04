@@ -1,0 +1,245 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "wishlist_plus_wishlist_pdp_button_yYDe9J": {
+          "type": "shopify://apps/wishlist-plus/blocks/wishlist-pdp-button/80c3b1fc-3a8f-407e-8367-ffdeebb8b612",
+          "settings": {
+            "swym_atw_button_icon": "heart",
+            "swym_atw_icon_thickness": 1.7,
+            "swym_atw_display_btn_text": false,
+            "swym_button_position": "product_image_top_right",
+            "swym_atw_button_vertical_offset": 0,
+            "swym_atw_full_width": false,
+            "swym_atw_button_alignment": "center",
+            "swym_add_to_wishlist_color": "rgba(0,0,0,0)",
+            "swym_added_to_wishlist_color": "#222222",
+            "swym_button_text_color": "#121212",
+            "swym_atw_border_color": "#000000",
+            "swym_atw_border_thickness": 0,
+            "swym_atw_button_border_radius": 0,
+            "swym_enable_hover_customization": false,
+            "swym_hover_add_to_wishlist_color": "#000000",
+            "swym_hover_added_to_wishlist_color": "#222222",
+            "swym_hover_button_text_color": "#ffffff",
+            "swym_hover_atw_border_color": "#000000",
+            "swym_hover_atw_border_thickness": 0,
+            "swym_hover_atw_button_border_radius": 0,
+            "swym_custom_css": ""
+          }
+        },
+        "vendor": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "{{ product.vendor }}",
+            "text_style": "uppercase"
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle",
+            "show_quantity_selector": false,
+            "quantity_selector_type": "dropdown"
+          }
+        },
+        "quantity_selector": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {
+            "quantity_selector_type": "dropdown"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false,
+            "show_delivery": true
+          }
+        },
+        "description": {
+          "type": "description",
+          "disabled": true,
+          "settings": {}
+        },
+        "share": {
+          "type": "share",
+          "disabled": true,
+          "settings": {
+            "share_label": "Share"
+          }
+        },
+        "collapsible_tab_nAnity": {
+          "type": "collapsible_tab",
+          "disabled": true,
+          "settings": {
+            "heading": "Livraison rapide et sécurisée",
+            "icon": "box",
+            "content": "<p>Achetez en toute sérénité : chaque commande est expédiée rapidement et soigneusement emballée par Misciano.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_zUwVb4": {
+          "type": "collapsible_tab",
+          "disabled": true,
+          "settings": {
+            "heading": "Retours faciles",
+            "icon": "return",
+            "content": "<p>Votre satisfaction est notre priorité. Si un article ne vous convient pas, vous disposez d’un retour simple et rapide sous 14 jours.</p>",
+            "page": ""
+          }
+        },
+        "icons_content_KxcELU": {
+          "type": "icons_content",
+          "disabled": true,
+          "settings": {
+            "delivery_estimate": "Date estimee de livraison : 21 mars - 22 mars",
+            "icon_1": "shopify://shop_images/delivery_1.png",
+            "cnt_1": "<h3>Livraison et Retours Gratuits</h3><p>La livrasion prend generaiement 4-8 jours ouvrables.</p>",
+            "icon_2": "shopify://shop_images/service.png",
+            "cnt_2": "<h3>Nouveaux services en boutique</h3><p>Cliquez et decourez</p>"
+          }
+        },
+        "country_qQWM4Y": {
+          "type": "country",
+          "settings": {
+            "country_name": "FRANCE",
+            "country_content": "<div class=\"row heading flex f-j-between\">\n                    <div class=\"cell\">Délais de Livraison</div>\n                    <div class=\"cell\">Prix</div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\">\n                      <b>Livraison en point relais </b>\n                    </div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\">3 à 5 jours ouvrés<br>\n</div>\n                    <div class=\"cell\">4,95€ </div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><br></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><b>Livraison à domicile standard</b></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\">2 à 4 jours ouvrés <br>\n</div>\n                    <div class=\"cell\">6,95€</div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><br></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><b>Livraison à domicile via UPS</b></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\">1 à 2 jours ouvrés <br>\n</div>\n                    <div class=\"cell\">8,45€ <br>\n</div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><b></b></div>\n                  </div>"
+          }
+        },
+        "country_RBHVXU": {
+          "type": "country",
+          "settings": {
+            "country_name": "BELGIQUE",
+            "country_content": "<div class=\"row heading flex f-j-between\">\n<div class=\"cell\">Délais de Livraison</div>\n<div class=\"cell\">Prix</div>\n</div>\n<div class=\"row flex f-j-between\">\n<div class=\"cell\"></div>\n</div>\n<div class=\"row flex f-j-between\">\n<div class=\"cell bel_label\"><b>Livraison à domicile</b></div>\n</div>\n<div class=\"row flex f-j-between\">\n<div class=\"cell\">3 à 5 jours ouvrés<br>\n</div>\n<div class=\"cell\">12,90€ <br>\n</div>\n</div>"
+          }
+        },
+        "country_7mh4pJ": {
+          "type": "country",
+          "settings": {
+            "country_name": "LUXEMBOURG",
+            "country_content": "<div class=\"row heading flex f-j-between\">\n<div class=\"cell\">Délais de Livraison</div>\n<div class=\"cell\">Prix</div>\n</div>\n<div class=\"row flex f-j-between\">\n<div class=\"cell\"></div>\n</div>\n<div class=\"row flex f-j-between\">\n<div class=\"cell bel_label\"><b>Livraison à domicile</b></div>\n</div>\n<div class=\"row flex f-j-between\">\n<div class=\"cell\">3 à 5 jours ouvrés<br>\n</div>\n<div class=\"cell\">12,90€ <br>\n</div>\n</div>"
+          }
+        },
+        "country_PJ3Uze": {
+          "type": "country",
+          "settings": {
+            "country_name": "MONACO",
+            "country_content": "<div class=\"row heading flex f-j-between\">\n<div class=\"cell\">Délais de Livraison</div>\n<div class=\"cell\">Prix</div>\n</div>\n<div class=\"row flex f-j-between\">\n<div class=\"cell\"></div>\n</div>\n<div class=\"row flex f-j-between\">\n<div class=\"cell bel_label\"><b>Livraison à domicile</b></div>\n</div>\n<div class=\"row flex f-j-between\">\n<div class=\"cell\">3 à 5 jours ouvrés<br>\n</div>\n<div class=\"cell\">12,90€ <br>\n</div>\n</div>"
+          }
+        },
+        "country_YyyKTY": {
+          "type": "country",
+          "settings": {
+            "country_name": "SUISSE",
+            "country_content": "<div class=\"row heading flex f-j-between\">\n<div class=\"cell\">Délais de Livraison</div>\n<div class=\"cell\">Prix</div>\n</div>\n<div class=\"row flex f-j-between\">\n<div class=\"cell\"></div>\n</div>\n<div class=\"row flex f-j-between\">\n<div class=\"cell bel_label\"><b>Livraison à domicile</b></div>\n</div>\n<div class=\"row flex f-j-between\">\n<div class=\"cell\">3 à 5 jours ouvrés<br>\n</div>\n<div class=\"cell\">12,90€ <br>\n</div>\n</div>"
+          }
+        }
+      },
+      "block_order": [
+        "wishlist_plus_wishlist_pdp_button_yYDe9J",
+        "vendor",
+        "title",
+        "price",
+        "variant_picker",
+        "quantity_selector",
+        "buy_buttons",
+        "description",
+        "share",
+        "collapsible_tab_nAnity",
+        "collapsible_tab_zUwVb4",
+        "icons_content_KxcELU",
+        "country_qQWM4Y",
+        "country_RBHVXU",
+        "country_7mh4pJ",
+        "country_PJ3Uze",
+        "country_YyyKTY"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "small",
+        "constrain_to_viewport": false,
+        "media_fit": "contain",
+        "gallery_layout": "columns",
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "hide",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "enable_progressbar": false,
+        "padding_top": 16,
+        "padding_bottom": 12,
+        "left_heading": "<h3>Livraison</h3>",
+        "select_label": "Votre Localisation",
+        "opt_value": "FRANCE",
+        "opt_content": "<div class=\"row heading flex f-j-between\">\n                    <div class=\"cell\">Délais de Livraison</div>\n                    <div class=\"cell\">Prix</div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n<br>\n                    <div class=\"cell dpd_info\">\n                      <b>via UPS pour les commandes à moins de 150€ </b>\n                    </div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\">4 à 9 jours ouvrés<br>\n</div>\n                    <div class=\"cell\">8€</div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><br></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><b>Livraison Chronopost</b></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\">3 à 5 jours ouvrés <br>\n</div>\n                    <div class=\"cell\">15.99€</div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><br></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><b>Livraison DHL Express</b></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\">1 à 3 jours ouvrés <br>\n</div>\n                    <div class=\"cell\">17.00€ <br>\n</div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><b></b></div>\n                  </div>",
+        "info_link": "shopify://pages/livraison",
+        "info_txt": "Cliquez ici pour plus d’informations",
+        "right_heading": "Retours",
+        "right_delivery_content": "<p class=\"retour_content\">Votre satisfaction est notre priorité. \n</p>\n<p class=\"retour_content\">Si un article ne vous convient pas, vous disposez d’un retour simple et rapide.</p>\n\n<p class=\"retour_btn\"><a href=\"/pages/politique-de-retours\" title=\"Retours\">Informations de retour</a></p>",
+        "delivery_content": "<p><strong>Livraison Chronopost</strong><br/><br/>Livaison standard sous 4 à 9 jours ouvrés.​</p><p><br/>*La livraison exclut l'Alaska, Guam, Hawaï, les îles Mariannes du Nord, Porto Rico et les îles Vierges. Malheureusement, nous n'offrons pas actuellement de service le Samedi ou le Dimanche.</p><p><strong>SERVICE DE LIVRAISON​</strong></p><p>Toutes nos livraisons sont gérées par Chronopost et la fiabilité est clé, c'est pourquoi nous utilisons un service de livraison signé.​</p><p>Veuillez vous assurer que vous serez ou quelqu'un que vous connaissez sera présent(e) à votre domicile ou à votre travail pour accepter votre livraison. Si personne n'est présent, nous nous assurerons de laisser une carte afin qu'une nouvelle livraison puisse être organisée, ou que vous puissiez retirer au dépôt.​</p><p>Vous devrez vous assurer de couvrir tous les frais de douane ou de taxes -au cas où elles sont appliquées- lors de l'expédition vers votre destination.​</p><p>Merci de ne pas refuser de livraison. Malheureusement, les livraisons refusées entraîneront un coût supplémentaire sur la livraison d'origine plus les frais de retour. Tout remboursement effectué sera amputé du total des frais de livraison et de retour en cas de refus de livraison.​</p>",
+        "size_guide_image": "shopify://shop_images/Background_changed.png",
+        "size_guide_text": "1. Longueur\nDimension de la couture à l'épaule jusqu'à l'ourlet.\n\n2. Poitrine\nMesurer autour de la partie la plus charnue de votre poitrine, en plaçant le mètre ruban en dessous des bras.\n\n3. Taille\nMesurer autour de la partie la plus étroite de votre corps, sous le nombril.\n\n4. Hanche\nMesurer 8 in (20cm) en dessous de votre taille."
+      }
+    },
+    "desc_block_LXxR7H": {
+      "type": "desc_block",
+      "settings": {
+        "left_heading": "<h3>Livraison</h3><p></p>",
+        "select_label": "Votre Localisation",
+        "opt_value": "FRANCE",
+        "opt_content": "<div class=\"row heading flex f-j-between\">\n                    <div class=\"cell\">Délais de Livraison</div>\n                    <div class=\"cell\">Prix</div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n<br>\n                    <div class=\"cell dpd_info\">\n                      <b>via UPS pour les commandes à moins de 150€ </b>\n                    </div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\">4 à 9 jours ouvrés<br>\n</div>\n                    <div class=\"cell\">8€</div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><br></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><b>Livraison Chronopost</b></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\">3 à 5 jours ouvrés <br>\n</div>\n                    <div class=\"cell\">15.99€</div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><br></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><b>Livraison DHL Express</b></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\">1 à 3 jours ouvrés <br>\n</div>\n                    <div class=\"cell\">17.00€ <br>\n</div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><b></b></div>\n                  </div>",
+        "info_link": "shopify://pages/livraison",
+        "info_txt": "Cliquez ici pour plus d’informations",
+        "right_heading": "Retours",
+        "right_delivery_content": "<p class=\"retour_content\">Votre satisfaction est notre priorité. \n</p>\n<p class=\"retour_content\">Si un article ne vous convient pas, vous disposez d’un retour simple et rapide.</p>\n\n<p class=\"retour_btn\"><a href=\"/pages/politique-de-retours\" title=\"Retours\">Informations de retour</a></p>",
+        "delivery_content": "<p><strong>Livraison Chronopost</strong><br/><br/>Livaison standard sous 4 à 9 jours ouvrés.​</p><p><br/>*La livraison exclut l'Alaska, Guam, Hawaï, les îles Mariannes du Nord, Porto Rico et les îles Vierges. Malheureusement, nous n'offrons pas actuellement de service le Samedi ou le Dimanche.</p><p><strong>SERVICE DE LIVRAISON​</strong></p><p>Toutes nos livraisons sont gérées par Chronopost et la fiabilité est clé, c'est pourquoi nous utilisons un service de livraison signé.​</p><p>Veuillez vous assurer que vous serez ou quelqu'un que vous connaissez sera présent(e) à votre domicile ou à votre travail pour accepter votre livraison. Si personne n'est présent, nous nous assurerons de laisser une carte afin qu'une nouvelle livraison puisse être organisée, ou que vous puissiez retirer au dépôt.​</p><p>Vous devrez vous assurer de couvrir tous les frais de douane ou de taxes -au cas où elles sont appliquées- lors de l'expédition vers votre destination.​</p><p>Merci de ne pas refuser de livraison. Malheureusement, les livraisons refusées entraîneront un coût supplémentaire sur la livraison d'origine plus les frais de retour. Tout remboursement effectué sera amputé du total des frais de livraison et de retour en cas de refus de livraison.​</p>"
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "VOUS POURRIEZ AUSSI AIMER",
+        "heading_size": "h2",
+        "products_to_show": 10,
+        "columns_desktop": 6,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": true,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    }
+  },
+  "order": [
+    "main",
+    "desc_block_LXxR7H",
+    "related-products"
+  ]
+}

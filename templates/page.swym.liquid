@@ -1,0 +1,34 @@
+<div class="page-width">
+  <div id="swym-wishlist-host" class="swym-host">
+  </div>
+  {{ page.content }}
+</div>
+
+<style>
+
+@media (max-width: 769px){
+  body.page-swym #swym-wishlist-host{
+    min-height: 65vh;
+  }
+}
+
+body.page-swym .swym-wishlist-page .swym-wishlist-image-wrapper{ aspect-ratio: 4/5; }
+#swym-wishlist-host img{ display:block; width:100%; height:auto; }
+
+</style>
+<script>
+(function(){
+  if (!document.body.classList.contains('page-swym')) return;
+  const host = document.getElementById('swym-wishlist-host');
+
+  function move(){
+    const page = document.querySelector('.swym-ui-component.swym-wishlist-page');
+    if (host && page && !host.contains(page)) host.appendChild(page);
+  }
+
+  move();
+  new MutationObserver(move).observe(document.documentElement, { childList:true, subtree:true });
+  document.addEventListener('swym:ui-loaded', move, { once:true });
+  document.addEventListener('swym:collections-loaded', move, { once:true });
+})();
+</script>

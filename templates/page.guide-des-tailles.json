@@ -1,0 +1,184 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "size_guide_fzjULU": {
+      "type": "size_guide",
+      "blocks": {
+        "content_iTTLDa": {
+          "type": "content",
+          "settings": {
+            "accordion_header": "GUIDE DES TAILLES DE ROBES",
+            "selected_option": "switch_table",
+            "gd_table_inch": "<table>\n <thead>\n  <tr>\n   <th>FR Taille</th>\n   <th>Buste</th>\n   <th>Ceinture</th>\n   <th>Hanches</th>\n  </tr>\n </thead>\n <tbody>\n  <tr>\n   <td>32</td>\n   <td>31</td>\n   <td>24</td>\n   <td>35</td>\n  </tr>\n  <tr>\n   <td>34</td>\n   <td>32</td>\n   <td>25</td>\n   <td>36</td>\n  </tr>\n  <tr>\n   <td>36</td>\n   <td>33</td>\n   <td>26</td>\n   <td>37</td>\n  </tr>\n  <tr>\n   <td>38</td>\n   <td>35</td>\n   <td>28</td>\n   <td>39</td>\n  </tr>\n  <tr>\n   <td>40</td>\n   <td>37</td>\n   <td>30</td>\n   <td>41</td>\n  </tr>\n  <tr>\n   <td>42</td>\n   <td>39</td>\n   <td>32</td>\n   <td>43</td>\n  </tr>\n  <tr>\n   <td>44</td>\n   <td>41</td>\n   <td>34</td>\n   <td>44</td>\n  </tr>\n  <tr>\n   <td>46</td>\n   <td>43</td>\n   <td>36</td>\n   <td>46</td>\n  </tr>\n  <tr>\n   <td>48</td>\n   <td>45</td>\n   <td>38</td>\n   <td>48</td>\n  </tr>\n  <tr>\n   <td>50</td>\n   <td>47</td>\n   <td>40</td>\n   <td>51</td>\n  </tr>\n  <tr>\n   <td>52</td>\n   <td>50</td>\n   <td>43</td>\n   <td>53</td>\n  </tr>\n </tbody>\n</table>",
+            "gd_table_cm": "<table>\n <thead>\n  <tr>\n   <th>FR Taille</th>\n   <th>Buste</th>\n   <th>Ceinture</th>\n   <th>Hanches</th>\n  </tr>\n </thead>\n <tbody>\n  <tr>\n   <td>32</td>\n   <td>80</td>\n   <td>62</td>\n   <td>88</td>\n  </tr>\n  <tr>\n   <td>34</td>\n   <td>82.5</td>\n   <td>64.5</td>\n   <td>90.5</td>\n  </tr>\n  <tr>\n   <td>36</td>\n   <td>85</td>\n   <td>67</td>\n   <td>93</td>\n  </tr>\n  <tr>\n   <td>38</td>\n   <td>90</td>\n   <td>72</td>\n   <td>98</td>\n  </tr>\n  <tr>\n   <td>40</td>\n   <td>95</td>\n   <td>77</td>\n   <td>103</td>\n  </tr>\n  <tr>\n   <td>42</td>\n   <td>100</td>\n   <td>82</td>\n   <td>108</td>\n  </tr>\n  <tr>\n   <td>44</td>\n   <td>105</td>\n   <td>87</td>\n   <td>113</td>\n  </tr>\n  <tr>\n   <td>46</td>\n   <td>110</td>\n   <td>92</td>\n   <td>118</td>\n  </tr>\n  <tr>\n   <td>48</td>\n   <td>115</td>\n   <td>97</td>\n   <td>123</td>\n  </tr>\n  <tr>\n   <td>50</td>\n   <td>120.5</td>\n   <td>102.5</td>\n   <td>128.5</td>\n  </tr>\n  <tr>\n   <td>52</td>\n   <td>126.5</td>\n   <td>108.5</td>\n   <td>134.5</td>\n  </tr>\n </tbody>\n</table>",
+            "gd_size_table": "<table>\n\t\t\t\t\t<thead>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<th>FR Taille</th>\n\t\t\t\t\t\t\t<th>Buste</th>\n\t\t\t\t\t\t\t<th>Ceinture</th>\n\t\t\t\t\t\t\t<th>Hanches</th>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t</thead>\n\t\t\t\t\t<tbody>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>32</td>\n\t\t\t\t\t\t\t<td>80</td>\n\t\t\t\t\t\t\t<td>62</td>\n\t\t\t\t\t\t\t<td>88</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>34</td>\n\t\t\t\t\t\t\t<td>82.5</td>\n\t\t\t\t\t\t\t<td>64.5</td>\n\t\t\t\t\t\t\t<td>90.5</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>36</td>\n\t\t\t\t\t\t\t<td>85</td>\n\t\t\t\t\t\t\t<td>67</td>\n\t\t\t\t\t\t\t<td>93</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>38</td>\n\t\t\t\t\t\t\t<td>90</td>\n\t\t\t\t\t\t\t<td>72</td>\n\t\t\t\t\t\t\t<td>98</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>40</td>\n\t\t\t\t\t\t\t<td>95</td>\n\t\t\t\t\t\t\t<td>77</td>\n\t\t\t\t\t\t\t<td>103</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>42</td>\n\t\t\t\t\t\t\t<td>100</td>\n\t\t\t\t\t\t\t<td>82</td>\n\t\t\t\t\t\t\t<td>108</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>44</td>\n\t\t\t\t\t\t\t<td>105</td>\n\t\t\t\t\t\t\t<td>87</td>\n\t\t\t\t\t\t\t<td>113</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>46</td>\n\t\t\t\t\t\t\t<td>110</td>\n\t\t\t\t\t\t\t<td>92</td>\n\t\t\t\t\t\t\t<td>118</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>48</td>\n\t\t\t\t\t\t\t<td>115</td>\n\t\t\t\t\t\t\t<td>97</td>\n\t\t\t\t\t\t\t<td>123</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>50</td>\n\t\t\t\t\t\t\t<td>120.5</td>\n\t\t\t\t\t\t\t<td>102.5</td>\n\t\t\t\t\t\t\t<td>128.5</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>52</td>\n\t\t\t\t\t\t\t<td>126.5</td>\n\t\t\t\t\t\t\t<td>108.5</td>\n\t\t\t\t\t\t\t<td>134.5</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t</tbody>\n\t\t\t\t</table>",
+            "gd_info": "<div class=\"size_guide_disclaimer\">\n<h6>*Veuillez noter que les tailles peuvent varier en fonction du style et de la fabrication. Reportez-vous à la description du produit pour plus d'informations.\n</h6>\n</div>"
+          }
+        },
+        "content_UTyVjY": {
+          "type": "content",
+          "settings": {
+            "accordion_header": "GUIDE DES TAILLES HAUTS",
+            "selected_option": "switch_table",
+            "gd_table_inch": "<table>\n <thead>\n  <tr>\n   <th>FR Taille</th>\n   <th>Buste</th>\n   <th>Ceinture</th>\n   <th>Hanches</th>\n  </tr>\n </thead>\n <tbody>\n  <tr>\n   <td>32</td>\n   <td>31</td>\n   <td>24</td>\n   <td>35</td>\n  </tr>\n  <tr>\n   <td>34</td>\n   <td>32</td>\n   <td>25</td>\n   <td>36</td>\n  </tr>\n  <tr>\n   <td>36</td>\n   <td>33</td>\n   <td>26</td>\n   <td>37</td>\n  </tr>\n  <tr>\n   <td>38</td>\n   <td>35</td>\n   <td>28</td>\n   <td>39</td>\n  </tr>\n  <tr>\n   <td>40</td>\n   <td>37</td>\n   <td>30</td>\n   <td>41</td>\n  </tr>\n  <tr>\n   <td>42</td>\n   <td>39</td>\n   <td>32</td>\n   <td>43</td>\n  </tr>\n  <tr>\n   <td>44</td>\n   <td>41</td>\n   <td>34</td>\n   <td>44</td>\n  </tr>\n  <tr>\n   <td>46</td>\n   <td>43</td>\n   <td>36</td>\n   <td>46</td>\n  </tr>\n  <tr>\n   <td>48</td>\n   <td>45</td>\n   <td>38</td>\n   <td>48</td>\n  </tr>\n  <tr>\n   <td>50</td>\n   <td>47</td>\n   <td>40</td>\n   <td>51</td>\n  </tr>\n  <tr>\n   <td>52</td>\n   <td>50</td>\n   <td>43</td>\n   <td>53</td>\n  </tr>\n </tbody>\n</table>",
+            "gd_table_cm": "<table>\n <thead>\n  <tr>\n   <th>FR Taille</th>\n   <th>Buste</th>\n   <th>Ceinture</th>\n   <th>Hanches</th>\n  </tr>\n </thead>\n <tbody>\n  <tr>\n   <td>32</td>\n   <td>80</td>\n   <td>62</td>\n   <td>88</td>\n  </tr>\n  <tr>\n   <td>34</td>\n   <td>82.5</td>\n   <td>64.5</td>\n   <td>90.5</td>\n  </tr>\n  <tr>\n   <td>36</td>\n   <td>85</td>\n   <td>67</td>\n   <td>93</td>\n  </tr>\n  <tr>\n   <td>38</td>\n   <td>90</td>\n   <td>72</td>\n   <td>98</td>\n  </tr>\n  <tr>\n   <td>40</td>\n   <td>95</td>\n   <td>77</td>\n   <td>103</td>\n  </tr>\n  <tr>\n   <td>42</td>\n   <td>100</td>\n   <td>82</td>\n   <td>108</td>\n  </tr>\n  <tr>\n   <td>44</td>\n   <td>105</td>\n   <td>87</td>\n   <td>113</td>\n  </tr>\n  <tr>\n   <td>46</td>\n   <td>110</td>\n   <td>92</td>\n   <td>118</td>\n  </tr>\n  <tr>\n   <td>48</td>\n   <td>115</td>\n   <td>97</td>\n   <td>123</td>\n  </tr>\n  <tr>\n   <td>50</td>\n   <td>120.5</td>\n   <td>102.5</td>\n   <td>128.5</td>\n  </tr>\n  <tr>\n   <td>52</td>\n   <td>126.5</td>\n   <td>108.5</td>\n   <td>134.5</td>\n  </tr>\n </tbody>\n</table>",
+            "gd_size_table": "<table>\n\t\t\t\t\t<thead>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<th>FR Taille</th>\n\t\t\t\t\t\t\t<th>Buste</th>\n\t\t\t\t\t\t\t<th>Ceinture</th>\n\t\t\t\t\t\t\t<th>Hanches</th>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t</thead>\n\t\t\t\t\t<tbody>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>32</td>\n\t\t\t\t\t\t\t<td>80</td>\n\t\t\t\t\t\t\t<td>62</td>\n\t\t\t\t\t\t\t<td>88</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>34</td>\n\t\t\t\t\t\t\t<td>82.5</td>\n\t\t\t\t\t\t\t<td>64.5</td>\n\t\t\t\t\t\t\t<td>90.5</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>36</td>\n\t\t\t\t\t\t\t<td>85</td>\n\t\t\t\t\t\t\t<td>67</td>\n\t\t\t\t\t\t\t<td>93</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>38</td>\n\t\t\t\t\t\t\t<td>90</td>\n\t\t\t\t\t\t\t<td>72</td>\n\t\t\t\t\t\t\t<td>98</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>40</td>\n\t\t\t\t\t\t\t<td>95</td>\n\t\t\t\t\t\t\t<td>77</td>\n\t\t\t\t\t\t\t<td>103</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>42</td>\n\t\t\t\t\t\t\t<td>100</td>\n\t\t\t\t\t\t\t<td>82</td>\n\t\t\t\t\t\t\t<td>108</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>44</td>\n\t\t\t\t\t\t\t<td>105</td>\n\t\t\t\t\t\t\t<td>87</td>\n\t\t\t\t\t\t\t<td>113</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>46</td>\n\t\t\t\t\t\t\t<td>110</td>\n\t\t\t\t\t\t\t<td>92</td>\n\t\t\t\t\t\t\t<td>118</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>48</td>\n\t\t\t\t\t\t\t<td>115</td>\n\t\t\t\t\t\t\t<td>97</td>\n\t\t\t\t\t\t\t<td>123</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>50</td>\n\t\t\t\t\t\t\t<td>120.5</td>\n\t\t\t\t\t\t\t<td>102.5</td>\n\t\t\t\t\t\t\t<td>128.5</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>52</td>\n\t\t\t\t\t\t\t<td>126.5</td>\n\t\t\t\t\t\t\t<td>108.5</td>\n\t\t\t\t\t\t\t<td>134.5</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t</tbody>\n\t\t\t\t</table>",
+            "gd_info": "<div class=\"size_guide_disclaimer\">\n<h6>*Veuillez noter que les tailles peuvent varier en fonction du style et de la fabrication. Reportez-vous à la description du produit pour plus d'informations.\n</h6>\n</div>"
+          }
+        },
+        "content_jwi9ha": {
+          "type": "content",
+          "settings": {
+            "accordion_header": "GUIDE DES TAILLES BAS",
+            "selected_option": "switch_table",
+            "gd_table_inch": "<table>\n <thead>\n  <tr>\n   <th>FR Taille</th>\n   <th>Ceinture</th>\n   <th>Hanches</th>\n  </tr>\n </thead>\n <tbody>\n  <tr>\n   <td>32</td>\n   <td> 24</td>\n   <td> 35</td>\n  </tr>\n  <tr>\n   <td>34</td>\n   <td> 25</td>\n   <td> 36</td>\n  </tr>\n  <tr>\n   <td>36</td>\n   <td> 26</td>\n   <td> 37</td>\n  </tr>\n  <tr>\n   <td>38</td>\n   <td> 28</td>\n   <td> 39</td>\n  </tr>\n  <tr>\n   <td>40</td>\n   <td> 30</td>\n   <td> 41</td>\n  </tr>\n  <tr>\n   <td>42</td>\n   <td> 32</td>\n   <td> 43</td>\n  </tr>\n  <tr>\n   <td>44</td>\n   <td> 34</td>\n   <td> 44</td>\n  </tr>\n  <tr>\n   <td>46</td>\n   <td> 36</td>\n   <td> 46</td>\n  </tr>\n  <tr>\n   <td>48</td>\n   <td> 38</td>\n   <td> 48</td>\n  </tr>\n  <tr>\n   <td>50</td>\n   <td> 40</td>\n   <td> 51</td>\n  </tr>\n  <tr>\n   <td>52</td>\n   <td> 43</td>\n   <td> 53</td>\n  </tr>\n </tbody>\n</table>",
+            "gd_table_cm": "<table>\n <thead>\n  <tr>\n   <th>FR Taille</th>\n   <th>Ceinture</th>\n   <th>Hanches</th>\n  </tr>\n </thead>\n <tbody>\n  <tr>\n   <td>32</td>\n   <td>62</td>\n   <td>88</td>\n  </tr>\n  <tr>\n   <td>34</td>\n   <td>64.5</td>\n   <td>90.5</td>\n  </tr>\n  <tr>\n   <td>36</td>\n   <td>67</td>\n   <td>93</td>\n  </tr>\n  <tr>\n   <td>38</td>\n   <td>72</td>\n   <td>98</td>\n  </tr>\n  <tr>\n   <td>40</td>\n   <td>77</td>\n   <td>103</td>\n  </tr>\n  <tr>\n   <td>42</td>\n   <td>82</td>\n   <td>108</td>\n  </tr>\n  <tr>\n   <td>44</td>\n   <td>87</td>\n   <td>113</td>\n  </tr>\n  <tr>\n   <td>46</td>\n   <td>92</td>\n   <td>118</td>\n  </tr>\n  <tr>\n   <td>48</td>\n   <td>97</td>\n   <td>123</td>\n  </tr>\n  <tr>\n   <td>50</td>\n   <td>102.5</td>\n   <td>128.5</td>\n  </tr>\n  <tr>\n   <td>52</td>\n   <td>108.5</td>\n   <td>134.5</td>\n  </tr>\n </tbody>\n</table>",
+            "gd_size_table": "<table>\n\t\t\t\t\t<thead>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<th>FR Taille</th>\n\t\t\t\t\t\t\t<th>Buste</th>\n\t\t\t\t\t\t\t<th>Ceinture</th>\n\t\t\t\t\t\t\t<th>Hanches</th>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t</thead>\n\t\t\t\t\t<tbody>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>32</td>\n\t\t\t\t\t\t\t<td>80</td>\n\t\t\t\t\t\t\t<td>62</td>\n\t\t\t\t\t\t\t<td>88</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>34</td>\n\t\t\t\t\t\t\t<td>82.5</td>\n\t\t\t\t\t\t\t<td>64.5</td>\n\t\t\t\t\t\t\t<td>90.5</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>36</td>\n\t\t\t\t\t\t\t<td>85</td>\n\t\t\t\t\t\t\t<td>67</td>\n\t\t\t\t\t\t\t<td>93</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>38</td>\n\t\t\t\t\t\t\t<td>90</td>\n\t\t\t\t\t\t\t<td>72</td>\n\t\t\t\t\t\t\t<td>98</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>40</td>\n\t\t\t\t\t\t\t<td>95</td>\n\t\t\t\t\t\t\t<td>77</td>\n\t\t\t\t\t\t\t<td>103</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>42</td>\n\t\t\t\t\t\t\t<td>100</td>\n\t\t\t\t\t\t\t<td>82</td>\n\t\t\t\t\t\t\t<td>108</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>44</td>\n\t\t\t\t\t\t\t<td>105</td>\n\t\t\t\t\t\t\t<td>87</td>\n\t\t\t\t\t\t\t<td>113</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>46</td>\n\t\t\t\t\t\t\t<td>110</td>\n\t\t\t\t\t\t\t<td>92</td>\n\t\t\t\t\t\t\t<td>118</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>48</td>\n\t\t\t\t\t\t\t<td>115</td>\n\t\t\t\t\t\t\t<td>97</td>\n\t\t\t\t\t\t\t<td>123</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>50</td>\n\t\t\t\t\t\t\t<td>120.5</td>\n\t\t\t\t\t\t\t<td>102.5</td>\n\t\t\t\t\t\t\t<td>128.5</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>52</td>\n\t\t\t\t\t\t\t<td>126.5</td>\n\t\t\t\t\t\t\t<td>108.5</td>\n\t\t\t\t\t\t\t<td>134.5</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t</tbody>\n\t\t\t\t</table>",
+            "gd_info": "<div class=\"size_guide_disclaimer\">\n<h6>*Veuillez noter que les tailles peuvent varier en fonction du style et de la fabrication. Reportez-vous à la description du produit pour plus d'informations.\n</h6>\n</div>"
+          }
+        },
+        "content_kWUxde": {
+          "type": "content",
+          "settings": {
+            "accordion_header": "GUIDE DES TAILLES DE MAILLOTS DE BAIN",
+            "selected_option": "switch_table",
+            "gd_table_inch": "<table>\n <thead>\n  <tr>\n   <th>FR Taille</th>\n   <th>Buste</th>\n   <th>Ceinture</th>\n   <th>Hanches</th>\n  </tr>\n </thead>\n <tbody>\n  <tr>\n   <td>32</td>\n   <td>31</td>\n   <td>24</td>\n   <td>35</td>\n  </tr>\n  <tr>\n   <td>34</td>\n   <td>32</td>\n   <td>25</td>\n   <td>36</td>\n  </tr>\n  <tr>\n   <td>36</td>\n   <td>33</td>\n   <td>26</td>\n   <td>37</td>\n  </tr>\n  <tr>\n   <td>38</td>\n   <td>35</td>\n   <td>28</td>\n   <td>39</td>\n  </tr>\n  <tr>\n   <td>40</td>\n   <td>37</td>\n   <td>30</td>\n   <td>41</td>\n  </tr>\n  <tr>\n   <td>42</td>\n   <td>39</td>\n   <td>32</td>\n   <td>43</td>\n  </tr>\n  <tr>\n   <td>44</td>\n   <td>41</td>\n   <td>34</td>\n   <td>44</td>\n  </tr>\n  <tr>\n   <td>46</td>\n   <td>43</td>\n   <td>36</td>\n   <td>46</td>\n  </tr>\n  <tr>\n   <td>48</td>\n   <td>45</td>\n   <td>38</td>\n   <td>48</td>\n  </tr>\n  <tr>\n   <td>50</td>\n   <td>47</td>\n   <td>40</td>\n   <td>51</td>\n  </tr>\n  <tr>\n   <td>52</td>\n   <td>50</td>\n   <td>43</td>\n   <td>53</td>\n  </tr>\n </tbody>\n</table>",
+            "gd_table_cm": "<table>\n <thead>\n  <tr>\n   <th>FR Taille</th>\n   <th>Buste</th>\n   <th>Ceinture</th>\n   <th>Hanches</th>\n  </tr>\n </thead>\n <tbody>\n  <tr>\n   <td>32</td>\n   <td>80</td>\n   <td>62</td>\n   <td>88</td>\n  </tr>\n  <tr>\n   <td>34</td>\n   <td>82.5</td>\n   <td>64.5</td>\n   <td>90.5</td>\n  </tr>\n  <tr>\n   <td>36</td>\n   <td>85</td>\n   <td>67</td>\n   <td>93</td>\n  </tr>\n  <tr>\n   <td>38</td>\n   <td>90</td>\n   <td>72</td>\n   <td>98</td>\n  </tr>\n  <tr>\n   <td>40</td>\n   <td>95</td>\n   <td>77</td>\n   <td>103</td>\n  </tr>\n  <tr>\n   <td>42</td>\n   <td>100</td>\n   <td>82</td>\n   <td>108</td>\n  </tr>\n  <tr>\n   <td>44</td>\n   <td>105</td>\n   <td>87</td>\n   <td>113</td>\n  </tr>\n  <tr>\n   <td>46</td>\n   <td>110</td>\n   <td>92</td>\n   <td>118</td>\n  </tr>\n  <tr>\n   <td>48</td>\n   <td>115</td>\n   <td>97</td>\n   <td>123</td>\n  </tr>\n  <tr>\n   <td>50</td>\n   <td>120.5</td>\n   <td>102.5</td>\n   <td>128.5</td>\n  </tr>\n  <tr>\n   <td>52</td>\n   <td>126.5</td>\n   <td>108.5</td>\n   <td>134.5</td>\n  </tr>\n </tbody>\n</table>",
+            "gd_size_table": "<table>\n\t\t\t\t\t<thead>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<th>FR Taille</th>\n\t\t\t\t\t\t\t<th>Buste</th>\n\t\t\t\t\t\t\t<th>Ceinture</th>\n\t\t\t\t\t\t\t<th>Hanches</th>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t</thead>\n\t\t\t\t\t<tbody>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>32</td>\n\t\t\t\t\t\t\t<td>80</td>\n\t\t\t\t\t\t\t<td>62</td>\n\t\t\t\t\t\t\t<td>88</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>34</td>\n\t\t\t\t\t\t\t<td>82.5</td>\n\t\t\t\t\t\t\t<td>64.5</td>\n\t\t\t\t\t\t\t<td>90.5</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>36</td>\n\t\t\t\t\t\t\t<td>85</td>\n\t\t\t\t\t\t\t<td>67</td>\n\t\t\t\t\t\t\t<td>93</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>38</td>\n\t\t\t\t\t\t\t<td>90</td>\n\t\t\t\t\t\t\t<td>72</td>\n\t\t\t\t\t\t\t<td>98</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>40</td>\n\t\t\t\t\t\t\t<td>95</td>\n\t\t\t\t\t\t\t<td>77</td>\n\t\t\t\t\t\t\t<td>103</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>42</td>\n\t\t\t\t\t\t\t<td>100</td>\n\t\t\t\t\t\t\t<td>82</td>\n\t\t\t\t\t\t\t<td>108</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>44</td>\n\t\t\t\t\t\t\t<td>105</td>\n\t\t\t\t\t\t\t<td>87</td>\n\t\t\t\t\t\t\t<td>113</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>46</td>\n\t\t\t\t\t\t\t<td>110</td>\n\t\t\t\t\t\t\t<td>92</td>\n\t\t\t\t\t\t\t<td>118</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>48</td>\n\t\t\t\t\t\t\t<td>115</td>\n\t\t\t\t\t\t\t<td>97</td>\n\t\t\t\t\t\t\t<td>123</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>50</td>\n\t\t\t\t\t\t\t<td>120.5</td>\n\t\t\t\t\t\t\t<td>102.5</td>\n\t\t\t\t\t\t\t<td>128.5</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>52</td>\n\t\t\t\t\t\t\t<td>126.5</td>\n\t\t\t\t\t\t\t<td>108.5</td>\n\t\t\t\t\t\t\t<td>134.5</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t</tbody>\n\t\t\t\t</table>",
+            "gd_info": "<div class=\"size_guide_disclaimer\">\n<h6>*Veuillez noter que les tailles peuvent varier en fonction du style et de la fabrication. Reportez-vous à la description du produit pour plus d'informations.\n</h6>\n</div>"
+          }
+        },
+        "content_tch8gc": {
+          "type": "content",
+          "settings": {
+            "accordion_header": "GUIDE DES TAILLES MATERNITÉ",
+            "selected_option": "switch_table",
+            "gd_table_inch": "<table>\n <thead>\n  <tr>\n   <th>FR Taille</th>\n   <th>Buste</th>\n   <th>Hanches</th>\n  </tr>\n </thead>\n <tbody>\n  <tr>\n   <td>32</td>\n   <td>33.5</td>\n   <td> 36</td>\n  </tr>\n  <tr>\n   <td>34</td>\n   <td> 34.5</td>\n   <td> 37</td>\n  </tr>\n  <tr>\n   <td>36</td>\n   <td> 35.5</td>\n   <td> 38</td>\n  </tr>\n  <tr>\n   <td>38</td>\n   <td> 37</td>\n   <td> 40</td>\n  </tr>\n  <tr>\n   <td>40</td>\n   <td> 39</td>\n   <td> 42</td>\n  </tr>\n  <tr>\n   <td>42</td>\n   <td> 41</td>\n   <td> 44</td>\n  </tr>\n  <tr>\n   <td>44</td>\n   <td> 43</td>\n   <td> 46</td>\n  </tr>\n  <tr>\n   <td>46</td>\n   <td> 45</td>\n   <td> 48</td>\n  </tr>\n  <tr>\n   <td>48</td>\n   <td> 47</td>\n   <td> 50</td>\n  </tr>\n  <tr>\n   <td>50</td>\n   <td> 49</td>\n   <td> 52</td>\n  </tr>\n  <tr>\n   <td>52</td>\n   <td> 51.5</td>\n   <td> 54.5</td>\n  </tr>\n </tbody>\n</table>",
+            "gd_table_cm": "<table>\n <thead>\n  <tr>\n   <th>FR Taille</th>\n   <th>Buste</th>\n   <th>Hanches</th>\n  </tr>\n </thead>\n <tbody>\n  <tr>\n   <td>32</td>\n   <td>84.5</td>\n   <td>91.5</td>\n  </tr>\n  <tr>\n   <td>34</td>\n   <td>87</td>\n   <td>94</td>\n  </tr>\n  <tr>\n   <td>36</td>\n   <td>89.5</td>\n   <td>96.5</td>\n  </tr>\n  <tr>\n   <td>38</td>\n   <td>94.5</td>\n   <td>101.5</td>\n  </tr>\n  <tr>\n   <td>40</td>\n   <td>99.5</td>\n   <td>106.5</td>\n  </tr>\n  <tr>\n   <td>42</td>\n   <td>104.5</td>\n   <td>111.5</td>\n  </tr>\n  <tr>\n   <td>44</td>\n   <td>109.5</td>\n   <td>116.5</td>\n  </tr>\n  <tr>\n   <td>46</td>\n   <td>114.5</td>\n   <td>121.5</td>\n  </tr>\n  <tr>\n   <td>48</td>\n   <td>119.5</td>\n   <td>126.5</td>\n  </tr>\n  <tr>\n   <td>50</td>\n   <td>125</td>\n   <td>132</td>\n  </tr>\n  <tr>\n   <td>52</td>\n   <td>131</td>\n   <td>138</td>\n  </tr>\n </tbody>\n</table>",
+            "gd_size_table": "<table>\n\t\t\t\t\t<thead>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<th>FR Taille</th>\n\t\t\t\t\t\t\t<th>Buste</th>\n\t\t\t\t\t\t\t<th>Ceinture</th>\n\t\t\t\t\t\t\t<th>Hanches</th>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t</thead>\n\t\t\t\t\t<tbody>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>32</td>\n\t\t\t\t\t\t\t<td>80</td>\n\t\t\t\t\t\t\t<td>62</td>\n\t\t\t\t\t\t\t<td>88</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>34</td>\n\t\t\t\t\t\t\t<td>82.5</td>\n\t\t\t\t\t\t\t<td>64.5</td>\n\t\t\t\t\t\t\t<td>90.5</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>36</td>\n\t\t\t\t\t\t\t<td>85</td>\n\t\t\t\t\t\t\t<td>67</td>\n\t\t\t\t\t\t\t<td>93</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>38</td>\n\t\t\t\t\t\t\t<td>90</td>\n\t\t\t\t\t\t\t<td>72</td>\n\t\t\t\t\t\t\t<td>98</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>40</td>\n\t\t\t\t\t\t\t<td>95</td>\n\t\t\t\t\t\t\t<td>77</td>\n\t\t\t\t\t\t\t<td>103</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>42</td>\n\t\t\t\t\t\t\t<td>100</td>\n\t\t\t\t\t\t\t<td>82</td>\n\t\t\t\t\t\t\t<td>108</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>44</td>\n\t\t\t\t\t\t\t<td>105</td>\n\t\t\t\t\t\t\t<td>87</td>\n\t\t\t\t\t\t\t<td>113</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>46</td>\n\t\t\t\t\t\t\t<td>110</td>\n\t\t\t\t\t\t\t<td>92</td>\n\t\t\t\t\t\t\t<td>118</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>48</td>\n\t\t\t\t\t\t\t<td>115</td>\n\t\t\t\t\t\t\t<td>97</td>\n\t\t\t\t\t\t\t<td>123</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>50</td>\n\t\t\t\t\t\t\t<td>120.5</td>\n\t\t\t\t\t\t\t<td>102.5</td>\n\t\t\t\t\t\t\t<td>128.5</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>52</td>\n\t\t\t\t\t\t\t<td>126.5</td>\n\t\t\t\t\t\t\t<td>108.5</td>\n\t\t\t\t\t\t\t<td>134.5</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t</tbody>\n\t\t\t\t</table>",
+            "gd_info": "<div class=\"size_guide_disclaimer\">\n<h6>*Veuillez noter que les tailles peuvent varier en fonction du style et de la fabrication. Reportez-vous à la description du produit pour plus d'informations.\n</h6>\n</div>"
+          }
+        },
+        "content_fUMh7h": {
+          "type": "content",
+          "settings": {
+            "accordion_header": "GUIDE DES TAILLES PETITES",
+            "selected_option": "switch_table",
+            "gd_table_inch": "<table>\n <thead>\n  <tr>\n   <th>FRTaille</th>\n   <th>Buste</th>\n   <th>Ceinture</th>\n   <th>Hanches</th>\n  </tr>\n </thead>\n <tbody>\n  <tr>\n   <td>32</td>\n   <td>32.5</td>\n   <td>24</td>\n   <td>35</td>\n  </tr>\n  <tr>\n   <td>34</td>\n   <td>33.5</td>\n   <td>25</td>\n   <td>36</td>\n  </tr>\n  <tr>\n   <td>36</td>\n   <td>34.5</td>\n   <td>26</td>\n   <td>37</td>\n  </tr>\n  <tr>\n   <td>38</td>\n   <td>36</td>\n   <td>28</td>\n   <td>39</td>\n  </tr>\n  <tr>\n   <td>40</td>\n   <td>38</td>\n   <td>30</td>\n   <td>41</td>\n  </tr>\n  <tr>\n   <td>42</td>\n   <td>40</td>\n   <td>32</td>\n   <td>43</td>\n  </tr>\n  <tr>\n   <td>44</td>\n   <td>42</td>\n   <td>34</td>\n   <td>45</td>\n  </tr>\n  <tr>\n   <td>46</td>\n   <td>44</td>\n   <td>36</td>\n   <td>47</td>\n  </tr>\n  <tr>\n   <td>48</td>\n   <td>46</td>\n   <td>38</td>\n   <td>49</td>\n  </tr>\n  <tr>\n   <td>50</td>\n   <td>48</td>\n   <td>40</td>\n   <td>51</td>\n  </tr>\n  <tr>\n   <td>52</td>\n   <td>50.5</td>\n   <td>42.5</td>\n   <td>53.5</td>\n  </tr>\n </tbody>\n</table>",
+            "gd_table_cm": "<table>\n <thead>\n  <tr>\n   <th>FRTaille</th>\n   <th>Buste</th>\n   <th>Ceinture</th>\n   <th>Hanches</th>\n  </tr>\n </thead>\n <tbody>\n  <tr>\n   <td>32</td>\n   <td>82</td>\n   <td>61</td>\n   <td>89</td>\n  </tr>\n  <tr>\n   <td>34</td>\n   <td>84.5</td>\n   <td>63.5</td>\n   <td>91.5</td>\n  </tr>\n  <tr>\n   <td>36</td>\n   <td>87</td>\n   <td>66</td>\n   <td>94</td>\n  </tr>\n  <tr>\n   <td>38</td>\n   <td>92</td>\n   <td>71</td>\n   <td>99</td>\n  </tr>\n  <tr>\n   <td>40</td>\n   <td>97</td>\n   <td>76</td>\n   <td>104</td>\n  </tr>\n  <tr>\n   <td>42</td>\n   <td>102</td>\n   <td>81</td>\n   <td>109</td>\n  </tr>\n  <tr>\n   <td>44</td>\n   <td>107</td>\n   <td>86</td>\n   <td>114</td>\n  </tr>\n  <tr>\n   <td>46</td>\n   <td>112</td>\n   <td>91</td>\n   <td>119</td>\n  </tr>\n  <tr>\n   <td>48</td>\n   <td>117</td>\n   <td>96</td>\n   <td>124</td>\n  </tr>\n  <tr>\n   <td>50</td>\n   <td>122.5</td>\n   <td>101.5</td>\n   <td>129.5</td>\n  </tr>\n  <tr>\n   <td>52</td>\n   <td>128.5</td>\n   <td>107.5</td>\n   <td>135.5</td>\n  </tr>\n </tbody>\n</table>",
+            "gd_size_table": "<table>\n\t\t\t\t\t<thead>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<th>FR Taille</th>\n\t\t\t\t\t\t\t<th>Buste</th>\n\t\t\t\t\t\t\t<th>Ceinture</th>\n\t\t\t\t\t\t\t<th>Hanches</th>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t</thead>\n\t\t\t\t\t<tbody>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>32</td>\n\t\t\t\t\t\t\t<td>80</td>\n\t\t\t\t\t\t\t<td>62</td>\n\t\t\t\t\t\t\t<td>88</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>34</td>\n\t\t\t\t\t\t\t<td>82.5</td>\n\t\t\t\t\t\t\t<td>64.5</td>\n\t\t\t\t\t\t\t<td>90.5</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>36</td>\n\t\t\t\t\t\t\t<td>85</td>\n\t\t\t\t\t\t\t<td>67</td>\n\t\t\t\t\t\t\t<td>93</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>38</td>\n\t\t\t\t\t\t\t<td>90</td>\n\t\t\t\t\t\t\t<td>72</td>\n\t\t\t\t\t\t\t<td>98</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>40</td>\n\t\t\t\t\t\t\t<td>95</td>\n\t\t\t\t\t\t\t<td>77</td>\n\t\t\t\t\t\t\t<td>103</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>42</td>\n\t\t\t\t\t\t\t<td>100</td>\n\t\t\t\t\t\t\t<td>82</td>\n\t\t\t\t\t\t\t<td>108</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>44</td>\n\t\t\t\t\t\t\t<td>105</td>\n\t\t\t\t\t\t\t<td>87</td>\n\t\t\t\t\t\t\t<td>113</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>46</td>\n\t\t\t\t\t\t\t<td>110</td>\n\t\t\t\t\t\t\t<td>92</td>\n\t\t\t\t\t\t\t<td>118</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>48</td>\n\t\t\t\t\t\t\t<td>115</td>\n\t\t\t\t\t\t\t<td>97</td>\n\t\t\t\t\t\t\t<td>123</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>50</td>\n\t\t\t\t\t\t\t<td>120.5</td>\n\t\t\t\t\t\t\t<td>102.5</td>\n\t\t\t\t\t\t\t<td>128.5</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t<td>52</td>\n\t\t\t\t\t\t\t<td>126.5</td>\n\t\t\t\t\t\t\t<td>108.5</td>\n\t\t\t\t\t\t\t<td>134.5</td>\n\t\t\t\t\t\t</tr>\n\t\t\t\t\t</tbody>\n\t\t\t\t</table>",
+            "gd_info": "<div class=\"size_guide_disclaimer\">\n<h6>*Veuillez noter que les tailles peuvent varier en fonction du style et de la fabrication. Reportez-vous à la description du produit pour plus d'informations.\n</h6>\n</div>"
+          }
+        },
+        "content_Ee4RPG": {
+          "type": "content",
+          "settings": {
+            "accordion_header": "GUIDE DES TAILLES BOOMBA",
+            "selected_option": "size_image",
+            "gd_table_inch": "",
+            "gd_table_cm": "",
+            "gd_size_table": "",
+            "gd_size_image": "shopify://shop_images/BOOMBA_SIZE_CHART_FR_4.png",
+            "gd_info": "<h2 class=\"size_guide_link\">\n<a href=\"/pages/boomba/\" title=\"\" style=\"text-decoration:underline;\">PAGE D'INFORMATIONS SUR LES BOOMBA</a>\n</h2>\n<div class=\"size_guide_disclaimer\">\n<h6>*Veuillez noter que les tailles peuvent varier en fonction du style et de la fabrication. Reportez-vous à la description du produit pour plus d'informations.\n</h6>\n</div>"
+          }
+        },
+        "content_AWaB8D": {
+          "type": "content",
+          "settings": {
+            "accordion_header": "GUIDE DES TAILLES NOOD",
+            "selected_option": "size_table",
+            "gd_table_inch": "",
+            "gd_table_cm": "",
+            "gd_size_table": "<table>\n <thead>\n  <tr>\n   <th>SIZE A / 1</th>\n   <th>SIZE B / 2</th>\n   <th>SIZE C / 3</th>\n   <th>SIZE D / 4</th>\n  </tr>\n </thead>\n <tbody>\n  <tr>\n   <td>80B 80C 80D</td>\n   <td>80E 80F</td>\n   <td>80G 80H</td>\n   <td>80J 80K 80L</td>\n  </tr>\n  <tr>\n   <td>85A 85B 85C</td>\n   <td>85D 85E</td>\n   <td>85F 85G</td>\n   <td>85H 85J 85K</td>\n  </tr>\n  <tr>\n   <td>90A 90B</td>\n   <td>90C 90D</td>\n   <td>90E 90F</td>\n   <td>90G 90H 90J</td>\n  </tr>\n  <tr>\n   <td>95A</td>\n   <td>95B 95C</td>\n   <td>95D 95E</td>\n   <td>95F 95G 95H</td>\n  </tr>\n  <tr>\n   <td></td>\n   <td>100A 100B</td>\n   <td>100C 100D</td>\n   <td>100E 100F 100G</td>\n  </tr>\n  <tr>\n   <td></td>\n   <td>105A</td>\n   <td>105B 105C</td>\n   <td>105D 105E 105F</td>\n  </tr>\n  <tr>\n   <td></td>\n   <td></td>\n   <td>110A 110B</td>\n   <td>110C 110D 110E</td>\n  </tr>\n  <tr>\n   <td></td>\n   <td></td>\n   <td>115A</td>\n   <td>155B 115C 115D</td>\n  </tr>\n  <tr>\n   <td></td>\n   <td></td>\n   <td></td>\n   <td>120A 120B 120C</td>\n  </tr>\n  <tr>\n   <td></td>\n   <td></td>\n   <td></td>\n   <td>125A 125B</td>\n  </tr>\n  <tr>\n   <td></td>\n   <td></td>\n   <td></td>\n   <td>130A</td>\n  </tr>\n </tbody>\n</table>",
+            "gd_info": "<h2 class=\"size_guide_link\">\n<a href=\"/pages/nood/\" title=\"\" style=\"text-decoration:underline;\"> PAGE D'INFORMATIONS SUR LES NOODS </a><a href=\"/pages/boomba/\" title=\"\" style=\"text-decoration:underline;\">PAGE D'INFORMATIONS SUR LES BOOMBA</a>\n</h2>\n<div class=\"size_guide_disclaimer\">\n<h6>*Veuillez noter que les tailles peuvent varier en fonction du style et de la fabrication. Reportez-vous à la description du produit pour plus d'informations.\n</h6>\n</div>"
+          }
+        },
+        "content_kG6PEp": {
+          "type": "content",
+          "settings": {
+            "accordion_header": "GUIDE DES TAILLES LEVANTE",
+            "selected_option": "size_image",
+            "gd_table_inch": "",
+            "gd_table_cm": "",
+            "gd_size_table": "",
+            "gd_size_image": "shopify://shop_images/LEVANTE_SIZE_CHART_FR.png",
+            "gd_info": "<div class=\"size_guide_disclaimer\">\n<h6>*Veuillez noter que les tailles peuvent varier en fonction du style et de la fabrication. Reportez-vous à la description du produit pour plus d'informations.\n</h6>\n</div>"
+          }
+        },
+        "content_FijnAJ": {
+          "type": "content",
+          "settings": {
+            "accordion_header": "GUIDE DES TAILLES CHAUSSURES",
+            "selected_option": "size_table",
+            "gd_table_inch": "",
+            "gd_table_cm": "",
+            "gd_size_table": "<table>\n <thead>\n  <tr>\n   <th>UK</th>\n   <th>EUR</th>\n   <th>USA</th>\n  </tr>\n </thead>\n <tbody>\n  <tr>\n   <td>3</td>\n   <td>36</td>\n   <td>5</td>\n  </tr>\n  <tr>\n   <td>4</td>\n   <td>37</td>\n   <td>6</td>\n  </tr>\n  <tr>\n   <td>5</td>\n   <td>38</td>\n   <td>7</td>\n  </tr>\n  <tr>\n   <td>6</td>\n   <td>39</td>\n   <td>8</td>\n  </tr>\n  <tr>\n   <td>7</td>\n   <td>40</td>\n   <td>9</td>\n  </tr>\n  <tr>\n   <td>8</td>\n   <td>41</td>\n   <td>10</td>\n  </tr>\n </tbody>\n</table>",
+            "gd_info": "<div class=\"size_guide_disclaimer\">\n<h6>*Les produits sont fidèles à la taille.\n</h6>\n</div>"
+          }
+        },
+        "content_r93xHm": {
+          "type": "content",
+          "settings": {
+            "accordion_header": "INTERNATIONAL CONVERSION",
+            "selected_option": "size_table",
+            "gd_table_inch": "",
+            "gd_table_cm": "",
+            "gd_size_table": "<table>\n <thead>\n  <tr>\n   <th></th>\n   <th>UK</th>\n   <th>US/CAN</th>\n   <th>EU</th>\n   <th>DE</th>\n   <th>IT</th>\n   <th>AU/NZ</th>\n  </tr>\n </thead>\n <tbody>\n  <tr>\n   <td>XS</td>\n   <td>4</td>\n   <td>0</td>\n   <td>32</td>\n   <td>30</td>\n   <td>36</td>\n   <td>4</td>\n  </tr>\n  <tr>\n   <td rowspan=\"2\">S</td>\n   <td>6</td>\n   <td>2</td>\n   <td>34</td>\n   <td>32</td>\n   <td>38</td>\n   <td>6</td>\n  </tr>\n  <tr>\n   <td>8</td>\n   <td>4</td>\n   <td>36</td>\n   <td>34</td>\n   <td>40</td>\n   <td>8</td>\n  </tr>\n  <tr>\n   <td rowspan=\"2\">M</td>\n   <td>10</td>\n   <td>6</td>\n   <td>38</td>\n   <td>36</td>\n   <td>42</td>\n   <td>10</td>\n  </tr>\n  <tr>\n   <td>12</td>\n   <td>8</td>\n   <td>40</td>\n   <td>38</td>\n   <td>44</td>\n   <td>12</td>\n  </tr>\n  <tr>\n   <td rowspan=\"2\">L</td>\n   <td>14</td>\n   <td>10</td>\n   <td>42</td>\n   <td>40</td>\n   <td>46</td>\n   <td>14</td>\n  </tr>\n  <tr>\n   <td>16</td>\n   <td>12</td>\n   <td>44</td>\n   <td>42</td>\n   <td>48</td>\n   <td>16</td>\n  </tr>\n  <tr>\n   <td rowspan=\"2\">XL</td>\n   <td>18</td>\n   <td>14</td>\n   <td>46</td>\n   <td>44</td>\n   <td>50</td>\n   <td>18</td>\n  </tr>\n  <tr>\n   <td>20</td>\n   <td>16</td>\n   <td>48</td>\n   <td>46</td>\n   <td>52</td>\n   <td>20</td>\n  </tr>\n  <tr>\n   <td rowspan=\"2\">XXL</td>\n   <td>22</td>\n   <td>18</td>\n   <td>50</td>\n   <td>48</td>\n   <td>54</td>\n   <td>22</td>\n  </tr>\n  <tr>\n   <td>24</td>\n   <td>20</td>\n   <td>52</td>\n   <td>50</td>\n   <td>56</td>\n   <td>24</td>\n  </tr>\n </tbody>\n</table>",
+            "gd_info": ""
+          }
+        },
+        "content_deGKRN": {
+          "type": "content",
+          "disabled": true,
+          "settings": {
+            "accordion_header": "COMMENT MESURER",
+            "selected_option": "size_image",
+            "gd_table_inch": "",
+            "gd_table_cm": "",
+            "gd_size_table": "",
+            "gd_size_image": "shopify://shop_images/Shopify_1200_x_1800_px_2.jpg",
+            "gd_info": ""
+          }
+        }
+      },
+      "block_order": [
+        "content_iTTLDa",
+        "content_UTyVjY",
+        "content_jwi9ha",
+        "content_kWUxde",
+        "content_tch8gc",
+        "content_fUMh7h",
+        "content_Ee4RPG",
+        "content_AWaB8D",
+        "content_kG6PEp",
+        "content_FijnAJ",
+        "content_r93xHm",
+        "content_deGKRN"
+      ],
+      "settings": {
+        "guide_des_header": "GUIDE DES TAILLES",
+        "guide_des_detail": "Trouvez votre coupe parfaite grâce à notre guide international des tailles."
+      }
+    }
+  },
+  "order": [
+    "main",
+    "size_guide_fzjULU"
+  ]
+}

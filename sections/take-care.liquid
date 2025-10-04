@@ -1,0 +1,266 @@
+<div class="containers">
+  <div class="main-heads">
+    <h2>COMMENT EN PRENDRE SOIN</h2>
+  </div>
+  <div class="lower-cntn">
+    {% for block in section.blocks %}
+      <div class="pop-content">
+        <div class="popup-blocks">
+          <img src="{{ block.settings.image | img_url: 'master' }}" width="100%">
+          <div class="popup-btn" id="h1">
+            <div class="">{{ block.settings['btn-text'] }}</div>
+          </div>
+          <div class="learn-more" id="lm">
+            {{ block.settings['btm-text'] }}
+          </div>
+        </div>
+        <div class="popup-content" id="pop">
+          <div class="close-icon" id="close">
+            <img src="https://cdn.shopify.com/s/files/1/0884/3978/3689/files/icon-close.svg?v=1738318273">
+          </div>
+          <div class="c">{{ block.settings.descp }}</div>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+<style>
+    .containers{
+      width:100%;
+      padding:40px;
+    }
+   .main-heads h2{
+      /* font-family:FreightBigProMedium-Regular; */
+      font-size: 72px;
+      /* font-weight: 400; */
+      line-height: 65px;
+      text-transform: uppercase;
+     text-align:center;
+         color: #333;
+    }
+    .containers .lower-cntn{
+      display:grid;
+      grid-template-columns:1fr 1fr 1fr 1fr;
+      column-gap:20px;
+      row-gap:20px;
+      position:relative;
+    }
+     .lower-cntn .popup-blocks .popup-btn {
+      position: absolute;
+      text-align: center;
+      color: #000;
+      top: 50%;
+      left: 42%;
+      transform: translate(-40%, -40%);
+      background: white;
+      padding: 10px 20px;
+      width: 80%;
+  }
+    .lower-cntn .popup-blocks .popup-btn div{
+   /* font-family: "Domine", serif; */
+      font-family: var(--font-heading-family), var(--font-body-family), sans-serif;
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 28px;
+      user-select: none;
+      margin: 0;
+    }
+    .lower-cntn .popup-blocks{
+      position:relative;
+      display:flex;
+    }
+    .lower-cntn .popup-blocks .learn-more {
+      position: absolute;
+      text-align: right;
+      right: 0;
+      bottom: 0;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #fff;
+      text-shadow: 0 0 50px #000, 2px 2px 10px #000;
+      padding: 20px;
+      user-select: none;
+       /* font-family: "Domine", serif; */
+  }
+    .popup-content {
+      position: absolute;
+      height: calc(100% - 80px);
+      width: calc(100% - 80px);
+      margin: 40px;
+      top: 0%;
+      background: white;
+      display:none;
+      z-index:1;
+  }
+    .lower-cntn .pop-content div#pop p {
+
+      white-space: wrap;
+      color: #000;
+      font-size: 20px;
+      /* font-family: "Domine", serif; */
+      line-height: 22px;
+
+  }
+    .lower-cntn .pop-content div#pop .c{
+       padding: 40px;
+      margin-top:0%;
+    }
+    .lower-cntn .pop-content .close-icon {
+      display: flex;
+      justify-content: right;
+      padding: 40px 40px 0 0;
+  }
+    .lower-cntn .pop-content .close-icon img {
+      /* margin-right: auto; */
+      height: 15px;
+      width: 15px;
+  }
+       @media screen and (max-width: 1200px){
+         .containers .lower-cntn{
+           grid-template-columns: 1fr 1fr 1fr;
+         }
+          .lower-cntn .pop-content div#pop p {
+            font-size:12px;
+          }
+         /* .main-heads h2{
+           font-size: 50px;
+      line-height: 40px;
+         } */
+       }
+     @media screen and (max-width: 767px){
+       .main-heads h2{
+           font-size: 30px;
+      line-height: 28px;
+         }
+        .containers .lower-cntn{
+           grid-template-columns: 1fr 1fr;
+         }
+       .lower-cntn .popup-blocks .popup-btn h3 {
+      font-size: 14px;
+      line-height: 16px;
+       }
+       .lower-cntn .popup-blocks .learn-more {
+      font-size: 10px;
+      padding: 10px;
+  }
+       .containers {
+      padding: 20px;
+  }
+       .containers .lower-cntn{
+  column-gap: 10px;
+      row-gap: 10px;
+  }
+           .lower-cntn .pop-content div#pop p {
+          font-size: 12px;
+          line-height: 12px;
+           }
+       .lower-cntn .pop-content div#pop .c {
+      padding: 40px;
+      margin-top: 0%;
+       }
+           .lower-cntn .pop-content div#pop .c {
+          padding: 20px;
+           }
+     }
+</style>
+<script>
+  document.querySelectorAll('.popup-btn').forEach((button) => {
+      button.addEventListener('click', function() {
+          let popup = document.querySelector('.popup-content');
+          let popupBlocks = document.querySelectorAll('.popup-blocks');
+
+          popup.style.display = 'block';
+
+
+          popupBlocks.forEach((block) => {
+              block.style.opacity = '0.5';
+          });
+      });
+  });
+
+
+  document.querySelector('.popup-content').addEventListener('click', function() {
+      let popup = document.querySelector('.popup-content');
+      let popupBlocks = document.querySelectorAll('.popup-blocks');
+
+      popup.style.display = 'none';
+
+
+      popupBlocks.forEach((block) => {
+          block.style.opacity = '1';  // Set opacity back to 1 when popup is closed
+      });
+  });
+
+
+  document.querySelectorAll('.popup-blocks').forEach((button) => {
+      button.addEventListener('click', function() {
+   let popupBlocks = document.querySelectorAll('.popup-blocks');
+  popupBlocks.forEach((block) => {
+              block.style.opacity = '0.5';
+          });
+          document.querySelector('.popup-content').style.display = 'block';
+      });
+
+  });
+
+  document.querySelector('#close').addEventListener('click', function() {
+      document.querySelector('.popup-content').style.display = 'none';
+  });
+
+  document.querySelector('.popup-content').addEventListener('click', function() {
+      document.querySelector('.popup-content').style.display = 'none';
+  });
+  //   $('.pop-content, .popup-btn').on('click', function(){
+  //     var popup = $(this).closest('.pop-content').find('.popup-content');
+  //     popup.css('display', 'block');
+  //     $('.popup-blocks').css('opacity', '0.5');
+  // });
+</script>
+
+{% schema %}
+{
+  "name": "take-care",
+  "settings": [
+    {
+    "type": "text",
+    "id": "desc",
+    "label": "add content"
+  },
+     ],
+     "blocks": [
+  {
+    "type": "add-blocks",
+    "name": "add Blocks",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "image",
+        "label": "Select Image"
+      },
+      {
+        "type": "text",
+        "id": "btn-text",
+        "label": "add button text"
+      },
+      {
+        "type": "text",
+        "id": "btm-text",
+        "label": "add bottom text"
+      },
+      {
+        "type": "richtext",
+        "id": "descp",
+        "label": "add popup content"
+      }
+
+    ]
+  }
+
+  ],
+   "presets": [
+  {
+    "name": "take-care"
+  }
+]
+}
+{% endschema %}

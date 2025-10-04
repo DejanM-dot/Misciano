@@ -1,0 +1,206 @@
+<div class="custom-livraison-section">
+  <div class="livraison-content">
+    {% if section.settings.image != blank %}
+      <div class="livraison-left">
+        <img src="{{ section.settings.image | img_url:'master' }}">
+      </div>
+    {% endif %}
+    <div class="livraison-right">
+      {% if section.settings.txt != blank %}
+        <div class="block-heading">{{ section.settings.txt }}</div>
+      {% endif %}
+      {% for block in section.blocks %}
+        {% if block.settings.acc_head != blank %}
+          <div class="accordion-head">{{ block.settings.acc_head }} </div>
+        {% endif %}
+        <div class="accordion-content">
+          <div class="product-delivery-info-section" data-enabled-countries="france">
+            {% if block.settings.left_heading != blank or block.settings.right_heading != blank %}
+              <div class="product-description__delivery flex">
+                <div class="product-description__delivery-content">
+                  {% if block.settings.left_heading != blank %}{{ block.settings.left_heading }}{% endif %}
+                  {% if block.settings.select_label != blank %}
+                    <label class="select-label">{{ block.settings.select_label }}</label><br>
+                  {% endif %}
+                  {% if block.settings.opt_value != blank %}
+                    <div class="select-container">
+                      <select data-delivery="" data-choices-select="">
+                        <option value="{{ block.settings.opt_value }}" class="option">
+                          {{ block.settings.opt_value }}
+                        </option>
+                      </select>
+                    </div>
+                  {% endif %}
+                  {% if block.settings.opt_content != blank %}
+                    <div class="delivery-table france active">
+                      {{ block.settings.opt_content }}
+                    </div>
+                  {% endif %}
+                  {% if block.settings.link_new != blank %}
+                    {{ block.settings.link_new }}
+                  {% endif %}
+                </div>
+                <div class="product-description__delivery-content">
+                  {% if block.settings.right_heading != blank %}
+                    <h3>{{ block.settings.right_heading }}</h3>
+                  {% endif %}
+                  {% if block.settings.right_delivery_content != blank %}
+                    <div class="delivery-returns france active">
+                      {{ block.settings.right_delivery_content }}
+                    </div>
+                  {% endif %}
+                </div>
+              </div>
+            {% endif %}
+          </div>
+          {% if block.settings.delivery_content != blank %}
+            <div class="delivery-content__info">
+              {{ block.settings.delivery_content }}
+            </div>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<style>
+.accordion-content{max-height:0;overflow:hidden;transition:max-height .4s ease-in-out,padding .3s ease-in-out;padding:0 15px}
+.accordion-head{cursor:pointer;padding:10px 15px;/* font-weight: 400; */transition:background .3s ease-in-out;/* font-family:brandon-grotesque,sans-serif; */ position: relative;}
+.accordion-head:after { content: "+"; position: absolute; right: 20px; /* top: 53%; */ top: 18px; display: flex ; width: 12px; font-size: 20px; /* font-family: brandon-grotesque, sans-serif; */ height: 12px; align-items: center; justify-content: center; text-align: center; }
+.open.accordion-head:after {content: "-";}
+.accordion-content.active{max-height:500px;padding:15px;margin-bottom:20px}
+.product-description__delivery-content{width:50%;font-size:12px;/* font-weight:300; */line-height:22px;color:#000;/* font-family:"Domine", serif */}
+.product-description__delivery.flex{width:100%;max-width:none;margin-left:0;background-color:#f8f3f0;display:flex;padding:25px}
+.livraison-content {display: flex;gap: 40px;}
+.livraison-left,.livraison-right{width:50%}
+.livraison-left img {width: 100%;}
+.block-heading{/* font-family:FreightBigProMedium-Regular; */font-size:40px;/* font-weight: 400; */letter-spacing:-.8px;text-transform:uppercase;color:#333;margin:0 0 8px 0;line-height:1.3}
+.product-description__delivery-content h3{/* font-family:FreightBigProMedium-Regular; */text-align:center;font-size:25px;color:#000;/* font-weight: 400; */text-transform:uppercase;margin-bottom:10px}
+.product-description__delivery-content p{color:#000;/* font-family:"Domine", serif */;font-size:12px;/* font-weight:300; */line-height:22px;margin:0}
+.product-description__delivery-content label{/* font-family:"Domine", serif */;font-size:12px;font-weight:500;line-height:22px}
+.product-description__delivery-content .select-container{position:relative;margin-bottom:20px}
+.product-delivery-info-section .product-description__delivery .product-description__delivery-content .select-container select{width:100%;appearance:none;-webkit-appearance:none;border:0 none;background:#fff;border:1px solid #aaa;border-radius:0;padding:10px;line-height:1.4;background-position:right 15px center;background-size:11px 6px;background-repeat:no-repeat;/* font-family:"Domine", serif */;font-size:14px;cursor:pointer;font-weight:500;max-width:100%;min-width:150px}
+.product-description__delivery-content .select-container:after{background-image:url(https://cdn.shopify.com/s/files/1/0884/3978/3689/files/icon-arrow-grey.png?v=1738390384);background-position:center;background-repeat:no-repeat;background-size:contain;height:12px;width:12px;content:"";position:absolute;top:50%;right:12px;-webkit-transform:translateY(-50%);-moz-transform:translateY(-50%);-ms-transform:translateY(-50%);-o-transform:translateY(-50%);transform:translateY(-50%)}
+.delivery-table{/* font-family:"Domine", serif */;font-size:12px;font-weight:500;line-height:22px}
+.delivery-table .flex{display:flex}
+.delivery-table .f-j-between{justify-content:space-between}
+.product-description__delivery-content:last-child{padding-left:20px}
+.delivery-content__info{/* font-family:"Domine", serif */;margin:15px 0;font-size:12px;line-height:15px}
+.accordion-content a{color:#000}
+  @media screen and (max-width: 768px){
+    .livraison-left{
+      display:none;
+    }
+    .livraison-right{
+      width:100%;
+      padding:0 20px;
+    }
+    .block-heading{
+      text-align:center;
+    }
+    .page-livraison .custom-livraison-section{
+      padding:0;
+    }
+  }
+   @media screen and (max-width: 500px){
+  .product-description__delivery-content{
+    width:100%;
+  }
+  .product-description__delivery.flex{
+    flex-direction:column;
+  }
+     .product-description__delivery-content:last-child{
+       padding-left:0px;
+     }
+   }
+</style>
+
+{% schema %}
+{
+  "name": "livraison",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type":"text",
+      "id":"txt",
+      "label":"Block heading"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "content",
+      "name": "Content",
+      "settings": [
+        {
+          "type":"text",
+          "id":"acc_head",
+          "label":"Accordion title"
+        },
+        {
+          "type":"header",
+          "content":"Left side content"
+        },
+        {
+          "type":"richtext",
+          "id":"left_heading",
+          "label":"heading"
+        },
+        {
+          "type":"text",
+          "id":"select_label",
+          "label":"Selectbox label"
+        },
+        {
+          "type":"text",
+          "id":"opt_value",
+          "label":"Option value"
+        },
+        {
+          "type":"html",
+          "id":"opt_content",
+          "label":"Option content"
+        },
+        {
+          "type":"richtext",
+          "id":"link_new",
+          "label":"link new page"
+        },
+        {
+          "type":"header",
+          "content":"Right side content"
+        },
+        {
+          "type":"richtext",
+          "id":"right_heading",
+          "label":"heading"
+        },
+        {
+          "type":"richtext",
+          "id":"right_delivery_content",
+          "label":"Right side Delivery content"
+        },
+        {
+          "type":"richtext",
+          "id":"delivery_content",
+          "label":"Delivery content"
+        },
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "livraison",
+      "blocks": [
+        {
+          "type": "content"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

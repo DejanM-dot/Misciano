@@ -1,0 +1,81 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "livraison_ADtntg": {
+      "type": "livraison",
+      "blocks": {
+        "content_DwgJPQ": {
+          "type": "content",
+          "settings": {
+            "acc_head": "LIVRAISONS EN FRANCE",
+            "left_heading": "<h3>Livraison</h3><p>Vérifiez vos frais et délais de livraison</p>",
+            "select_label": "Votre Localisation",
+            "opt_value": "FRANCE",
+            "opt_content": "<div class=\"row heading flex f-j-between\">\n                    <div class=\"cell\">Délais de Livraison</div>\n                    <div class=\"cell\">Prix</div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\">\n                      <b>Livraison en point relais </b>\n                    </div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\">3 à 5 jours ouvrés<br>\n</div>\n                    <div class=\"cell\">4,95€ </div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><br></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><b>Livraison à domicile standard</b></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\">2 à 4 jours ouvrés <br>\n</div>\n                    <div class=\"cell\">6,95€</div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><br></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><b>Livraison à domicile via UPS</b></div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\">1 à 2 jours ouvrés <br>\n</div>\n                    <div class=\"cell\">8,45€ <br>\n</div>\n                  </div>\n                  <div class=\"row flex f-j-between\">\n                    <div class=\"cell\"><b></b></div>\n                  </div>",
+            "link_new": "<p><a href=\"/pages/livraison\" title=\"livraison\">Cliquez ici pour plus d’infos sur la livraison</a></p>",
+            "right_heading": "<h3>Retours</h3>",
+            "right_delivery_content": "<p><strong>​</strong></p><p>Pour les retours, veuillez consulter notre page sur les retours.</p><p><a href=\"/pages/politique-de-retours\" title=\"Politique de retours\">Cliquez ici pour plus d'infos</a></p>",
+            "delivery_content": "<p><strong>Livraison sécurisée partout en France</strong></p><p>Livaison standard sous 2 à 4 jours ouvrés partout en France.<br/></p><p><strong>SERVICE DE LIVRAISON​</strong></p><p>Toutes nos livraisons sont effectuées via  nos partenaires : <strong>Colis Privé</strong>, <strong>Mondial Relay et UPS</strong> garantissant un service fiable et sécurisé.<br/></p><p><strong>Réception de votre commande</strong><br/><br/>Veuillez vous assurer qu’une personne sera présente à votre domicile ou sur votre lieu de travail pour réceptionner votre colis. En cas d’absence, une notification sera laissée afin de reprogrammer la livraison ou de récupérer votre commande en point de retrait.</p><p>⚠ <strong>Refus de livraison</strong><br/><br/>Nous vous remercions de ne pas refuser votre commande. Un refus entraînera des frais supplémentaires correspondant aux coûts de l’expédition initiale ainsi qu’aux frais de retour. Tout remboursement sera ajusté en conséquence.</p><p>Merci pour votre compréhension et votre confiance.</p>"
+          }
+        },
+        "content_DQ4PzM": {
+          "type": "content",
+          "settings": {
+            "acc_head": "LIVRAISONS INTERNATIONALES",
+            "left_heading": "<h3>Livraison</h3><p>Vérifiez vos frais et délais de livraison</p>",
+            "select_label": "Votre Localisation",
+            "opt_value": "BELGIQUE",
+            "opt_content": "<div class=\"row heading flex f-j-between\">\n<div class=\"cell\">Délais de Livraison </div>\n<div class=\"cell\">Prix </div>\n</div>\n<div class=\"row flex f-j-between\">\n<div class=\"cell\"></div>\n</div>\n<div class=\"row flex f-j-between\">\n<div class=\"cell\"><b>DPD</b></div>\n</div>\n<div class=\"row flex f-j-between\">\n<div class=\"cell\">Express 1-3 days<br><i></i>\n</div>\n<i>\n<div class=\"cell\">14.99€</div>\n</i>\n</div><i>\n<div class=\"row flex f-j-between\">\n<div class=\"cell\"><br></div>\n</div>\n</i><div class=\"row flex f-j-between\">\n<i>\n</i><div class=\"cell\">\n<i>\n</i>\n</div>\n</div>",
+            "link_new": "<p>Cliquez ici pour plus d’infos sur la livraison</p>",
+            "right_heading": "<h3>Retours</h3>",
+            "right_delivery_content": "<p><strong>RETOURS </strong></p><p>Veuillez consulter notre page sur les retours.</p><p><a href=\"/pages/politique-de-retours\" title=\"Politique de retours\">Cliquez ici pour plus d'infos</a></p>",
+            "delivery_content": "<p>Veuillez vous assurer que vous serez ou quelqu'un que vous connaissez sera présent(e) à votre domicile ou à votre travail pour accepter votre livraison. </p><p>Si personne n'est présent, nous nous assurerons de laisser une carte afin qu'une nouvelle livraison puisse être organisée, ou que vous puissiez retirer au dépôt.​​</p><p>Vous devrez vous assurer de couvrir tous les frais de douane ou de taxes -au cas où elles sont appliquées- lors de l'expédition vers votre destination.​</p><p>Merci de ne pas refuser de livraison. Malheureusement, les livraisons refusées entraîneront un coût supplémentaire sur la livraison d'origine plus les frais de retour. </p><p>Tout remboursement effectué sera amputé du total des frais de livraison et de retour en cas de refus de livraison.​</p>"
+          }
+        },
+        "content_XQV9g8": {
+          "type": "content",
+          "settings": {
+            "acc_head": "CONSEILS UTILES",
+            "left_heading": "",
+            "select_label": "",
+            "opt_value": "",
+            "opt_content": "",
+            "link_new": "",
+            "right_heading": "",
+            "right_delivery_content": "",
+            "delivery_content": "<p>Tous les droits et taxes d’importation sont <strong>inclus dans le prix de vos articles</strong> et pris en charge par <strong>Misciano</strong> pour toutes les livraisons au sein de l’Union Européenne. Cette démarche nous permet de vous offrir une expérience sans frais imprévus ni retards de transit.</p><p><strong>Livraisons hors UE</strong><br/><br/>Si vous expédiez vos articles en dehors de l’UE, des droits de douane peuvent s’appliquer. Dans ce cas, le transporteur vous contactera directement pour régler ces frais, qui sont indépendants du prix de votre commande et hors de notre contrôle.</p><p><strong>Anticiper les frais éventuels</strong><br/><br/>Si votre bureau de douane vous contacte via notre partenaire de livraison, nous vous invitons à en informer <a href=\"/pages/nous-contacter\" title=\"nous contacter\">notre service client</a>. Pour plus de précisions, nous vous recommandons de consulter votre bureau de douane local afin d’éviter toute surprise liée à d’éventuels frais supplémentaires.</p><p>Merci pour votre confiance et votre fidélité. </p>"
+          }
+        }
+      },
+      "block_order": [
+        "content_DwgJPQ",
+        "content_DQ4PzM",
+        "content_XQV9g8"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/shipping.jpg",
+        "txt": "LIVRAISON"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "livraison_ADtntg"
+  ]
+}

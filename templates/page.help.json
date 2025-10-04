@@ -1,0 +1,310 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "test_tbqdGq": {
+      "type": "test",
+      "blocks": {
+        "category_fKNwYa": {
+          "type": "category",
+          "settings": {
+            "svg": "",
+            "imgs": "shopify://shop_images/DELIVERY.png",
+            "category_title": "Livraison",
+            "article_count": "6",
+            "question_1": "Quand sera expédiée ma commande ?",
+            "answer_1": "<p>Si votre commande est indiquée comme <strong>\"en attente\"</strong>, cela signifie qu’elle est toujours en cours de préparation et n’a pas encore été expédiée. Ce statut peut rester affiché plus longtemps lors des périodes de forte activité.</p><p>Dès l’expédition, vous recevrez un <strong>e-mail de confirmation</strong> contenant un lien de suivi pour suivre votre colis en temps réel.</p><p>Si votre commande n’arrive pas dans les délais précisés dans votre e-mail de confirmation, n’hésitez pas à <a href=\"/pages/nous-contacter\" title=\"nous contacter\">contacter notre service client</a>, qui se chargera d’investiguer le retard et de vous apporter une solution rapidement. </p>",
+            "question_2": "Ou est ma commande ?",
+            "answer_2": "<p>Pour vérifier l'avancement de votre commande, veuillez consulter votre email de confirmation de commande. Cela vous fournira la date à laquelle votre commande devrait être livrée ainsi que l'adresse que vous avez choisie. Dans cet e-mail, vous pouvez également trouver le lien vers votre suivi de commande, où vous recevrez des mises à jour régulières sur l'état de votre expédition, de votre expédition et de votre livraison.                                           <br/><br/>Si votre commande n'est pas arrivée dans les 2 jours suivant la date de livraison indiquée dans votre e-mail de confirmation, veuillez <a href=\"/pages/nous-contacter\" title=\"nous contacter\">contacter notre service client</a> et ils enquêteront sur le retard. </p>",
+            "question_3": "Livrez-vous à des adresses de boîtes postales ou sur des lieux de travail ?",
+            "answer_3": "<p>Malheureusement, nous ne pouvons pas livrer aux boîtes postales. Nous proposons uniquement la livraison aux adresses résidentielles permanentes et aux lieux de travail. <br/><br/>Si vous souhaitez que votre commande soit envoyée sur votre lieu de travail, assurez-vous d'inclure le nom de l'entreprise lors du passage de votre commande et assurez-vous que quelqu'un sera disponible pour signer le colis.</p>",
+            "question_4": "Que se passe-t-il si je manque ma livraison ?",
+            "answer_4": "<p>Si vous manquez votre livraison ou qu’aucune personne n’est disponible pour signer votre colis, le transporteur tentera une nouvelle livraison à une date ultérieure. Il pourra également laisser un avis de passage à votre adresse pour vous informer de l’une des actions suivantes :</p><p>- Votre colis a été remis à un voisin.<br/><br/>- Il a été déposé dans un point relais.<br/><br/>- Une nouvelle tentative de livraison est prévue.<br/><br/>Si votre colis nous est retourné après un échec de livraison, notre équipe des retours procédera à un <strong>remboursement sous 10 jours ouvrables</strong>.</p>",
+            "question_5": "Puis-je sélectionner une date ou horaire de livraison ?",
+            "answer_5": "<p>Malheureusement, il n'est pas possible de sélectionner une date ou un horaire précis. </p><p>Cependant, tous nos transporteurs fournissent des informations sur l’expédition et la livraison de votre colis.</p>",
+            "question_6": "Ma commande apparaît comme livrée mais je ne l'ai pas encore reçue",
+            "answer_6": "<p>Si votre commande est indiquée comme <strong>livrée</strong>, mais que vous ne l’avez pas reçue, veuillez vérifier les points suivants :</p><p>- Votre colis n’a pas été déposé dans un <strong>point relais</strong> ou remis à un <strong>voisin</strong>.<br/><br/>- Il ne se trouve pas à votre <strong>bureau de poste local</strong>.<br/><br/>- Le transporteur n’a pas laissé d'avis de passage avec une nouvelle date de livraison.<br/><br/>- Vous n’avez pas reçu de notification de <strong>tentative de livraison</strong>.</p><p>Si, après ces vérifications, vous ne parvenez toujours pas à localiser votre colis, veuillez contacter notre <a href=\"/pages/nous-contacter\" title=\"nous contacter\"><strong>service client</strong></a>.</p><p><strong>À noter</strong> : Dans certains cas, le suivi peut indiquer une livraison alors que le colis est encore en transit.</p>",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        },
+        "category_drHVXU": {
+          "type": "category",
+          "settings": {
+            "svg": "",
+            "imgs": "shopify://shop_images/PRODUCT_AND_STOCK.png",
+            "category_title": "Produits et stocks",
+            "article_count": "5",
+            "question_1": "Quand un article sera-t-il de nouveau en stock ?",
+            "answer_1": "<p>Si vous souhaitez être informé du retour en stock d’un article, il vous suffit de vous rendre sur la page du produit, et d’indiquer votre adresse e-mail lorsque cela vous est proposé. Vous recevrez alors une notification dès que l’article sera à nouveau disponible.</p><p><strong>Soyez réactif !</strong> Certains articles sont restockés en quantités limitées et les stocks partent rapidement, selon le principe du <strong>premier arrivé, premier servi</strong>.</p><p>Pour ne rien manquer de nos réassorts, abonnez-vous également à notre <strong>newsletter.</strong></p>",
+            "question_2": "Comment entretenir les articles avec des plumes ?",
+            "answer_2": "<p>Nous recommandons un <strong>nettoyage à sec</strong> ou un <strong>lavage à la main</strong> pour prolonger la durée de vie de vos articles.</p><p>Entre deux lavages, privilégiez <strong>l’aération et le défroissage à la vapeur</strong>, car les <strong>sèche-linge et fers à repasser</strong> peuvent endommager et froisser les tissus.</p><p><strong>Toujours vérifier l’étiquette d’entretien</strong> de chaque produit, car elle indique les instructions adaptées à son entretien spécifique.</p><p>Pour les articles avec plumes, <strong>suspendez-les pendant 24 heures</strong> afin qu’elles retrouvent tout leur volume et restent en parfait état.</p>",
+            "question_3": "Les articles soldés sont-ils remboursables ?",
+            "answer_3": "<p><strong>Oui ! Les articles soldés sont remboursables.</strong> Vous disposez de <strong>14 jours</strong> à compter de la réception de votre commande pour nous retourner vos articles, à condition qu'ils soient <strong>neufs et non portés</strong>.</p><p>Pour plus de détails sur notre politique de retours, consultez notre page <a href=\"/pages/club-l-retours\" title=\"club-l-retours\">ici</a>.</p>",
+            "question_4": "Y a-t-il une limite à l'achat d'articles ?",
+            "answer_4": "<p>Vous pouvez commander autant d’articles en que vous le souhaitez. Il vous suffit de sélectionner votre taille sur la page du produit et de finaliser votre achat comme d’habitude. </p>",
+            "question_5": "J'ai vu quelque chose annoncé mais je ne le trouve pas sur votre site ?",
+            "answer_5": "<p>Il arrive que certaines de nos collections soient lancées avant que tous les produits ne soient en stock. C'est pourquoi vous pouvez voir des publicités pour certains modèles sans les retrouver immédiatement sur notre site.</p><p>Si un article vous intéresse, n’hésitez pas à contacter notre <a href=\"/pages/nous-contacter\" title=\"nous contacter\"><strong>service client</strong></a>. Notre équipe pourra vous aider à le trouver, vous informer de sa prochaine disponibilité ou vous indiquer si une <strong>précommande</strong> est possible.</p><p><strong>Nos experts sont disponibles</strong> du <strong>lundi au vendredi, de 9h00 à 19h30</strong> et s’efforcent de répondre sous <strong>1 à 2 jours ouvrés</strong>. Veuillez noter que les délais peuvent être plus longs en période de forte activité. </p>",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        },
+        "category_MRYtgF": {
+          "type": "category",
+          "settings": {
+            "svg": "",
+            "imgs": "shopify://shop_images/SIZE_GUIDES.png",
+            "category_title": "Guide des tailles",
+            "article_count": "1",
+            "question_1": "Quelle est la taille des vêtements ?",
+            "answer_1": "<p><strong>Guide des tailles Misciano</strong></p><p>Chez <strong>Misciano</strong>, nous mettons un point d'honneur à vous offrir des vêtements élégants et parfaitement ajustés. Pour vous aider à choisir la taille idéale, référez-vous à notre <a href=\"/pages/guide-des-tailles-misciano\" title=\"Guide des tailles Misciano\">guide des tailles</a>.</p><p></p><h3><strong>Comment prendre ses mesures ?</strong></h3><p>✔ <strong>Tour de poitrine</strong> : mesurez autour de la partie la plus large de votre buste.<br/>✔ <strong>Tour de taille</strong> : mesurez autour de la partie la plus fine de votre taille.<br/>✔ <strong>Tour de hanches</strong> : mesurez au niveau le plus large de vos hanches.</p><p><strong>Conseil</strong> : Si vous êtes entre deux tailles, nous vous recommandons de choisir la taille supérieure pour plus de confort.</p><p>Si vous avez besoin d’aide pour choisir la taille parfaite, notre équipe est à votre disposition via notre <a href=\"/pages/nous-contacter\" title=\"nous contacter\"><strong>service client</strong></a>. </p>",
+            "question_2": "",
+            "answer_2": "",
+            "question_3": "",
+            "answer_3": "",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": "",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        },
+        "category_iFBjFX": {
+          "type": "category",
+          "settings": {
+            "svg": "",
+            "imgs": "shopify://shop_images/RETURNS.png",
+            "category_title": "Retours",
+            "article_count": "6",
+            "question_1": "Comment retourner un article ?",
+            "answer_1": "<p>Vous disposez de 14 jours à compter de la réception de votre commande pour retourner votre article.</p><p>Notre processus de retour diffère selon l'endroit d'où vous commandez et expédiez votre retour. Pour garantir que votre processus de retour soit aussi fluide que possible, sélectionnez le site sur lequel vous avez acheté et vous trouverez les informations et la <a href=\"/pages/club-l-retours\" title=\"club-l-retours\">politique de retour</a> appropriées.</p>",
+            "question_2": "Avez-vous reçu mon retour ?",
+            "answer_2": "<p>Vous recevrez une notification par e-mail une fois que votre retour aura été traité par nos soins. <br/><br/>Notre équipe des retours peut prendre jusqu'à 5 à 10 jours ouvrables pour traiter votre retour, veuillez donc prévoir un maximum de 10 jours avant de nous contacter.<br/><br/>Dès que nous aurons traité votre retour, vous recevrez un e-mail vous informant que votre remboursement a été traité.</p>",
+            "question_3": "Puis-je retourner plusieurs commandes dans le même colis ?",
+            "answer_3": "<p>Les articles issus de commandes passées indépendamment les unes des autres ne peuvent pas être retournés ensemble. Veuillez retourner ces articles dans des colis séparés.                                                       Vous disposez de 14 jours à compter de la réception de votre commande pour retourner votre commande.<br/><br/>Nous demandons que les articles soient retournés dans leur état d'origine, non portés, avec toutes leurs étiquettes et bandes hygiéniques intactes. Malheureusement, nous ne pouvons pas accepter les retours de produits , boucles d'oreilles percées, maillots de bains et sous vêtements pour des raisons d'hygiène. </p>",
+            "question_4": "Puis-je retourner des articles qui ne sont pas dans leur emballage d'origine ?",
+            "answer_4": "<p>Vous n'êtes pas obligé d'utiliser l'emballage d'origine dans lequel votre commande est arrivée lorsque vous nous retournez des articles. Nous demandons cependant que vos articles soient bien emballés et protégés.</p>",
+            "question_5": "Mon retour n'a pas été accepté",
+            "answer_5": "<p>Tous les articles sont minutieusement inspectés dès leur retour par notre équipe dédiée aux retours. Pour recevoir un remboursement complet, chaque article doit être retourné dans un état neuf et inutilisé avec toutes les étiquettes, étiquettes et matériaux de protection en place et ne doivent pas avoir été portés.                                                                                       <br/><br/>Attention : nous ne pouvons pas accepter les retours d'articles marqués par du maquillage, du faux bronzage, des parfums, des déodorants ou des produits de lavage. Nous ne pouvons pas non plus accepter les retours d’articles présentant des accrocs ou des déchirures.                                                                                           <br/><br/>Si l'article retourné ne répond pas aux critères énoncés dans notre politique de retour, vous en serez informé par notre équipe de service client et l'article vous sera renvoyé au prix de notre tarif d'expédition standard. Pour éviter cela, veillez à manipuler vos articles avec soin lors de l'essayage.</p>",
+            "question_6": "Proposez-vous des échanges ?",
+            "answer_6": "<p>Vous pouvez bien sur retourner votre artcicle et racheter dans la couleur ou la taille souhaitée.<br/><br/>Nous demandons que les articles soient retournés dans leur état d'origine, non portés, avec toutes leurs étiquettes.</p><p>Vous disposez d'un délai de 14 jours à compter de la réception de votre commande pour enregistrer votre retour. </p>",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        },
+        "category_9UWk6Y": {
+          "type": "category",
+          "settings": {
+            "svg": "",
+            "imgs": "shopify://shop_images/ORDER_ISSUES.png",
+            "category_title": "Problème de commande",
+            "article_count": "8",
+            "question_1": "Puis-je annuler ou modifier ma commande ?",
+            "answer_1": "<p>Nous ne sommes pas en mesure d'apporter des modifications à une commande une fois qu'elle a été passée. Notre centre logistique travaille dur pour honorer les commandes le plus rapidement possible, car nous savons à quel point il est important de recevoir les articles à temps. <br/><br/>Nous proposons une méthode de retour <a href=\"/pages/club-l-retours\" title=\"club-l-retours\">simple et rapide</a>.</p><p>Vous disposez de 14 jours à compter de la réception de votre commande pour la retourner.<br/><br/>Pour obtenir de l'aide supplémentaire, veuillez contacter notre <a href=\"/pages/nous-contacter\" title=\"nous contacter\">équipe de support client</a>.</p>",
+            "question_2": "Ma commande est en retard",
+            "answer_2": "<p>Nous sommes vraiment désolés d'apprendre que votre commande est en retard. Votre colis peut être en retard pour les raisons suivantes :<br/><br/>- Problèmes météorologiques<br/>- Grève<br/>- Retard douanier<br/><br/>Nous ne sommes malheureusement pas en mesure d'accélérer les contrôles douaniers, nous vous recommandons de vérifier votre lien de suivi pour d'autres mises à jour. <br/><br/>Pour obtenir de l'aide supplémentaire, veuillez contacter notre <a href=\"/pages/nous-contacter\" title=\"nous contacter\">équipe de support client</a>.                                                                                                <br/></p>",
+            "question_3": "Mon suivi indique que le colis est retourné",
+            "answer_3": "<p>Malheureusement, une fois qu'un transporteur a déclaré qu'un colis nous était retourné, nous ne pouvons pas l'empêcher. <br/><br/>Il existe plusieurs raisons pour lesquelles un colis peut être retourné : <br/><br/>- Le coursier a peut-être eu du mal à localiser l'adresse que vous avez indiquée. <br/><br/>- Ils ont peut-être tenté de livrer plusieurs fois et ont échoué. <br/><br/>- L'adresse que vous avez indiquée n'est peut-être pas complète (numéro d'appartement ou de maison manquant). </p><p>- Vous n'avez pas retiré le colis dans le point relais dans les délais.<br/><br/>Une fois le colis revenu, nous procéderons à votre remboursement dans un délai de 10 à 15 jours ouvrables. <br/><br/>Veuillez noter que les frais d'expédition et de traitement de retour seront déduits de ce remboursement, et que les commandes internationales peuvent être soumises à des taxes et droits de douane supplémentaires.</p>",
+            "question_4": "J'ai reçu un article défectueux",
+            "answer_4": "<p>Parfois, nous pouvons manquer des choses lors du contrôle de qualité. Si vous pensez avoir reçu un article défectueux, n'hésitez pas à contacter notre équipe de <a href=\"/pages/nous-contacter\" title=\"nous contacter\">support client</a> qui fera de son mieux pour résoudre votre problème. <br/><br/><br/>Notre équipe vous demandera de fournir un numéro de commande, une image en pied de l'article, une image en gros plan du défaut et une image des étiquettes pivotantes et des bandes hygiéniques intactes. </p><p><br/><br/>Attention : tout article endommagé suite à l'usure ou à une manipulation imprudente ne sera pas considéré comme défectueux.</p>",
+            "question_5": "Pourquoi ma commande a-t-elle été annulée ?",
+            "answer_5": "<p>Nous sommes désolés d'apprendre que votre commande a été annulée. Cela peut être dû aux raisons suivantes :</p><p>• <strong>Votre commande a été signalée par notre système d’analyse des fraudes.</strong> Votre commande récente a peut-être été annulée en raison d’une alerte de notre part, indiquant des similitudes avec d'autres commandes potentiellement frauduleuses. Nous vous recommandons de contacter votre banque pour confirmer que c’est bien vous qui tentez d’effectuer le paiement, au cas où un blocage aurait été mis en place pour votre protection. Nous vous conseillons également d'attendre 24 heures avant de réessayer. Assurez-vous aussi que l'adresse de facturation utilisée correspond bien à celle enregistrée pour votre carte, sinon elle pourrait être signalée comme frauduleuse. Lors du paiement, si votre adresse de livraison est différente, veillez à décocher la case indiquant <strong>\"Identique à l’adresse de facturation\"</strong>.</p><p>• <strong>Votre commande est en rupture de stock.</strong> Nous pouvons être amenés à annuler votre commande si l’article commandé est en rupture de stock. En raison du grand nombre de visites sur notre site, les articles peuvent s’épuiser très rapidement. Il se peut que votre commande ait été passée en même temps que celle d'un autre client ayant obtenu le dernier article disponible dans notre entrepôt. Dans ce cas, nous vous enverrons un e-mail et vous rembourserons intégralement le montant de l’article manquant sur votre mode de paiement initial. Nous ne pouvons pas proposer d’échange contre un autre article.</p><p>Si vous avez reçu un e-mail d'annulation de commande, nous vous invitons à contacter notre <a href=\"/pages/nous-contacter\" title=\"nous contacter\">service client</a>. Vous pouvez accéder à notre chat en direct en cliquant sur le point d’interrogation en bas à droite de notre site.</p><p>Nos experts sont disponibles du lundi au vendredi, de 9h00 à 19h00, et s’efforcent de répondre sous 1 à 2 jours ouvrés. Veuillez noter que les délais de réponse peuvent être plus longs en période de forte activité.</p>",
+            "question_6": "Je n'ai pas reçu le bon article",
+            "answer_6": "<p>Si vous avez reçu un article que vous n'attendiez pas, veuillez <a href=\"/pages/nous-contacter\" title=\"nous contacter\">contacter notre service client</a>.             <br/><br/>Attention : il peut vous être demandé de fournir des images de l'article incorrect. <br/><br/>Nos experts sont disponibles de 9h00 à 19h00, du lundi au vendredi et visent à répondre dans un délai de 1 à 2 jours ouvrables. Veuillez noter que nos délais de réponse peuvent être plus longs pendant les périodes de négociation chargées.</p>",
+            "question_7": "Mes coordonnées sont-elles en sécurité lors de la commande ?",
+            "answer_7": "<p>Soyez assuré que la sécurité des informations client est notre priorité absolue. Nous prenons la sécurité des données de nos clients très au sérieux, c'est pourquoi nous sommes membres des programmes « Secure by Mastercard » et « Verified by Visa ». <br/><br/>Ces services et notre propre logiciel de cryptage sur site vous permettent de faire vos achats en toute tranquillité d'esprit en sachant que toutes vos informations sensibles sont sûres et sécurisées.</p>",
+            "question_8": "J'ai du mal à me connecter à Mon compte",
+            "answer_8": "<p>Si vous rencontrez des difficultés pour vous connecter à votre compte et avez reçu un message d'erreur indiquant que vos informations de connexion ne sont pas reconnues, veuillez vous assurer que vous utilisez la même adresse e-mail avec laquelle vous vous êtes initialement inscrit. Si vous ne vous souvenez plus de votre mot de passe, cliquez sur « Mot de passe oublié ? » lien sur la page de connexion. Vous serez invité à saisir votre adresse e-mail et nous vous enverrons un e-mail pour créer un nouveau mot de passe. <br/><br/>Veuillez contacter notre <a href=\"/pages/nous-contacter\" title=\"nous contacter\">équipe de support client</a> si vous ne parvenez toujours pas à accéder à votre compte. Assurez-vous de leur fournir autant d’informations que possible et d’inclure des captures d’écran de tous les messages d’erreur que vous avez reçus.</p>",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        },
+        "category_FiM3JB": {
+          "type": "category",
+          "settings": {
+            "svg": "",
+            "imgs": "shopify://shop_images/CONTACT_US.png",
+            "category_title": "Contactez nous",
+            "article_count": "1",
+            "question_1": "Comment contacter Misciano ?",
+            "answer_1": "<p>Vous pouvez nous joindre rapidement via notre chat en direct ( si disponible ). </p><p>Si vous souhaitez nous contacter par e-mail, utilisez notre <a href=\"/pages/nous-contacter\" title=\"nous contacter\">formulaire de contact</a> ou via email :  <a href=\"mailto:contact@misciano.com\" title=\"mailto:contact@misciano.com\">contact@miscinano.com</a><br/><br/>Nos experts sont disponibles de 9h00 à 19h00, du lundi au vendredi et visent à répondre dans un délai de 1 à 2 jours ouvrables. Veuillez noter que nos délais de réponse peuvent être plus longs pendant les périodes de négociation chargées.<br/><br/>Nous n'avons pas de numéro de téléphone sur lequel vous pouvez nous contacter.</p>",
+            "question_2": "",
+            "answer_2": "",
+            "question_3": "",
+            "answer_3": "",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": "",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        },
+        "category_cjVRF3": {
+          "type": "category",
+          "settings": {
+            "svg": "",
+            "imgs": "shopify://shop_images/REFUNDS_AND_PAYMENTS.png",
+            "category_title": "Remboursements et paiements",
+            "article_count": "2",
+            "question_1": "Quand vais-je recevoir mon remboursement ?",
+            "answer_1": "<p>Une fois votre remboursement traité, vous recevrez un e-mail de confirmation. Le délai nécessaire pour recevoir votre remboursement dépend de votre mode de paiement.<br/><br/>Si vous avez payé via Klarna, cela peut prendre jusqu'à 24 heures pour que votre relevé soit pris en compte.<br/><br/>Si vous avez payé via le solde PayPal, cela peut prendre 24 à 48 heures pour apparaître sur vos transactions PayPal.<br/><br/>Si vous avez payé via une carte de crédit/débit, le traitement de votre fournisseur de carte peut prendre jusqu'à 7 à 10 jours ouvrables.</p>",
+            "question_2": "J'ai du mal à payer ma commande",
+            "answer_2": "<p>Si vous rencontrez des difficultés pour payer votre commande, assurez-vous d'avoir vérifié les points suivants :        <br/><br/>• Les détails de la carte que vous avez saisis, notamment la date d'expiration, le numéro de carte et le code de sécurité à trois chiffres, sont corrects.                                                                     <br/><br/>• Vous avez saisi correctement l'adresse de facturation, y compris le numéro de maison ou d'appartement.<br/><br/>• Votre adresse de facturation correspond à celle enregistrée sur votre carte. <br/><br/>Si votre mode de paiement a été refusé, cela peut être un problème à soulever auprès de votre fournisseur de carte. En attendant, veuillez sélectionner un autre mode de paiement pour finaliser votre commande.</p>",
+            "question_3": "",
+            "answer_3": "",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": "",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        },
+        "category_Ni8aPE": {
+          "type": "category",
+          "disabled": true,
+          "settings": {
+            "svg": "",
+            "imgs": "shopify://shop_images/LOYALTY_PROGRAM.png",
+            "category_title": "Loyalty Program",
+            "article_count": "4",
+            "question_1": "Question one",
+            "answer_1": "<p>Toutes nos livraisons sont gérées par Chronopost et la fiabilité est clé, c'est pourquoi nous utilisons un service de livraison signé.​</p><p>Veuillez vous assurer que vous serez ou quelqu'un que vous connaissez sera présent(e) à votre domicile ou à votre travail pour accepter votre livraison. Si personne n'est présent, nous nous assurerons de laisser une carte afin qu'une nouvelle livraison puisse être organisée, ou que vous puissiez retirer au dépôt.​</p>",
+            "question_2": "Question two",
+            "answer_2": "<p>Toutes nos livraisons sont gérées par Chronopost et la fiabilité est clé, c'est pourquoi nous utilisons un service de livraison signé.​</p><p>Veuillez vous assurer que vous serez ou quelqu'un que vous connaissez sera présent(e) à votre domicile ou à votre travail pour accepter votre livraison. Si personne n'est présent, nous nous assurerons de laisser une carte afin qu'une nouvelle livraison puisse être organisée, ou que vous puissiez retirer au dépôt.​</p>",
+            "question_3": "Question three",
+            "answer_3": "<p>Toutes nos livraisons sont gérées par Chronopost et la fiabilité est clé, c'est pourquoi nous utilisons un service de livraison signé.​</p><p>Veuillez vous assurer que vous serez ou quelqu'un que vous connaissez sera présent(e) à votre domicile ou à votre travail pour accepter votre livraison. Si personne n'est présent, nous nous assurerons de laisser une carte afin qu'une nouvelle livraison puisse être organisée, ou que vous puissiez retirer au dépôt.​</p>",
+            "question_4": "Question four",
+            "answer_4": "<p>Toutes nos livraisons sont gérées par Chronopost et la fiabilité est clé, c'est pourquoi nous utilisons un service de livraison signé.​</p><p>Veuillez vous assurer que vous serez ou quelqu'un que vous connaissez sera présent(e) à votre domicile ou à votre travail pour accepter votre livraison. Si personne n'est présent, nous nous assurerons de laisser une carte afin qu'une nouvelle livraison puisse être organisée, ou que vous puissiez retirer au dépôt.​</p>",
+            "question_5": "",
+            "answer_5": "",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        },
+        "category_Y6mn69": {
+          "type": "category",
+          "disabled": true,
+          "settings": {
+            "svg": "",
+            "imgs": "shopify://shop_images/SOMETHING_ELSE.png",
+            "category_title": "Something Else",
+            "article_count": "3",
+            "question_1": "Question one",
+            "answer_1": "<p>Toutes nos livraisons sont gérées par Chronopost et la fiabilité est clé, c'est pourquoi nous utilisons un service de livraison signé.​</p><p>Veuillez vous assurer que vous serez ou quelqu'un que vous connaissez sera présent(e) à votre domicile ou à votre travail pour accepter votre livraison. Si personne n'est présent, nous nous assurerons de laisser une carte afin qu'une nouvelle livraison puisse être organisée, ou que vous puissiez retirer au dépôt.​</p>",
+            "question_2": "Question two",
+            "answer_2": "<p>Toutes nos livraisons sont gérées par Chronopost et la fiabilité est clé, c'est pourquoi nous utilisons un service de livraison signé.​</p><p>Veuillez vous assurer que vous serez ou quelqu'un que vous connaissez sera présent(e) à votre domicile ou à votre travail pour accepter votre livraison. Si personne n'est présent, nous nous assurerons de laisser une carte afin qu'une nouvelle livraison puisse être organisée, ou que vous puissiez retirer au dépôt.​</p>",
+            "question_3": "Question three",
+            "answer_3": "<p>Toutes nos livraisons sont gérées par Chronopost et la fiabilité est clé, c'est pourquoi nous utilisons un service de livraison signé.​</p><p>Veuillez vous assurer que vous serez ou quelqu'un que vous connaissez sera présent(e) à votre domicile ou à votre travail pour accepter votre livraison. Si personne n'est présent, nous nous assurerons de laisser une carte afin qu'une nouvelle livraison puisse être organisée, ou que vous puissiez retirer au dépôt.​</p>",
+            "question_4": "",
+            "answer_4": "",
+            "question_5": "",
+            "answer_5": "",
+            "question_6": "",
+            "answer_6": "",
+            "question_7": "",
+            "answer_7": "",
+            "question_8": "",
+            "answer_8": "",
+            "question_9": "",
+            "answer_9": "",
+            "question_10": "",
+            "answer_10": ""
+          }
+        }
+      },
+      "block_order": [
+        "category_fKNwYa",
+        "category_drHVXU",
+        "category_MRYtgF",
+        "category_iFBjFX",
+        "category_9UWk6Y",
+        "category_FiM3JB",
+        "category_cjVRF3",
+        "category_Ni8aPE",
+        "category_Y6mn69"
+      ],
+      "settings": {
+        "background": "https://cdn.shopify.com/s/files/1/0884/3978/3689/files/RETURN.png?v=1741159582",
+        "text1": "",
+        "help_title": "<h1>CENTRE<br/>D'AIDE</h1><p>Besoin d'une information ? Recherchez dans notre FAQ</p>",
+        "urlba": ""
+      }
+    }
+  },
+  "order": [
+    "main",
+    "test_tbqdGq"
+  ]
+}

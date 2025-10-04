@@ -1,0 +1,191 @@
+<div class="affiliate_container">
+  <div class="affiliate_hero">
+    <img src="{{ section.settings.affiliate_bg | img_url:'master' }}" class="desk">
+    <img src="{{ section.settings.affiliate_bg2 | img_url:'master' }}" class="mob">
+    <div class="affiliates-hero_container">
+      <h1>{{ section.settings.affiliate_title }}</h1>
+    </div>
+  </div>
+  <div class="affiliates-description">
+    <div class="affiliates-description_columns">
+      <div class="affiliates-description_content">
+        <h2>{{ section.settings.affiliate_heading }}</h2>
+        <div class="h4 spacing">{{ section.settings.affiliate_desc }}</div>
+        <p>{{ section.settings.affiliate_sub_heading }}</p>
+        <a href="{{ section.settings.affiliate_btn_url }}">{{ section.settings.affiliate_btn_txt }}</a>
+      </div>
+    </div>
+  </div>
+  <div class="affiliates-table">
+    <h2>{{ section.settings.affiliate_card_heading }}</h2>
+    <div class="affiliates-table_wrapper">
+      {% for block in section.blocks %}
+        <div class="affiliates-table_card">
+          <div class="affiliates-table_card_header">
+            <div class="h4">{{ block.settings.affiliate_card_title }}</div>
+          </div>
+          <img
+            class="affiliates-table_card_img"
+            src="{{ block.settings.affiliate_card_img | img_url:'master' }}"
+            width="80px"
+          >
+          <div class="affiliates-table_card_information">
+            <p>{{ block.settings.affiliate_card_desc }}</p>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+    <a href="{{ section.settings.affiliate_btn_url }}">{{ section.settings.affiliate_btn_txt }}</a>
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Affiliate Section",
+  "settings": [
+    {
+      "type":"image_picker",
+      "id":"affiliate_bg",
+      "label":"Affilate BG Image"
+    },
+      {
+      "type":"image_picker",
+      "id":"affiliate_bg2",
+      "label":"Affilate BG mobile Image"
+    },
+    {
+      "type":"text",
+      "id":"affiliate_title",
+      "label":"Affilate Title"
+    },
+    {
+      "type":"text",
+      "id":"affiliate_heading",
+      "label":"Affilate Heading"
+    },
+    {
+      "type":"html",
+      "id":"affiliate_desc",
+      "label":"Affilate Description"
+    },
+    {
+      "type":"html",
+      "id":"affiliate_sub_heading",
+      "label":"Affilate Sub Heading"
+    },
+    {
+      "type":"text",
+      "id":"affiliate_card_heading",
+      "label":"Affilate Card Heading"
+    },
+    {
+      "type":"url",
+      "id":"affiliate_btn_url",
+      "label":"Affilate Button URL"
+    },
+    {
+      "type":"text",
+      "id":"affiliate_btn_txt",
+      "label":"Affiliate Button text"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "content",
+      "name": "Content",
+      "settings": [
+        {
+          "type":"text",
+          "id":"affiliate_card_title",
+          "label":"Affiliate Card Title"
+        },
+        {
+          "type":"image_picker",
+          "id":"affiliate_card_img",
+          "label":"Affiliate Card Title"
+        },
+        {
+          "type":"html",
+          "id":"affiliate_card_desc",
+          "label":"Affiliate Card Description"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Affiliate Section",
+      "blocks": [
+        {
+          "type": "content"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+<style>
+  .affiliate_hero{position:relative;margin-bottom: 20px;}
+  .affiliate_hero img {width: 100%;height: 100%;display:block}
+  .affiliates-hero_container { display: flex ; position: absolute; top: 50%; left: 50%; justify-content: center; align-items: center; align-content: center; transform: translate(-50%, -50%); text-align: center;}
+  .affiliates-hero_container h1 { font-size: 72px; /* font-weight: 400; */ line-height: 70px; text-transform: uppercase; /* font-family: FreightBigProMedium-Regular; */ padding: 0 20px 20px; color: #fff; }
+  .affiliates-description {text-align: center;}
+  .affiliates-description_content h2 { font-size: 46px; /* font-weight: 400; */ line-height: 40px; /* font-family: FreightBigProMedium-Regular; */ padding: 0 20px 20px; margin: 0;color:#333 }
+  .affiliates-description_content div { /* font-family: "Domine", serif; */ padding: 0 20px 20px; font-size:16px; font-weight: 500; line-height: 24px; margin: 0; color: #333; }
+  .affiliates-description_content p { font-size: 16px; /* font-weight: 300; */ line-height: 18px; /* font-family: "Domine", serif; */ padding: 0 20px 20px;    margin: 0; }
+  .affiliates-table h2 { font-size: 46px; /* font-weight: 400; */ line-height: 40px; /* font-family: freight-big-pro; */ padding: 20px 20px 40px; text-align: center; margin: 0;color:#333 }
+  .affiliates-table_wrapper { display: grid ; grid-template-columns: repeat(6, 1fr); gap: 5px; padding: 0 40px; position: relative; height: auto; align-items: center; justify-content: center; background-color: #f8f3ef; }
+  .affiliates-table_card { display: flex ; flex-direction: column; position: relative; padding: 50px 0px; margin: auto; text-align: center; width: 100%; height: 100%; align-items: center;}
+  .affiliates-table_card_header { display: block; }
+  .affiliates-table_card_header div{font-size: 19px; font-weight: 500; line-height: 24px;/* font-family: "Domine", serif; */ padding: 0 20px 20px;margin: 0;}
+  .affiliates-table_card_information p { font-size: 16px; /* font-weight: 300; */ line-height: 22px; /* font-family: "Domine", serif; */padding: 0 20px 20px;margin: 0;color:#000 }
+  .affiliates-table_card_img { height: 80px; max-width: 80px; margin: 20px auto; object-fit: contain; }
+  .affiliates-description_content a, .affiliates-table a{ display: block; /* font-family: "Domine", serif; */ font-size: 16px; font-weight: 500; line-height: 18px; text-align: center; border: none; margin: 0 auto 20px; width: 350px; padding: 26px; background-color: #000; color: #fff; text-decoration: none; }
+  .affiliates-table a { margin-top: 25px; margin-bottom: 25px; }
+  .affiliates-description_content a {margin: 50px auto 20px;}
+    .affiliate_hero img.mob{
+      display: none;
+  }
+    @media screen and (max-width: 1400px){
+   .affiliates-table_wrapper {grid-template-columns: repeat(3, 1fr);gap: 5px;}
+      .affiliates-hero_container h1 {
+      font-size: 50px;
+      /* font-weight: 400; */
+      line-height: 44px;
+      }
+  }
+  @media screen and (max-width: 768px) {
+    .affiliates-table_wrapper{
+      padding: 0 20px;
+    }
+  .affiliates-table_wrapper {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 5px;
+      }
+  .affiliates-table_card { padding: 50px 10px;}
+  .affiliates-table_card_header h4 { font-size: 16px; line-height: 20px; padding: 0 0px 20px;}
+    .affiliate_hero img.desk {
+      display: none;
+  }
+     .affiliate_hero img.mob{
+      display: block;
+  }
+        .affiliates-hero_container h1 {
+          font-size: 46px;
+          line-height: 44px;
+      }
+    .affiliates-description_content h2 ,.affiliates-table h2{
+          font-size: 36px;
+          line-height: 32px;
+    }
+    .affiliates-description_content h4 {
+          font-size: 18px;
+          line-height: 20px;
+      }
+    .affiliates-description_content a , .affiliates-table a{
+      width:94%;
+    }
+    .affiliates-hero_container{
+      width:100%;
+    }
+  }
+</style>

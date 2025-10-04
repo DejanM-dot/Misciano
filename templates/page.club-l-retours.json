@@ -1,0 +1,218 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "retours_info_bQtgK9": {
+      "type": "retours_info",
+      "blocks": {
+        "return_cta_cmAaki": {
+          "type": "return_cta",
+          "disabled": true,
+          "settings": {
+            "return_cta_url": "#",
+            "return_cta": "ENTREGISTRER UN RETOUR"
+          }
+        },
+        "return_cta_ftgaHa": {
+          "type": "return_cta",
+          "settings": {
+            "return_cta_url": "shopify://pages/conditions-generales-de-vente",
+            "return_cta": "Conditions générales de vente"
+          }
+        },
+        "main_accordion_ycPJM7": {
+          "type": "main_accordion",
+          "settings": {
+            "main_title": "GUIDE ETAPE PAR ETAPE",
+            "main_id": "step_by_step"
+          }
+        },
+        "sub_accordion_TRAxTr": {
+          "type": "sub_accordion",
+          "settings": {
+            "sub_title": "FRANCE",
+            "faq_heading": "GUIDE ÉTAPE PAR ÉTAPE",
+            "faq_content": "Nous demandons que les articles soient retournés dans leurs conditions d'origine, non portés et qu'ils aient toujours leur étiquette ainsi que les protections hygiéniques. Nous n'acceptons pas les retours des boucles d'oreilles, cosmétiques, maillots de bain ni lingerie.<br>\nPour plus d'information, nous vous conseillons de consulter notre page des FAQ en bas de cette page.",
+            "step_content": "<div class=\"returns-accordion_steps\">\n <div class=\"returns-accordion_steps_block\">\n  <div class=\"returns-accordion_steps_number\">ETAPE 1</div>  \n  <p>Veuillez-vous assurer d’inclure votre numéro de commande, votre nom et adresse ainsi que le nom des articles que vous retournez.</p>\n </div>\n <div class=\"returns-accordion_steps_block\">\n  <div class=\"returns-accordion_steps_number\">ETAPE 2</div>\n  <p>Allez à votre bureau de poste ou une compagnie de livraison et retournez votre commande à l’adresse suivante: <br>\n   <br>AVORA RETOURS ( MISCIANO )<br>\n  13 AVENUE DE L'EUROPE <br>\n  68520<br>\n  BURNHAUPT LE BAS<br>\n  FRANCE  <br><br>\n  N’oubliez pas de garder votre preuve d’envoi.</p>\n </div>\n <div class=\"returns-accordion_steps_block\">\n  <div class=\"returns-accordion_steps_number\">ETAPE 3</div>\n  <p>Une fois que votre colis nous est retourné, notre équipe de retours peut prendre environ 10 jours pour traiter votre retour. Les remboursements peuvent prendre 5 à 10 jours ouvrés pour apparaitre sur votre compte bancaire.</p>\n </div>\n</div>",
+            "step_btn_url": "#",
+            "step_btn_text": "",
+            "parent_main_id": "step_by_step"
+          }
+        },
+        "sub_accordion_49kez6": {
+          "type": "sub_accordion",
+          "settings": {
+            "sub_title": "RESTE DU MONDE",
+            "faq_heading": "GUIDE ÉTAPE PAR ÉTAPE",
+            "faq_content": "Réemballez vos articles dans leurs conditions d’origine et avec leurs étiquettes et protections hygiéniques. Veuillez noter que nous n’acceptons pas les retours des boucles d’oreilles, cosmétiques, maillot de bain, lingerie. <br>Pour voir notre page politique des retours veuillez consulter les FAQ en bas de cette page.",
+            "step_content": "<div class=\"returns-accordion_steps\">\n <div class=\"returns-accordion_steps_block\">\n  <div class=\"returns-accordion_steps_number\">ETAPE 1</div>  \n  <p>Veuillez-vous assurer d’inclure votre numéro de commande, votre nom et adresse ainsi que le nom des articles que vous retournez.</p>\n </div>\n <div class=\"returns-accordion_steps_block\">\n  <div class=\"returns-accordion_steps_number\">ETAPE 2</div>\n  <p>Allez à votre bureau de poste ou une compagnie de livraison et retournez votre commande à l’adresse suivante: <br>\n   <br>AVORA RETOURS ( MISCIANO )<br>\n  13 AVENUE DE L'EUROPE <br>\n  68520<br>\n  BURNHAUPT LE BAS<br>\n  FRANCE  <br><br>\n  N’oubliez pas de garder votre preuve d’envoi.</p>\n </div>\n <div class=\"returns-accordion_steps_block\">\n  <div class=\"returns-accordion_steps_number\">ETAPE 3</div>\n  <p>Une fois que votre colis nous est retourné, notre équipe de retours peut prendre environ 10 jours pour traiter votre retour. Les remboursements peuvent prendre 5 à 10 jours ouvrés pour apparaitre sur votre compte bancaire.</p>\n </div>\n</div>",
+            "step_btn_url": "",
+            "step_btn_text": "",
+            "parent_main_id": "step_by_step"
+          }
+        },
+        "main_accordion_AgaQPQ": {
+          "type": "main_accordion",
+          "settings": {
+            "main_title": "LES QUESTIONS FREQUENTES",
+            "main_id": "faq"
+          }
+        },
+        "sub_accordion_b8RJym": {
+          "type": "sub_accordion",
+          "disabled": true,
+          "settings": {
+            "sub_title": "POLITIQUE DES RETOURS",
+            "faq_heading": "",
+            "faq_content": "Consultez notre <a href=\"/pages/politique-de-retours\" title=\"POLITIQUE DE RETOURS\"><span style=\"text-decoration:underline\"><strong>Politique de Retours</strong></span></a> complète ici.",
+            "step_content": "",
+            "step_btn_url": "",
+            "step_btn_text": "",
+            "parent_main_id": "faq"
+          }
+        },
+        "sub_accordion_rcyHqE": {
+          "type": "sub_accordion",
+          "settings": {
+            "sub_title": "DOIS-JE PAYER POUR RETOURNER UN ARTICLE ?",
+            "faq_heading": "",
+            "faq_content": "Si vous souhaitez effectuer un retour, les frais d'expédition seront à votre charge.\n<br>\nPour tout retour depuis un pays hors Union Européenne, veuillez impérativement cocher la case \"Retour\" sur le bordereau de transport, afin d’éviter toute facturation de taxes douanières à notre charge.\n<br>\nLes colis envoyés en contre-remboursement ne seront pas acceptés.",
+            "step_content": "",
+            "step_btn_url": "",
+            "step_btn_text": "",
+            "parent_main_id": "faq"
+          }
+        },
+        "sub_accordion_9FLKV9": {
+          "type": "sub_accordion",
+          "settings": {
+            "sub_title": "PUIS-JE RETOURNER PLUSIEURS COMMANDES DANS UN MEME COLIS?",
+            "faq_heading": "",
+            "faq_content": "Malheureusement, plusieurs commandes ne peuvent pas être retournées dans un même colis. Nous vous demandons de retourner chaque commande séparément.",
+            "step_content": "",
+            "step_btn_url": "",
+            "step_btn_text": "",
+            "parent_main_id": "faq"
+          }
+        },
+        "sub_accordion_FMYDf3": {
+          "type": "sub_accordion",
+          "settings": {
+            "sub_title": "J'AI RECU UN ARTICLE ABIME, VAIS-JE DEVOIR PAYER POUR LE RETOURNER?",
+            "faq_heading": "",
+            "faq_content": "Cela peut arriver, mais dans de très rares occasions. Dans ce cas, veuillez contacter notre équipe dans les 24 heures suivant la réception de votre colis. Notre équipe clientèle sera alors en mesure de vous assister au mieux.",
+            "step_content": "",
+            "step_btn_url": "",
+            "step_btn_text": "",
+            "parent_main_id": "faq"
+          }
+        },
+        "sub_accordion_PkqrLx": {
+          "type": "sub_accordion",
+          "settings": {
+            "sub_title": "QUAND VAIS-JE RECEVOIR MON REMBOURSEMENT?",
+            "faq_heading": "",
+            "faq_content": "Une fois que nous aurons reçu votre colis retour, cela peut prendre jusqu’à 10 jours ouvrés pour effectuer un remboursement de votre paiement original, en déduisant les frais de livraison. Les fonds apparaitront ensuite sur votre compte dans les 5 à 10 jours ouvrés en fonction de votre banque. Veuillez contacter votre banque pour plus d’information.\n<br><br>Nous vous enverrons un email une fois que votre remboursement sera effectué. Nous vous contacterons également si un de vos articles n’est pas éligible au remboursement. Veuillez vous assurer de nous retourner uniquement les articles qui sont éligibles au remboursement.<br><br>\nVeuillez noter que nous ne sommes pas responsables des colis perdu, Nous vous conseillons de garder le numéro de suivi de votre retour jusqu’à ce que votre remboursement soit effectué.",
+            "step_content": "",
+            "step_btn_url": "",
+            "step_btn_text": "",
+            "parent_main_id": "faq"
+          }
+        },
+        "sub_accordion_at8Y8C": {
+          "type": "sub_accordion",
+          "settings": {
+            "sub_title": "PUIS-JE ECHANGER UN ARTICLE?",
+            "faq_heading": "",
+            "faq_content": "<br>\nOui, vous avez la possibilité de retourner un article en vue d’un échange.\n<br>\nDès que le produit retourné est traité par notre centre logistique, un avoir est émis sur votre compte.\n<br>\nVous pourrez ensuite passer une nouvelle commande en utilisant ce crédit disponible.",
+            "step_content": "",
+            "step_btn_url": "",
+            "step_btn_text": "",
+            "parent_main_id": "faq"
+          }
+        },
+        "sub_accordion_i997RD": {
+          "type": "sub_accordion",
+          "settings": {
+            "sub_title": "QUELS ARTICLES NE SONT PAS REMBOURSABLES?",
+            "faq_heading": "",
+            "faq_content": "Nous acceptons uniquement les retours si les articles sont dans leurs conditions d’origine, non portés et avec les étiquettes ainsi que les protections ou bandes de sécurité.<br>Nous n’acceptons pas les retours des articles suivants :<br><br>- Boucles d'oreilles\n<br>- Cosmétiques\n<br>- Maillots de bain",
+            "step_content": "",
+            "step_btn_url": "",
+            "step_btn_text": "",
+            "parent_main_id": "faq"
+          }
+        },
+        "return_block_88cGVF": {
+          "type": "return_block",
+          "settings": {
+            "return_info_img": "shopify://shop_images/return_1.png",
+            "return_heading": "14 JOURS POUR CHANGER D'AVIS",
+            "return_subheading": "Ca ne vous convient pas, nous comprenons"
+          }
+        },
+        "return_block_KW7XLw": {
+          "type": "return_block",
+          "disabled": true,
+          "settings": {
+            "return_info_img": "shopify://shop_images/return_2.png",
+            "return_heading": "DEPOT FACILE",
+            "return_subheading": "Trouvez un point de retrait qui vous convient"
+          }
+        },
+        "return_block_frh7Nx": {
+          "type": "return_block",
+          "settings": {
+            "return_info_img": "shopify://shop_images/return_3.png",
+            "return_heading": "RETOURS FACILES",
+            "return_subheading": "Retours en 3 étapes, faciles et rapides."
+          }
+        }
+      },
+      "block_order": [
+        "return_cta_cmAaki",
+        "return_cta_ftgaHa",
+        "main_accordion_ycPJM7",
+        "sub_accordion_TRAxTr",
+        "sub_accordion_49kez6",
+        "main_accordion_AgaQPQ",
+        "sub_accordion_b8RJym",
+        "sub_accordion_rcyHqE",
+        "sub_accordion_9FLKV9",
+        "sub_accordion_FMYDf3",
+        "sub_accordion_PkqrLx",
+        "sub_accordion_at8Y8C",
+        "sub_accordion_i997RD",
+        "return_block_88cGVF",
+        "return_block_KW7XLw",
+        "return_block_frh7Nx"
+      ],
+      "settings": {
+        "title": "Retours",
+        "desc": "<p>Nous vous conseillons de manipuler vos articles avec précaution car nous n'acceptons pas les retours présentant des accrocs, des déchirures, des traces de maquillage, des marques d'auto-bronzant ou tout autre dommage, conformément à notre politique. Tous les articles doivent nous être retournés en parfait état, dans leur emballage d'origine avec toutes les étiquettes et bandes de sécurité intactes.</p><p>Vous avez 14 jours à compter de la réception de votre commande pour enregistrer un retour, et les articles retournés doivent être reçus par nous dans les 28 jours suivant leur réception initiale. Les retours en provenance de destinations internationales prendront plus de temps pour être reçus.</p>",
+        "retour_info": "Veuillez vous assurer que vous avez lu notre Politique de Retours avant de retourner votre article."
+      }
+    }
+  },
+  "order": [
+    "main",
+    "retours_info_bQtgK9"
+  ]
+}
+
+

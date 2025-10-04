@@ -1,0 +1,69 @@
+<div class="home-collection coll-{{ section.blocks.size }}">
+  {% for block in section.blocks %}
+    {% assign collection = block.settings.coll %}
+    {% assign custom_img = block.settings.coll_imgs %}
+
+    <div class="collection-block">
+      <a href="{{ collection.url }}">
+        <div class="coll-image"
+             style="aspect-ratio: {% if custom_img %}{{ custom_img.aspect_ratio | default: 1 }}{% elsif collection.featured_image %}{{ collection.featured_image.aspect_ratio | default: 1 }}{% else %}1{% endif %};">
+          {% if custom_img != blank %}
+            <img
+              src="{{ custom_img | img_url: 'master' }}"
+              alt="{{ collection.title | escape }}"
+              {# ADDED: intrinsic size so the browser knows the box size #}
+              width="{{ custom_img.width | default: 1200 }}"
+              height="{{ custom_img.height | default: 1200 }}"
+              {# ADDED: safe perf hints; no layout change #}
+              loading="lazy"
+              decoding="async"
+            >
+          {% else %}
+            <img
+              src="{{ collection.featured_image | img_url: 'master' }}"
+              alt="{{ collection.title | escape }}"
+              width="{{ collection.featured_image.width }}"
+              height="{{ collection.featured_image.height }}"
+              loading="lazy"
+              decoding="async"
+            >
+          {% endif %}
+        </div>
+      </a>
+      <p class="coll-title h3">{{ collection.title }}</p>
+    </div>
+  {% endfor %}
+</div>
+
+
+{% schema %}
+{
+  "name": "Home page collection",
+  "class": "home-page-collection",
+  "settings": [
+  ],
+   "blocks": [
+    {
+      "type": "collection",
+      "name": "Collection",
+      "settings": [
+       {
+         "type":"collection",
+         "id":"coll",
+         "label":"Select Collection"
+       },
+        {
+          "type":"image_picker",
+          "id":"coll_imgs",
+          "label":"Image"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Home page collection"
+    }
+  ]
+}
+{% endschema %}

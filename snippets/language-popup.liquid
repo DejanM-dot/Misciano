@@ -1,0 +1,181 @@
+<style>
+        .store-select--show, .store-select__options--show {
+            display: block !important;
+        }
+        .store-select__options::-webkit-scrollbar {
+        display: none;  /* For Chrome, Safari, and newer versions of Edge */
+      }
+            .store-select {
+              background-color: #000;
+              max-width: 570px;
+              width: 100%;
+              padding: 20px;
+              display: none;
+              z-index: 21;
+          }
+            .divert-modal, .store-select {
+              position: fixed;
+              top: 50%;
+              left: 50%;
+              transform: translate(-50%, -50%);
+          }
+            .store-select>h2 {
+              color: #fff;
+              /* font-family: freight-big-pro; */
+              font-size: 40px;
+              /* font-weight: 400; */
+              text-transform: uppercase;
+              line-height: 1;
+              margin-bottom: 20px;
+              text-align: center;
+          }
+            .store-select__close {
+              position: absolute;
+              background: 0 0;
+              border: none;
+              cursor: pointer;
+              display: flex;
+              top: 6px;
+              right: 6px;
+              width: 20px;
+              height: 15px;
+          }
+            .store-select__close::after, .store-select__close::before {
+              content: "";
+              position: absolute;
+              width: 11px;
+              height: 2px;
+              background-color: grey;
+              top: 6px;
+              left: 4px;
+          }
+            .store-select__close::before {
+              transform: rotate(45deg);
+          }
+            .store-select__options-container {
+              display: flex;
+              flex-direction: column;
+              background-color: #000;
+          }
+            .store-select__options-container, .store-select__preferred {
+              display: flex;
+              border: 1px solid grey;
+              width: 70%;
+              margin: 0 auto;
+          }
+            .store-select__btn {
+              position: relative;
+              display: flex  ;
+              font-size: 20px;
+              color: #fff;
+              justify-content: space-between;
+              /* font-family: brandon-grotesque, sans-serif; */
+              width: 100%;
+              padding: 10px 30px;
+              background: 0 0;
+              border: none;
+          }
+            .store-select__btn::before {
+              content: "";
+              position: absolute;
+              top: 50%;
+              transform: translateY(-50%);
+              right: 45px;
+              width: 0;
+              height: 0;
+              border-left: 5px solid transparent;
+              border-right: 5px solid transparent;
+              border-bottom: 5px solid #fff;
+          }
+            .store-select__btn--active::before {
+              transform: translateY(-50%) rotate(180deg);
+          }
+      .store-select__close::after {
+        transform: rotate(-45deg);
+    }
+            .store-select__options {
+              display: none;
+              overflow: scroll;
+              height: 30vh;
+              position: absolute;
+              background: #000;
+              width: calc(70% - 30px);
+              margin-top: 44px;
+              padding-left:0;
+          }
+            .store-select__option {
+              padding: 0 30px;
+          }
+            .store-select__option a {
+              display: flex  ;
+              font-size: 20px;
+              color: #fff;
+              justify-content: space-between;
+              /* font-family: brandon-grotesque, sans-serif; */
+              padding-top: 20px;
+              padding-bottom: 20px;text-decoration:none
+          }
+            .store-select__option a:not(.no-border) {
+              border-bottom: 1px solid grey;
+          }
+            .store-select__option img {
+              width: 40px;
+              align-self: center;
+          }
+    @media screen and (max-width: 500px) {
+  .store-select>h2 {
+          font-size: 30px;
+      }
+          .store-select__options-container, .store-select__preferred {
+          width: 100%;
+      }
+      .store-select__options-container button {
+          font-size: 14px;
+      }
+      .store-select__options {
+          margin-top: 36px;
+          width: calc(100% - 40px);
+      }
+      .store-select__option a {
+          font-size: 14px;
+          padding-top: 15px;
+          padding-bottom: 15px;
+      }
+          .store-select__options-container a img, .store-select__preferred a img {
+          width: 30px;
+      }
+    }
+</style>
+
+<div class="store-select" data-store-select="">
+  <span>SÉLECTIONNER UN MAGASIN</span>
+
+  <button class="store-select__close"></button>
+
+  <div class="store-select__options-container">
+    <button class="store-select__btn store-select__btn--active">Choisissez votre location ici</button>
+    <ul class="store-select__options">
+      {% for block in section.blocks %}
+        {% if block.type == 'market-popup' %}
+          {{ block.settings.cntry_name_1 }}--{{ block.settings.cntry_name_2 }}--{{ block.settings.cntry_name_3 }}
+          {% for i in (1..5) %}
+            {% assign market_img = 'flag_' | append: i %}
+            {% assign marketImage = block.settings[market_img] %}
+            {% assign market_link = 'mt_link_' | append: i %}
+            {% assign marketLink = block.settings[market_link] %}
+            {% assign market_name = 'cntry_name_' | append: i %}
+            {% assign marketName = block.settings[market_name] %}
+            {% if marketImage != blank %}
+              <li class="store-select__option">
+                <a href="{{ marketLink }}" data-target="{{ forloop.index }}">
+                  {{ marketName }}
+                  <img src="{{ marketImage | img_url:'master' }}" loading="lazy">
+                </a>
+              </li>
+            {% endif %}
+          {% endfor %}
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </div>
+</div>
