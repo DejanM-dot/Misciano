@@ -496,9 +496,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       {% comment %} <span> > </span> {% endcomment %}
       <a href="{{ collection.url }}">{{ collection.title }}</a>
     {% else %}
-      {% assign first_collection = product.collections | first %}
-      {% if first_collection %}
-        {% comment %} <span> > </span> {% endcomment %}
+      {% assign first_collection = product.collections | where: "title", "Nouveautes" | first %}
+      {% assign filtered_collections = product.collections | reject: "title", "Nouveautes" %}
+      {% assign preferred_collection = filtered_collections | first %}
+    
+      {% if preferred_collection %}
+        <a href="{{ preferred_collection.url }}">{{ preferred_collection.title }}</a>
+      {% elsif first_collection %}
         <a href="{{ first_collection.url }}">{{ first_collection.title }}</a>
       {% endif %}
     {% endif %}

@@ -24,12 +24,16 @@
               class="show_less {% if collection.description.size > 300 %}more_cnt_here {% endif %}"
               data-size="{{ collection.description.size }}">
               {{ collection.description | truncate: 300 }}
+              {% assign desc_length = collection.description | strip_html | size %}
+
               <a
                 class="show-more-btn"
-                {% unless collection.description.size > 300 %}
+                {% if desc_length <= 300 %}
                   style="display:none;"
-                {% endunless %}
-                >LIRE MOINS</a>
+                {% endif %}
+              >
+                LIRE MOINS
+              </a>
             </div>
 
             <div
@@ -40,6 +44,7 @@
               {{ collection.description }}
               <a class="show-less-btn">EN SAVOIR PLUS</a>
             </div>
+          </div>
         {% endif %}
       {%- endif -%}
     </div>
@@ -65,7 +70,6 @@
       </div>
     {%- endif -%}
   </div>
-</div>
 </div>
 {% schema %}
 {
