@@ -4076,8 +4076,24 @@ nav.breadcrumb a:after{
 }
 
 
-.p-6{
-  padding: 25px !important;
+.comple-look-slider{
+  padding: 25px 50px !important;
+}
+
+.comple-look-slider .selected-products{
+  overflow: visible;
+}
+
+.comple-look-slider .slick-next__look{
+  right: -25px !important;
+}
+.comple-look-slider .slick-prev__look{
+  left: -25px !important;
+}
+.comple-look-slider .slick-prev__look svg{
+  position: absolute;
+  top: 0;
+  right: 0;
 }
 
 @media screen and (max-width: 480px) {
